@@ -31,6 +31,7 @@ content:
           - {name: body, label: Explanation, type: text, required: true}
           - {name: compare, label: Compare first consecutive pair of regular images, type: boolean}
           - {name: plans, label: Interactive floor plans with mapped drawings, type: boolean}
+          - {name: album, label: Photo layout with opening pair and final wide image, type: boolean}
           - name: figures
             label: Captioned images and drawings
             type: object

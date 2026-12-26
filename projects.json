@@ -247,6 +247,69 @@
             "height": 2819
           }
         ]
+      },
+      {
+        "heading": "Physical model",
+        "body": "We left the roof open on our scale model of Cæmez so you can trace the ductwork from the rooftop unit to the lower wing and see where it passes beneath the steel beams.",
+        "album": true,
+        "figures": [
+          {
+            "image": "images/cc-model-overall.webp",
+            "title": "Courtyard view",
+            "caption": "The exposed frame steps down from two storeys to a single bay at the edge of the courtyard.",
+            "width": 1536,
+            "height": 1152
+          },
+          {
+            "image": "images/cc-model-team.webp",
+            "title": "The finished model",
+            "caption": "Two members of our team with the completed frame and planted courtyard.",
+            "width": 1152,
+            "height": 1536
+          },
+          {
+            "image": "images/cc-model-bays.webp",
+            "title": "Roof framing",
+            "caption": "The repeated roof members span between the deeper beams along the column lines.",
+            "width": 1536,
+            "height": 1152
+          },
+          {
+            "image": "images/cc-model-duct.webp",
+            "title": "Duct route",
+            "caption": "The silver duct runs beneath the joists along the narrow wing.",
+            "width": 1152,
+            "height": 1536
+          },
+          {
+            "image": "images/cc-model-overhead.webp",
+            "title": "Plan view",
+            "caption": "Seen from above, the frame turns around the open space beside the courtyard.",
+            "width": 1152,
+            "height": 1536
+          },
+          {
+            "image": "images/cc-model-junction.webp",
+            "title": "Bracing",
+            "caption": "Diagonal braces cross the end bay below the lower roof.",
+            "width": 1152,
+            "height": 1536
+          },
+          {
+            "image": "images/cc-model-section.webp",
+            "title": "Open section",
+            "caption": "The open side reveals the difference in height between the two-storey frame and the lower roof.",
+            "width": 1536,
+            "height": 1152
+          },
+          {
+            "image": "images/cc-model-presentation.webp",
+            "title": "Final presentation",
+            "caption": "We placed the model beneath the renderings, with architectural drawings on the left and structural and mechanical drawings on the right.",
+            "width": 1536,
+            "height": 1038
+          }
+        ]
       }
     ],
     "banner": "images/cc-banner.webp"

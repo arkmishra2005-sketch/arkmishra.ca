@@ -346,3 +346,46 @@ h1 .word{padding-right:.065em;margin-right:-.065em}
  .locations .halo{stroke-width:21}
 }
 
+
+/* Physical model and presentation photographs */
+.photoSection{container-type:inline-size}
+.album{display:grid;gap:clamp(30px,3vw,56px);margin-top:30px}
+.album .figureBtn{aspect-ratio:var(--shape);outline:none;background:var(--cool)}
+.album .figureBtn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.album .figureBtn img{transition:transform .6s var(--ease)}
+.album .figureBtn:hover img{transform:scale(1.025)}
+.modelPair,.modelDetails{display:flex;align-items:flex-start;gap:clamp(14px,1.45vw,26px)}
+.modelPair figure,.modelDetails figure{flex:var(--shape) 1 0}
+.modelDetails{gap:clamp(9px,.9vw,18px)}
+.modelDetails .fitIcon{width:27px; height:27px;right:7px;bottom:7px;font-size:12px;background:#051f4cba}
+.modelDetails figcaption{margin-top:9px}
+.modelDetails b{font-size:14px}
+.modelFinal{border-top:1px solid var(--line);padding-top:clamp(26px,3vw,56px)}
+.modelFinal figcaption{display:grid;grid-template-columns:30% 1fr;gap:14px;align-items:baseline;margin-top:17px}
+.modelFinal b{font-size:clamp(21px,1.85vw,31px);letter-spacing:-.04em;line-height:1.2}
+.modelFinal p{margin:0;max-width:65ch}
+@media(hover:hover){
+ .modelDetails .fitIcon{opacity:0;transition:opacity .24s}
+ .modelDetails button:is(:hover,:focus-visible) .fitIcon{opacity:1}
+}
+@container (max-width:685px){
+ .modelDetails{flex-wrap:wrap;row-gap:20px}
+ .modelDetails figure{flex-basis:calc(29% * var(--shape))}
+ .modelDetails b{font-size:13px}
+ .modelFinal figcaption{display:block}
+ .modelFinal p{margin-top:6px}
+}
+@container (max-width:520px){
+ .album{gap:24px;margin-top:22px}
+ .modelPair{display:grid;gap:22px}
+ .modelPair figure:nth-child(2){display:grid;grid-template-columns:46% 1fr;gap:18px;align-items:center}
+ .modelPair figure:nth-child(2) figcaption{margin-top:0}
+ .album .fitIcon{right:8px;bottom:8px;width:29px;height:29px;font-size:13px}
+ .modelDetails .fitIcon{display:none}
+ .modelDetails figcaption{margin-top:6px}
+ .modelDetails b{font-size:12px;line-height:1.35}
+}
+
+/* Mark the focused chapter at its number, including on a direct chapter link. */
+.scope:focus-visible{outline:none}
+.scope:focus-visible>h3 span{box-shadow:inset 0 -2px var(--blue)}

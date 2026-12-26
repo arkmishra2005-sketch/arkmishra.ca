@@ -303,6 +303,28 @@ printImage.onpointermove=e=>{
 printImage.onpointerup=printImage.onpointercancel=()=>{drag=null;viewport.classList.remove('dragging')}
 window.addEventListener('resize',()=>{if(zoom.open)resizeImage(1)})
 
+// Keep each photo at its own aspect ratio. The detail strip opens in the
+// same sequence as the other project drawings, with full captions on zoom.
+function photoAlbum(figures,photos){
+ const items=figures.map((f,i)=>{
+  const id=photos.push(f)-1
+  const ratio=Number(f.width)/Number(f.height)||1
+  const detail=i>=2&&i<figures.length-1
+  return `<figure style="--shape:${ratio}">
+   <button type="button" data-image="${id}" class="figureBtn" aria-label="Enlarge ${esc(f.title)}">
+    <img loading="lazy" decoding="async" src="${esc(f.preview||f.image)}" alt="${esc(f.title)}">
+    <span class="fitIcon">${icon('expand')}</span>
+   </button>
+   <figcaption><b>${esc(f.title)}</b>${detail?'':'<p>'+esc(f.caption)+'</p>'}</figcaption>
+  </figure>`
+ })
+ return `<div class="album">
+  <div class="modelPair reveal">${items.slice(0,2).join('')}</div>
+  <div class="modelDetails reveal">${items.slice(2,-1).join('')}</div>
+  <div class="modelFinal reveal">${items.at(-1)}</div>
+ </div>`
+}
+
 function reader(work){
  let lastHash='',active=-1
  const returnToIndex=()=>{
@@ -315,7 +337,8 @@ function reader(work){
   const hash=location.hash
   let slug
   try{slug=decodeURIComponent(hash.slice(1))}catch{slug=''}
-  const i=work.findIndex(p=>p.slug===slug)
+  const [project,chapter]=slug.split('/')
+  const i=work.findIndex(p=>p.slug===project)
   if(zoom.open)zoom.close()
   release(dialog)
   if(i<0){dialog.close();lastHash=hash;document.title=title;return}
@@ -343,6 +366,12 @@ function reader(work){
         </div>
         <p class="planNote" aria-live="polite"></p>
        </div>
+      </section>`
+    }
+    if(s.album&&figs.length>=4){
+      return `<section class="scope photoSection" tabindex="-1">
+       <h3><span>${num(j+1)}</span>${esc(s.heading)}</h3>
+       <p>${esc(s.body)}</p>${photoAlbum(figs,photos)}
       </section>`
     }
     const compareAt=s.compare?figs.findIndex((f,k)=>!f.wide && figs[k+1] && !figs[k+1].wide):-1
@@ -426,12 +455,20 @@ function reader(work){
   dialog.onscroll=()=>{if(!queued){queued=true;requestAnimationFrame(update)}}
   update()
   reveal(dialog)
+  if(chapter){
+   const target=sections.findIndex(s=>s.heading.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')===chapter)
+   if(target>=0)Promise.allSettled([document.fonts.ready,banner.decode()]).then(()=>{
+    if(!dialog.open||location.hash!==hash||!scopeList[target].isConnected)return
+    scopeList[target].scrollIntoView({block:'start',behavior:'instant'})
+    scopeList[target].focus({preventScroll:true})
+   })
+  }
  }
  window.addEventListener('hashchange',route)
  route()
 }
 async function start(){
- const response=await fetch('projects.json?v=3')
+ const response=await fetch('projects.json?v=4')
  if(!response.ok)throw Error('Missing project data')
  const work=await response.json()
  if(!work.length)throw Error('No projects')

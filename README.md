@@ -23,3 +23,9 @@ Fonts are served locally under the SIL Open Font License in fonts/OFL.txt. Bluep
 Blueprint mode is available on every featured cover. Move or drag to inspect the rendering, click or tap to change the lens size, or use the arrow keys and Escape.
 
 For the Cæmez floor plans, keep one figure per floor under Floor plans. The captions describe the routes. The shared key and SVG paths in plans.js use the exact pixel dimensions of the source drawings. Use a new filename if replacing a plan. Until it has a corresponding map, the section will display regular zoomable drawings. Do not add a duplicate overview sheet.
+
+## Photo sections
+
+Select Photo layout for a set of at least four photographs. The first two photos open together, the middle photos form a detail strip and the last one closes the section at full width. Enter each photo’s pixel width and height so the rows match the original proportions. Keep detail titles short. The zoom viewer includes the complete captions.
+
+To link to a specific chapter, append a slash and its lowercase hyphenated heading to the project link. For example, #caemez-community-centre/physical-model opens the model and presentation photographs.
