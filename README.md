@@ -1,17 +1,18 @@
-# Ark Mishra portfolio
+# Ark Mishra • Architectural Engineering
 
-## Publish a test site
+GitHub Pages serves the root of the main branch. Changes to main are public. Use a local server to preview edits before committing.
 
-This project uses the public arkmishra2005-sketch/arkmishra.ca repository. All committed content will be public. Review the bio, credits, contact details, and imagery before uploading. Extract the ZIP and put its contents at the repository root, including .pages.yml and .nojekyll. GitHub Desktop can commit the whole folder. Use Settings → Pages → Deploy from a branch → main → /(root). Test the github.io address before connecting any domain.
+## Add a project
 
-## Edit projects
-
-At https://app.pagescms.org/ connect the repository, select main, and open Portfolio projects. Add a list item with a unique lowercase, hyphenated slug. Avoid top, work, studies, about and contact. Choose a category, upload a landscape cover and optional gallery images, and select Featured to include it in the opening slides. Use web-sized images. Keep existing slugs stable for old links. Save to trigger Pages deployment. The image files live in images/ and the data lives in projects.json. Direct links to new projects use /#your-slug. The existing project folders preserve previous Google Sites links.
+1. In Pages CMS, select this repository and open Portfolio projects. Add a new item or edit an existing one. The same content lives in projects.json.
+2. Enter a title and a unique lowercase slug. Keep existing slugs stable. Reserve top, work, studies, about and contact for the homepage.
+3. Add a cover, category, design focus, short description, team credits and introduction. Separate team names with a vertical bar. Featured projects enter the opening carousel. Panorama preserves a very wide cover.
+4. Add sections in reading order. Each one has a heading, explanation and optional figures. Give each figure a title and a caption that describes what the drawing shows. Use Full row for an overview or wide section. For large files, upload a smaller preview with the same proportions. The viewer opens the full image.
+5. To compare two views, enable Compare on the section and add two consecutive regular figures with matching perspectives. Mark any earlier figures as Full row.
+6. Save to deploy. Direct links use the project slug after a hash. The legacy directories support older links to the portfolio.
 
 ## Local preview
 
-Run python -m http.server 8000 at the repository root and open http://localhost:8000. The separate standalone preview is a snapshot and does not need a server.
+Run python -m http.server 8000 in the repository root and visit http://localhost:8000. Check phone and desktop widths, keyboard navigation, zoom and project links. Do not commit private source PDFs or local build files.
 
-## Domain
-
-Keep Google Sites connected while reviewing. When ready, follow https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site and verify arkmishra.ca before switching. Save the current DNS and forwarding settings. Add www.arkmishra.ca to GitHub Pages before changing web records at the active DNS provider. Preserve mail and verification records. Test both hostnames, HTTPS and existing links before disconnecting Google Sites. If necessary restore the saved web records while Google Sites remains mapped.
+Fonts are served locally under the SIL Open Font License in fonts/OFL.txt. Blueprint mode calculates an illustrative edge trace from the cover in the browser.

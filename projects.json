@@ -7,24 +7,254 @@
     "location": "Cambridge, ON",
     "summary": "A gym, library and shared courtyard bring recreation and learning together under one roof. The design coordinates long-span framing, HVAC and life safety across two storeys.",
     "credits": "Ark Mishra | Ash Vijay | Chad Manalo | James Ryu",
-    "cover": "images/0-01.webp",
+    "cover": "images/caemez-entry.webp",
     "featured": true,
-    "gallery": [
-      "images/1-01.webp",
-      "images/1-02.webp",
-      "images/1-03.webp",
-      "images/1-04.webp",
-      "images/1-05.webp",
-      "images/1-06.webp",
-      "images/1-07.webp",
-      "images/1-08.webp",
-      "images/1-09.webp",
-      "images/1-10.webp",
-      "images/1-11.webp",
-      "images/1-12.webp",
-      "images/1-13.webp",
-      "images/1-14.webp"
-    ]
+    "course": "AE 300 · Architectural Engineering Studio I",
+    "brief": "A basketball court needs height and an uninterrupted span. A library needs quieter rooms and daylight. At Cambridge Sports Park, the project brings both under one roof. A two-storey concourse links the gym to the library, café, multipurpose rooms and courtyard. It also gives visitors a view of the activity above and below them.",
+    "sections": [
+      {
+        "heading": "Public spaces",
+        "body": "The entrance opens onto a shared route through the building. A visitor can stop at the café, find the library stair or head out to the courtyard without crossing the gym floor.",
+        "figures": [
+          {
+            "image": "images/1-01.webp",
+            "title": "The courtyard",
+            "caption": "The two wings frame a sheltered outdoor room between the building and the playing fields.",
+            "wide": true,
+            "width": 1280,
+            "height": 581
+          },
+          {
+            "image": "images/room-2.webp",
+            "title": "Entrance lobby",
+            "caption": "The stair sits against the glazed wall, making the route upstairs visible from the front doors.",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "image": "images/room-3.webp",
+            "title": "Concourse and café",
+            "caption": "Seating beside the circulation route gives spectators a place to wait without blocking the entrance.",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "image": "images/room-4.webp",
+            "title": "Library",
+            "caption": "The stair and perimeter glazing connect the library’s two levels and bring light into the reading areas.",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "image": "images/room-5.webp",
+            "title": "Multipurpose room",
+            "caption": "A separate room accommodates informal games and group activities alongside the main gym.",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "image": "images/room-6.webp",
+            "title": "Gymnasium",
+            "caption": "The court stays clear of interior columns. The exposed roof structure leaves the relationship between trusses, lighting and ducts visible.",
+            "wide": true,
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      },
+      {
+        "heading": "Site context",
+        "body": "The building sits between existing recreation facilities and the playing fields. The key plan shows its place in the park, while the site plan resolves the approach from Shearson Crescent.",
+        "figures": [
+          {
+            "image": "images/site.webp",
+            "title": "A003 · Cambridge Sports Park",
+            "caption": "Trace the paths between the existing facilities, shared parking and the new courtyard.",
+            "preview": "images/site-sm.webp",
+            "width": 3173,
+            "height": 2819
+          },
+          {
+            "image": "images/approach.webp",
+            "title": "A004 · Arrival and solar study",
+            "caption": "Compare the public entrance with the service route. The diagrams below track shadows across the site.",
+            "preview": "images/approach-sm.webp",
+            "width": 3192,
+            "height": 2819
+          }
+        ]
+      },
+      {
+        "heading": "Architectural design",
+        "body": "At ground level the court and library sit on either side of the concourse. Upstairs, the plan wraps around the tall spaces. The same change in scale appears outside, where the solid gym walls meet the glazed entrance.",
+        "figures": [
+          {
+            "image": "images/a101.webp",
+            "title": "A101 · Ground floor",
+            "caption": "Follow the main entrance past the central gathering space to the gym, changerooms and library.",
+            "preview": "images/a101-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/a102.webp",
+            "title": "A102 · Upper floor",
+            "caption": "The large opening over the court explains why the upper floor concentrates circulation and rooms along its edge.",
+            "preview": "images/a102-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/1-13.webp",
+            "title": "Programme by floor",
+            "caption": "Read the two levels together to see which uses stack and where the double-height volumes interrupt the floor plate.",
+            "wide": true,
+            "width": 1280,
+            "height": 772
+          },
+          {
+            "image": "images/a201.webp",
+            "title": "A201 · Elevations and sections",
+            "caption": "Masonry, glazing and the projecting canopy distinguish the entrance from the wider span of the gym.",
+            "preview": "images/a201-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/a202.webp",
+            "title": "A202 · Cross sections",
+            "caption": "Compare the height over the court with the two occupied levels and the viewing area beside it.",
+            "preview": "images/a202-sm.webp",
+            "width": 3192,
+            "height": 2819
+          }
+        ]
+      },
+      {
+        "heading": "Building enclosure",
+        "body": "The wall sections follow the exterior from the foundation to the parapet. The larger details isolate the places where one assembly hands off to another, particularly at glazing, the roof edge and changes in cladding.",
+        "figures": [
+          {
+            "image": "images/a301.webp",
+            "title": "A301 · Wall sections",
+            "caption": "Compare the sill, slab edge and parapet across the different wall types.",
+            "preview": "images/a301-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/a302.webp",
+            "title": "A302 · Roof and wall interfaces",
+            "caption": "Follow the insulation around the roof edge and down to the supporting wall.",
+            "preview": "images/a302-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/a303.webp",
+            "title": "A303 · Curtain wall connections",
+            "caption": "The enlarged junctions show how the seals and flashings meet the glazing frame.",
+            "preview": "images/a303-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/a002.webp",
+            "title": "A002 · Assemblies and schedules",
+            "caption": "Use the assembly references to relate the section tags to the materials and equipment in the schedules.",
+            "preview": "images/a002-sm.webp",
+            "width": 2684,
+            "height": 2819
+          }
+        ]
+      },
+      {
+        "heading": "Structural system",
+        "body": "The court calls for a clear span. The smaller rooms can use shorter bays, so the framing changes at the edge of the gym. The plans locate those supports and the load diagrams follow the forces into the foundations.",
+        "figures": [
+          {
+            "image": "images/s100.webp",
+            "title": "S100 · Foundation plan",
+            "caption": "The footing layout locates the support points beneath the column grid.",
+            "preview": "images/s100-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/s101.webp",
+            "title": "S101 · First level",
+            "caption": "Compare the perimeter of the court with the closer spacing of supports in the adjoining wing.",
+            "preview": "images/s101-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/s102.webp",
+            "title": "S102 · Upper framing",
+            "caption": "The repeating roof members cross the gym while the adjoining bays follow the smaller rooms.",
+            "preview": "images/s102-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/s104.webp",
+            "title": "S104 · Connections",
+            "caption": "These details enlarge the plates, bolts and stiffeners at the ends of the steel members.",
+            "preview": "images/s104-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/s103.webp",
+            "title": "S103 · Load paths",
+            "caption": "Read the applied and transferred loads in sequence from the roof and floor members to the vertical supports.",
+            "wide": true,
+            "preview": "images/s103-sm.webp",
+            "width": 3192,
+            "height": 2819
+          }
+        ]
+      },
+      {
+        "heading": "Mechanical system",
+        "body": "The gym, library and multipurpose areas have different ceiling heights and patterns of use. The duct layouts separate their air distribution. The coordination section checks where the rooftop equipment and branches can sit relative to the steel framing.",
+        "figures": [
+          {
+            "image": "images/m101.webp",
+            "title": "M101 · Ground-floor distribution",
+            "caption": "Follow the colour-coded supply, return and exhaust routes through the occupied rooms and service areas.",
+            "preview": "images/m101-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/m102.webp",
+            "title": "M102 · Upper-floor distribution",
+            "caption": "The branches over the court cover a much wider bay than the runs serving the library and adjacent rooms.",
+            "preview": "images/m102-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/m103.webp",
+            "title": "M103 · Gym ceiling",
+            "caption": "The reflected ceiling plan coordinates the air outlets, return grilles, fans and sprinkler rows over the court.",
+            "preview": "images/m103-sm.webp",
+            "width": 3192,
+            "height": 2819
+          },
+          {
+            "image": "images/m104.webp",
+            "title": "M104 · Services and structure",
+            "caption": "The axonometric shows the rooftop unit and duct drops. The section below checks the route past the truss.",
+            "preview": "images/m104-sm.webp",
+            "width": 3192,
+            "height": 2819
+          }
+        ]
+      }
+    ],
+    "thumbnail": "images/0-01.webp"
   },
   {
     "title": "Alleyway Apartment",
@@ -36,17 +266,116 @@
     "credits": "Ark Mishra",
     "cover": "images/0-02.webp",
     "featured": true,
-    "gallery": [
-      "images/2-00.webp",
-      "images/2-01.webp",
-      "images/2-02.webp",
-      "images/2-03.webp",
-      "images/2-04.webp",
-      "images/2-06.webp",
-      "images/2-07.webp",
-      "images/2-08.webp",
-      "images/2-10.webp",
-      "images/2-11.webp"
+    "course": "Independent housing study",
+    "brief": "Could a rear lane accommodate a second home without displacing the house or its parking? This Calgary study proposes a two-bedroom, two-bath rental suite over a rebuilt three-car garage. The new household would have its own entry and access to the schools, parks and transit already serving the neighbourhood.",
+    "sections": [
+      {
+        "heading": "Elevations and plan",
+        "body": "The lane and backyard call for different levels of openness. Large windows bring daylight to the kitchen and living room on the lane side. The quieter bedroom side has fewer openings facing neighbouring yards.",
+        "figures": [
+          {
+            "image": "images/2-00.webp",
+            "title": "Lane elevation",
+            "caption": "The three garage doors stay at grade. Siding, stone and a row of windows give the apartment a distinct upper storey.",
+            "width": 1280,
+            "height": 955
+          },
+          {
+            "image": "images/2-01.webp",
+            "title": "Rear elevation",
+            "caption": "Bedroom windows balance daylight and ventilation with privacy across the property line.",
+            "width": 1280,
+            "height": 954
+          },
+          {
+            "image": "images/2-02.webp",
+            "title": "Two bedrooms, two bathrooms",
+            "caption": "A central living area keeps circulation short. Laundry, a pantry and a private stair fit within the garage footprint.",
+            "wide": true,
+            "width": 1280,
+            "height": 747
+          }
+        ]
+      },
+      {
+        "heading": "Existing conditions",
+        "body": "The lot sits near Tarawood Road NE and 80 Avenue NE. Access from the lane lets the suite operate independently of the main house.",
+        "figures": [
+          {
+            "image": "images/2-03.webp",
+            "title": "Community site plan",
+            "caption": "Locate the rear lane in relation to the house, sidewalk and surrounding street network.",
+            "wide": true,
+            "width": 1280,
+            "height": 1030
+          },
+          {
+            "image": "images/2-04.webp",
+            "title": "Existing garage",
+            "caption": "The current garage occupies the rear edge of the lot with no living space above.",
+            "width": 1280,
+            "height": 859
+          },
+          {
+            "image": "images/2-05.webp",
+            "title": "Proposed apartment",
+            "caption": "The replacement adds a full residential level while retaining all three parking bays.",
+            "width": 1280,
+            "height": 859
+          }
+        ],
+        "compare": true
+      },
+      {
+        "heading": "Section studies",
+        "body": "The section tests how a tenant can reach the suite without walking through a parking bay. Placing equipment under the stairs frees up the upper floor for living space.",
+        "figures": [
+          {
+            "image": "images/2-06.webp",
+            "title": "Kitchen over parking",
+            "caption": "The cut through the building shows how the open kitchen and living room sit over three vehicle bays.",
+            "wide": true,
+            "width": 1280,
+            "height": 828
+          },
+          {
+            "image": "images/2-07.webp",
+            "title": "Garage and entry",
+            "caption": "The suite entrance remains separate from the enclosed parking space.",
+            "width": 1033,
+            "height": 1211
+          },
+          {
+            "image": "images/2-08.webp",
+            "title": "Stair and services",
+            "caption": "The electric water heater and electrical panel occupy space beneath the private stair.",
+            "width": 1280,
+            "height": 657
+          }
+        ]
+      },
+      {
+        "heading": "Rental study",
+        "body": "Conversations with AM/PM Properties informed the study’s assumptions about demand for two-bedroom homes with covered parking near transit and schools. The figures below are early project estimates. They exclude a full assessment of financing, vacancy and operating costs.",
+        "figures": [
+          {
+            "image": "images/2-10.webp",
+            "title": "Construction and rent assumptions",
+            "caption": "The study pairs an estimated construction cost of $100,000–$150,000 with monthly rents of $1,500–$1,700.",
+            "wide": true,
+            "width": 1280,
+            "height": 380
+          },
+          {
+            "image": "images/2-11.webp",
+            "title": "Gross rental income",
+            "caption": "The monthly range implies $18,000–$20,400 per year before expenses. The simple payback shown depends on the assumed costs and rents.",
+            "wide": true,
+            "width": 877,
+            "height": 315
+          }
+        ]
+      }
     ]
   },
   {
@@ -59,12 +388,52 @@
     "credits": "Ark Mishra | James Ryu",
     "cover": "images/0-03.webp",
     "featured": true,
-    "gallery": [
-      "images/3-00.webp",
-      "images/3-01.webp",
-      "images/3-02.webp",
-      "images/3-03.webp"
-    ]
+    "course": "AE 205 · Solid Mechanics II",
+    "brief": "The brief was to replace the CPH pedestrian crossing on the University of Waterloo campus. We studied frames, arches and suspended systems before developing a cable-supported crossing. Keeping the route clear over the road made the relationship between cable geometry and tower height central to the design.",
+    "sections": [
+      {
+        "heading": "Campus crossing",
+        "body": "The plan establishes where people enter and leave the bridge. The Revit study then tests the span against roadway clearance, adjacent buildings and the pedestrian route.",
+        "figures": [
+          {
+            "image": "images/3-00.webp",
+            "title": "Site plan",
+            "caption": "Follow the path across the roadway and through the connections on either side.",
+            "width": 619,
+            "height": 619
+          },
+          {
+            "image": "images/3-01.webp",
+            "title": "Revit model",
+            "caption": "The oblique view sets the towers and cable profile against the road below.",
+            "width": 868,
+            "height": 868
+          }
+        ]
+      },
+      {
+        "heading": "Structural analysis",
+        "body": "The deck loads reach the main cables through hangers. Cable tension introduces compression in the supporting columns. The mechanics study considers both the movement of the span in service and the potential for the columns to buckle.",
+        "figures": [
+          {
+            "image": "images/3-03.webp",
+            "title": "Cable geometry and supports",
+            "caption": "The annotations distinguish the hangers, main cables and steel supports that carry the crossing.",
+            "wide": true,
+            "width": 1280,
+            "height": 608
+          },
+          {
+            "image": "images/3-02.webp",
+            "title": "Calculation summary",
+            "caption": "The check considers the steel members and support conditions under the assumptions listed in the study.",
+            "width": 1067,
+            "height": 1067
+          }
+        ]
+      }
+    ],
+    "panorama": true
   },
   {
     "title": "Oasis @ PHX",
@@ -76,29 +445,190 @@
     "credits": "Ark Mishra | Ash Vijay | Amira Bashbishi | Maria Soliman",
     "cover": "images/0-04.webp",
     "featured": true,
-    "gallery": [
-      "images/4-01.webp",
-      "images/4-02.webp",
-      "images/4-03.webp",
-      "images/4-04.webp",
-      "images/4-05.webp",
-      "images/4-06.webp",
-      "images/4-07.webp",
-      "images/4-08.webp",
-      "images/4-09.webp",
-      "images/4-10.webp",
-      "images/4-11.webp",
-      "images/4-12.webp",
-      "images/4-13.webp",
-      "images/4-14.webp",
-      "images/4-16.webp",
-      "images/4-17.webp",
-      "images/4-18.webp",
-      "images/4-19.webp",
-      "images/4-20.webp",
-      "images/4-22.webp",
-      "images/4-23.webp",
-      "images/4-24.webp"
+    "course": "AE 225 · Environmental Building Systems Studio",
+    "brief": "How can a library in Phoenix bring in daylight without taking on an excessive cooling load? The north façade opens to the reading rooms. Two-metre roof overhangs, more opaque walls on exposed elevations and a shaded perimeter limit the sun reaching the glass.",
+    "sections": [
+      {
+        "heading": "Library spaces",
+        "body": "The roof and perimeter frame give the library a shaded edge. Inside, open shelving connects the shared reading areas, while enclosed rooms keep group discussions separate from quiet work.",
+        "figures": [
+          {
+            "image": "images/4-01.webp",
+            "title": "Rear elevation",
+            "caption": "The sloping roof carries the photovoltaic array. A repeating timber frame shades the outer wall.",
+            "wide": true,
+            "width": 1280,
+            "height": 719
+          },
+          {
+            "image": "images/4-02.webp",
+            "title": "Children’s area",
+            "caption": "Low shelves give children access to books while keeping sightlines open across the room.",
+            "width": 1280,
+            "height": 855
+          },
+          {
+            "image": "images/4-03.webp",
+            "title": "Shared reading room",
+            "caption": "Tables close to the glazing and seating deeper in the plan offer different light levels.",
+            "width": 1039,
+            "height": 695
+          },
+          {
+            "image": "images/4-04.webp",
+            "title": "Group study room",
+            "caption": "A glazed partition allows visual contact with the library while enclosing conversations.",
+            "width": 1173,
+            "height": 781
+          }
+        ]
+      },
+      {
+        "heading": "Climate response",
+        "body": "The summer design calculation estimated about 47 kW of heat gain. Solar radiation accounted for nearly 46% of the total. That made the orientation of glazing and the depth of shade two of the most consequential early design decisions.",
+        "figures": [
+          {
+            "image": "images/4-05.webp",
+            "title": "Phoenix climate",
+            "caption": "High summer temperatures and dry air shaped both the façade and the cooling system.",
+            "width": 1024,
+            "height": 952
+          },
+          {
+            "image": "images/4-06.webp",
+            "title": "Solar exposure",
+            "caption": "The annual radiation profile identifies the months with the highest solar intensity.",
+            "width": 1280,
+            "height": 624
+          },
+          {
+            "image": "images/4-07.webp",
+            "title": "Relative humidity",
+            "caption": "Low humidity during much of the cooling season makes evaporation useful for precooling.",
+            "width": 1280,
+            "height": 517
+          },
+          {
+            "image": "images/4-08.webp",
+            "title": "Dry and wet bulb temperatures",
+            "caption": "The gap between the series indicates the potential for evaporative cooling.",
+            "width": 1084,
+            "height": 555
+          },
+          {
+            "image": "images/4-09.webp",
+            "title": "Sun path",
+            "caption": "The plan links solar orientation to the location of windows and roof projections.",
+            "width": 1181,
+            "height": 961
+          },
+          {
+            "image": "images/4-10.webp",
+            "title": "Cooling demand and solar output",
+            "caption": "Midday generation overlaps part of the daytime cooling demand. The curves show how much demand remains outside the generation peak.",
+            "width": 1280,
+            "height": 722
+          },
+          {
+            "image": "images/4-11.webp",
+            "title": "Photovoltaic roof",
+            "caption": "The south-facing slope provides a continuous surface for the array above the library.",
+            "wide": true,
+            "width": 1280,
+            "height": 853
+          }
+        ]
+      },
+      {
+        "heading": "Mechanical system",
+        "body": "An indirect evaporative cooler precools outdoor air without adding moisture to the supply stream. A variable-speed heat pump provides the remaining cooling and winter heating. The studio design targets 22–24 °C while protecting the book collection from excess humidity.",
+        "figures": [
+          {
+            "image": "images/4-12.webp",
+            "title": "West service zone",
+            "caption": "The mechanical equipment sits near the perimeter, away from the main reading rooms.",
+            "width": 1280,
+            "height": 878
+          },
+          {
+            "image": "images/4-13.webp",
+            "title": "Indirect cooling",
+            "caption": "A heat exchanger separates the evaporating water from the supply air.",
+            "width": 1280,
+            "height": 356
+          },
+          {
+            "image": "images/4-14.webp",
+            "title": "Air distribution",
+            "caption": "Short branches from the main trunk serve the reading areas and perimeter glazing. The return route leads back toward the equipment.",
+            "wide": true,
+            "width": 892,
+            "height": 638
+          }
+        ]
+      },
+      {
+        "heading": "Architectural drawings",
+        "body": "The north and south elevations show opposite strategies for solar control. The sections then connect those decisions to the roof, exposed timber and space for ducts.",
+        "figures": [
+          {
+            "image": "images/4-16.webp",
+            "title": "North elevation",
+            "caption": "The deep roof shades the glazed reading-room frontage.",
+            "width": 1280,
+            "height": 481
+          },
+          {
+            "image": "images/4-17.webp",
+            "title": "South elevation",
+            "caption": "A more opaque wall protects the sun-facing edge and conceals service spaces.",
+            "width": 1280,
+            "height": 529
+          },
+          {
+            "image": "images/4-18.webp",
+            "title": "West elevation",
+            "caption": "Limited glazing reduces exposure to low afternoon sun.",
+            "width": 1280,
+            "height": 396
+          },
+          {
+            "image": "images/4-19.webp",
+            "title": "East elevation",
+            "caption": "The timber frame and projecting roof shelter the smaller windows.",
+            "width": 1280,
+            "height": 396
+          },
+          {
+            "image": "images/4-20.webp",
+            "title": "North–south section",
+            "caption": "The roof pitch sets the depth of the overhang and the height of the reading room.",
+            "width": 1280,
+            "height": 484
+          },
+          {
+            "image": "images/4-22.webp",
+            "title": "East–west section",
+            "caption": "The coloured layers locate the air distribution system within the structural depth.",
+            "width": 1238,
+            "height": 646
+          },
+          {
+            "image": "images/4-23.webp",
+            "title": "Roof, wall and slab",
+            "caption": "The assembly key identifies the layers that limit heat flow through the enclosure.",
+            "width": 1180,
+            "height": 335
+          },
+          {
+            "image": "images/4-24.webp",
+            "title": "Performance study",
+            "caption": "The graphic summarises the studio model’s estimated changes in cooling demand and comfort.",
+            "width": 1280,
+            "height": 703
+          }
+        ]
+      }
     ]
   },
   {
@@ -111,28 +641,178 @@
     "credits": "Ark Mishra | Chad Manalo | Luanna Pereira | Nolan Stewart | Romtin Tchavoshi",
     "cover": "images/0-05.webp",
     "featured": false,
-    "gallery": [
-      "images/5-00.webp",
-      "images/5-01.webp",
-      "images/5-02.webp",
-      "images/5-03.webp",
-      "images/5-04.webp",
-      "images/5-05.webp",
-      "images/5-06.webp",
-      "images/5-07.webp",
-      "images/5-09.webp",
-      "images/5-10.webp",
-      "images/5-11.webp",
-      "images/5-12.webp",
-      "images/5-13.webp",
-      "images/5-14.webp",
-      "images/5-15.webp",
-      "images/5-16.webp",
-      "images/5-17.webp",
-      "images/5-18.webp",
-      "images/5-19.webp",
-      "images/5-20.webp",
-      "images/5-21.webp"
+    "course": "AE 200 · Enclosure Design Studio",
+    "brief": "The 1965 Modern Languages Building at Waterloo has a distinctive rhythm of triangular windows. The retrofit keeps that rhythm and changes the depth of the frames, the glazing and the insulation behind them. The design question was how to improve the envelope without erasing the building’s identity.",
+    "sections": [
+      {
+        "heading": "Original and proposed",
+        "body": "The masonry and narrow windows of the original building set out the spacing of the new façade. Projecting frames add shadow and give the windows a deeper edge.",
+        "figures": [
+          {
+            "image": "images/5-00.webp",
+            "title": "Existing elevation",
+            "caption": "Masonry piers, a concrete base and narrow vertical windows define the original corner.",
+            "width": 1184,
+            "height": 665
+          },
+          {
+            "image": "images/5-01.webp",
+            "title": "Recladding proposal",
+            "caption": "Compare the window spacing and the projected surrounds at the same corner.",
+            "width": 1280,
+            "height": 719
+          },
+          {
+            "image": "images/5-02.webp",
+            "title": "Campus approach",
+            "caption": "The Lumion view tests how the projecting frames read from the pedestrian path.",
+            "wide": true,
+            "width": 952,
+            "height": 525
+          },
+          {
+            "image": "images/5-04.webp",
+            "title": "Projecting frame",
+            "caption": "The angled reveal deepens the shadow beside each window.",
+            "width": 457,
+            "height": 457
+          },
+          {
+            "image": "images/5-05.webp",
+            "title": "Corner glazing",
+            "caption": "The change in plane shows how the new window meets the adjacent opaque wall.",
+            "width": 460,
+            "height": 460
+          },
+          {
+            "image": "images/5-06.webp",
+            "title": "Shared workspace",
+            "caption": "The wider glazed area admits light into a shared work area.",
+            "width": 235,
+            "height": 235
+          },
+          {
+            "image": "images/5-07.webp",
+            "title": "Individual workspace",
+            "caption": "At a desk, the depth of the surround affects both privacy and the view out.",
+            "width": 235,
+            "height": 235
+          }
+        ],
+        "compare": true
+      },
+      {
+        "heading": "Thermal analysis",
+        "body": "The AE 280 laboratory work used infrared imaging to locate surface temperature differences near frames, wall junctions and exposed structure. Those areas became priorities for detailing the new insulation and air barrier.",
+        "figures": [
+          {
+            "image": "images/5-09.webp",
+            "title": "Infrared survey",
+            "caption": "The contrast between frames and adjacent walls identifies junctions to investigate for heat loss.",
+            "wide": true,
+            "width": 408,
+            "height": 408
+          },
+          {
+            "image": "images/5-10.webp",
+            "title": "Existing interfaces",
+            "caption": "The annotations locate changes in material where the thermal layer needs attention.",
+            "width": 417,
+            "height": 417
+          },
+          {
+            "image": "images/5-11.webp",
+            "title": "Proposed wall geometry",
+            "caption": "Insulation continues behind the projecting frame to reduce local heat loss.",
+            "width": 215,
+            "height": 215
+          }
+        ]
+      },
+      {
+        "heading": "Window studies",
+        "body": "The project tested the shape of the window surround at different times of day. Increasing its depth can shade the glass, but it can also narrow the view from a desk.",
+        "figures": [
+          {
+            "image": "images/5-12.webp",
+            "title": "Repeated window module",
+            "caption": "The façade keeps the original vertical proportions.",
+            "width": 1280,
+            "height": 830
+          },
+          {
+            "image": "images/5-13.webp",
+            "title": "Changing the angle",
+            "caption": "Compare the shadow lines on each side of the glazing as the frame turns.",
+            "width": 457,
+            "height": 457
+          },
+          {
+            "image": "images/5-14.webp",
+            "title": "Morning sun",
+            "caption": "Low sun reaches the reveal from the side. The vertical fins provide the first line of shade.",
+            "width": 479,
+            "height": 479
+          },
+          {
+            "image": "images/5-15.webp",
+            "title": "Midday sun",
+            "caption": "At a higher solar angle, the top edge of the surround becomes more important.",
+            "width": 317,
+            "height": 317
+          }
+        ]
+      },
+      {
+        "heading": "Wall construction",
+        "body": "The new wall uses a ventilated cladding cavity and exterior polyisocyanurate insulation. At each opening, the support brackets, flashing and glazing frame have to meet without interrupting drainage.",
+        "figures": [
+          {
+            "image": "images/5-16.webp",
+            "title": "Window plan",
+            "caption": "The angle of the projection follows the window module and the structural grid.",
+            "width": 691,
+            "height": 691
+          },
+          {
+            "image": "images/5-17.webp",
+            "title": "Support framing",
+            "caption": "The sketch isolates the steel that carries the projecting surround.",
+            "width": 285,
+            "height": 328
+          },
+          {
+            "image": "images/5-18.webp",
+            "title": "Frame junctions",
+            "caption": "Trace the flashing and thermal break around the changes in wall direction.",
+            "wide": true,
+            "width": 478,
+            "height": 478
+          },
+          {
+            "image": "images/5-19.webp",
+            "title": "Layered wall section",
+            "caption": "The section places the water barrier, exterior insulation and cavity outside the stud backup.",
+            "width": 841,
+            "height": 472
+          },
+          {
+            "image": "images/5-20.webp",
+            "title": "Assembly comparison",
+            "caption": "The project’s calculated values are R-42.5 for the roof and R-54 for the wall.",
+            "width": 373,
+            "height": 329
+          },
+          {
+            "image": "images/5-21.webp",
+            "title": "Arrival at Modern Languages",
+            "caption": "The final view places the repeated modules behind the existing campus sign.",
+            "wide": true,
+            "width": 1280,
+            "height": 746
+          }
+        ]
+      }
     ]
   },
   {
@@ -145,17 +825,97 @@
     "credits": "Ark Mishra | Betty Tao | Christina Dang | Irene Xu",
     "cover": "images/0-06.webp",
     "featured": false,
-    "gallery": [
-      "images/6-00.webp",
-      "images/6-01.webp",
-      "images/6-02.webp",
-      "images/6-03.webp",
-      "images/6-04.webp",
-      "images/6-05.webp",
-      "images/6-06.webp",
-      "images/6-07.webp",
-      "images/6-08.webp",
-      "images/6-09.webp"
+    "course": "AE 200 · Enclosure Design Studio",
+    "brief": "A simple workshop becomes a test of four different cladding systems. Brick, wood, limestone and concrete panels each need a different attachment. The design keeps the drainage and insulation layers continuous as the finish changes.",
+    "sections": [
+      {
+        "heading": "Structural frame",
+        "body": "Double-pitched roof trusses span the work area. Wide-flange beams and 200 × 200 mm hollow steel columns support the roof and leave the workshop floor clear.",
+        "figures": [
+          {
+            "image": "images/6-00.webp",
+            "title": "Steel frame",
+            "caption": "The axonometric separates the primary columns and beams from the repeating roof members.",
+            "width": 1280,
+            "height": 701
+          },
+          {
+            "image": "images/6-09.webp",
+            "title": "Enclosed model",
+            "caption": "The Revit model sets the wall panels and large door openings against the structural bays.",
+            "width": 873,
+            "height": 373
+          }
+        ]
+      },
+      {
+        "heading": "Envelope strategy",
+        "body": "Each cutaway shows the path from the outer finish to the supporting wall. The cavity provides room for drainage, while the attachments transfer the weight of the cladding back to the structure.",
+        "figures": [
+          {
+            "image": "images/6-01.webp",
+            "title": "Brick veneer",
+            "caption": "The lintel, sill and flashing work together to direct water out of the drainage cavity.",
+            "width": 541,
+            "height": 614
+          },
+          {
+            "image": "images/6-02.webp",
+            "title": "Wood siding",
+            "caption": "A ventilated rainscreen allows the horizontal siding to dry over the insulated masonry backup.",
+            "width": 544,
+            "height": 579
+          },
+          {
+            "image": "images/6-03.webp",
+            "title": "Limestone veneer",
+            "caption": "Clips and rails support the heavier stone across the ventilated space.",
+            "width": 517,
+            "height": 555
+          },
+          {
+            "image": "images/6-04.webp",
+            "title": "Concrete panels",
+            "caption": "The attachment points show where the panel supports cross the insulation.",
+            "width": 594,
+            "height": 567
+          }
+        ]
+      },
+      {
+        "heading": "Architectural elevations",
+        "body": "The gable ends accommodate entry and loading. Along the longer walls the same materials wrap the uninterrupted workshop bays.",
+        "figures": [
+          {
+            "image": "images/6-05.webp",
+            "title": "North elevation",
+            "caption": "The roof projects above the overhead door and the adjoining brick and stone.",
+            "width": 1280,
+            "height": 721
+          },
+          {
+            "image": "images/6-06.webp",
+            "title": "South elevation",
+            "caption": "Panels, masonry and horizontal siding meet around the main entrance.",
+            "width": 1280,
+            "height": 721
+          },
+          {
+            "image": "images/6-07.webp",
+            "title": "East elevation",
+            "caption": "The long wall shows how the cladding courses align between openings.",
+            "width": 1280,
+            "height": 721
+          },
+          {
+            "image": "images/6-08.webp",
+            "title": "West elevation",
+            "caption": "Windows introduce daylight along the service side of the workshop.",
+            "width": 1280,
+            "height": 721
+          }
+        ]
+      }
     ]
   },
   {
@@ -168,20 +928,155 @@
     "credits": "Ark Mishra | Mya Chin | Ramish Tariq | Zoya Siddiqui",
     "cover": "images/0-07.webp",
     "featured": false,
-    "gallery": [
-      "images/7-00.webp",
-      "images/7-01.webp",
-      "images/7-02.webp",
-      "images/7-05.webp",
-      "images/7-06.webp",
-      "images/7-07.webp",
-      "images/7-08.webp",
-      "images/7-09.webp",
-      "images/7-11.webp",
-      "images/7-13.webp",
-      "images/7-14.webp",
-      "images/7-15.webp",
-      "images/7-16.webp"
+    "course": "AE 125 · Structural Design Studio",
+    "brief": "At the eastern entrance to Waterloo Park, a curved timber pavilion shelters pedestrians and displays local art. The project uses the gaps between the slats to frame views into the park and the solid stretches of wall to hang work.",
+    "sections": [
+      {
+        "heading": "Setting and form",
+        "body": "The enclosure curves back on itself to form sheltered pockets along an open route. People can stop to look at artwork without closing off the path.",
+        "figures": [
+          {
+            "image": "images/7-00.webp",
+            "title": "Gallery approach",
+            "caption": "The raised roof follows the curved line of the timber screen.",
+            "wide": true,
+            "width": 1085,
+            "height": 349
+          },
+          {
+            "image": "images/7-01.webp",
+            "title": "Site drawing",
+            "caption": "The plan locates the pavilion alongside existing paths and planting.",
+            "width": 1280,
+            "height": 876
+          },
+          {
+            "image": "images/7-02.webp",
+            "title": "Waterloo Park",
+            "caption": "The wider map places the gallery near the eastern approach to the park.",
+            "width": 1280,
+            "height": 876
+          }
+        ]
+      },
+      {
+        "heading": "Plans and sections",
+        "body": "The glulam roof follows the curve of the gallery. A second rhythm of narrow vertical slats filters sunlight between the spruce columns.",
+        "figures": [
+          {
+            "image": "images/7-03.webp",
+            "title": "Pavilion plan",
+            "caption": "The changing width of the path creates places to pause near the displays.",
+            "width": 1280,
+            "height": 923
+          },
+          {
+            "image": "images/7-04.webp",
+            "title": "Roof framing plan",
+            "caption": "The curved edge beams collect the repeating secondary members.",
+            "width": 1280,
+            "height": 924
+          },
+          {
+            "image": "images/7-05.webp",
+            "title": "East–west section",
+            "caption": "The cut passes through the roof, columns and open circulation zone.",
+            "width": 1280,
+            "height": 578
+          },
+          {
+            "image": "images/7-06.webp",
+            "title": "North–south section",
+            "caption": "The roof projects past the enclosure to shelter seating and exhibits.",
+            "width": 1280,
+            "height": 570
+          },
+          {
+            "image": "images/7-07.webp",
+            "title": "Rhino model",
+            "caption": "The open ends invite visitors through the slatted enclosure.",
+            "width": 1280,
+            "height": 683
+          },
+          {
+            "image": "images/7-08.webp",
+            "title": "Exploded roof",
+            "caption": "The separated layers show the order of the roof surface, framing and supports.",
+            "width": 1280,
+            "height": 963
+          },
+          {
+            "image": "images/7-09.webp",
+            "title": "Shadow study",
+            "caption": "The pattern on the ground changes as the slats turn along the curve.",
+            "wide": true,
+            "width": 1280,
+            "height": 508
+          }
+        ]
+      },
+      {
+        "heading": "Timber connections",
+        "body": "The primary columns transfer loads into a concrete slab through knife plates. The smaller slats use pinned connections. That distinction allows artwork to change without altering the primary frame.",
+        "figures": [
+          {
+            "image": "images/7-10.webp",
+            "title": "Column base",
+            "caption": "A steel knife plate anchors the spruce column to the concrete.",
+            "width": 656,
+            "height": 894
+          },
+          {
+            "image": "images/7-11.webp",
+            "title": "Vertical slat",
+            "caption": "The pin holds the infill between the main columns.",
+            "width": 745,
+            "height": 1014
+          },
+          {
+            "image": "images/7-12.webp",
+            "title": "Display fixing",
+            "caption": "The mounting assembly provides a separate attachment for interchangeable artwork.",
+            "width": 845,
+            "height": 1151
+          },
+          {
+            "image": "images/7-13.webp",
+            "title": "Load path",
+            "caption": "The roof framing bears on columns around the perimeter of the slab.",
+            "width": 1072,
+            "height": 682
+          }
+        ]
+      },
+      {
+        "heading": "Physical model",
+        "body": "A laser-cut MDF model tests the slat spacing at eye level and the continuity of the curved roof from outside.",
+        "figures": [
+          {
+            "image": "images/7-14.webp",
+            "title": "Inside the screen",
+            "caption": "The close view shows the patches of light between adjacent slats.",
+            "wide": true,
+            "width": 1220,
+            "height": 950
+          },
+          {
+            "image": "images/7-15.webp",
+            "title": "Roof profile",
+            "caption": "The uninterrupted edge helps the roof read as one plane.",
+            "width": 881,
+            "height": 340
+          },
+          {
+            "image": "images/7-16.webp",
+            "title": "Entry opening",
+            "caption": "The gap between curved walls marks the entrance.",
+            "width": 906,
+            "height": 304
+          }
+        ]
+      }
     ]
   },
   {
@@ -194,15 +1089,98 @@
     "credits": "Ark Mishra | Jennifer Cao | Katelyn Lao | Ramish Tariq",
     "cover": "images/0-08.webp",
     "featured": false,
-    "gallery": [
-      "images/8-00.webp",
-      "images/8-02.webp",
-      "images/8-03.webp",
-      "images/8-04.webp",
-      "images/8-05.webp",
-      "images/8-07.webp",
-      "images/8-08.webp",
-      "images/8-09.webp"
+    "course": "AE 100 · Architectural Concepts Studio",
+    "brief": "Aight House fits a temporary home for one person into 10 m² on Waterloo’s V1 Green. A sleeping loft frees the main floor for work and meals. The south-facing deck looks toward the trees and gives the resident somewhere to sit outside.",
+    "sections": [
+      {
+        "heading": "Site and massing",
+        "body": "Light wood framing rests on helical piles. The standing-seam roof rises over the loft, giving the sleeping space extra headroom without enlarging the footprint.",
+        "figures": [
+          {
+            "image": "images/8-00.webp",
+            "title": "SketchUp perspective",
+            "caption": "The raised deck extends the living area along the front of the cabin.",
+            "width": 541,
+            "height": 668
+          },
+          {
+            "image": "images/8-01.webp",
+            "title": "Rear view",
+            "caption": "The roof slope and high windows show where the loft sits.",
+            "width": 570,
+            "height": 673
+          },
+          {
+            "image": "images/8-02.webp",
+            "title": "V1 Green",
+            "caption": "The siting turns the main outlook toward the forest for privacy.",
+            "wide": true,
+            "width": 1280,
+            "height": 694
+          }
+        ]
+      },
+      {
+        "heading": "Plans and elevations",
+        "body": "The loft occupies only part of the plan. The open zone beside it brings daylight into the main room and connects both levels.",
+        "figures": [
+          {
+            "image": "images/8-03.webp",
+            "title": "Loft plan",
+            "caption": "The bed sits beside the opening over the living area.",
+            "width": 1015,
+            "height": 829
+          },
+          {
+            "image": "images/8-04.webp",
+            "title": "Main floor",
+            "caption": "The furniture layout keeps the path between the stair and the deck clear.",
+            "width": 1280,
+            "height": 870
+          },
+          {
+            "image": "images/8-05.webp",
+            "title": "West elevation",
+            "caption": "Horizontal cladding emphasises the length of the deck below the sloping roof.",
+            "width": 1020,
+            "height": 673
+          },
+          {
+            "image": "images/8-06.webp",
+            "title": "East elevation",
+            "caption": "The asymmetrical roof gives the upper window room above the lower wall.",
+            "width": 1024,
+            "height": 675
+          },
+          {
+            "image": "images/8-07.webp",
+            "title": "North elevation",
+            "caption": "A recessed entrance sits beneath high glazing.",
+            "width": 554,
+            "height": 805
+          },
+          {
+            "image": "images/8-08.webp",
+            "title": "South elevation",
+            "caption": "The forest-facing wall limits openings around the sleeping area.",
+            "width": 554,
+            "height": 805
+          },
+          {
+            "image": "images/8-09.webp",
+            "title": "East section",
+            "caption": "The cut shows where a single room opens up to the full height of the roof.",
+            "wide": true,
+            "width": 1147,
+            "height": 873
+          }
+        ]
+      },
+      {
+        "heading": "Passive design",
+        "body": "The environmental study compares operable window placement for cross-ventilation, overhang depth for seasonal shading and roof orientation for solar panels. The small volume makes each opening important to both daylight and comfort.",
+        "figures": []
+      }
     ]
   },
   {
@@ -215,6 +1193,14 @@
     "credits": "Ark Mishra | Ash Vijay | Chad Manalo | Ramish Tariq",
     "cover": "images/0-09.webp",
     "featured": false,
-    "gallery": []
+    "course": "AE 100 · Architectural Concepts Studio",
+    "brief": "The Waterloo courtyard offered few places to study outdoors with both shade and access to power. Solar Table combines a shared work surface, seating and an overhead canopy in a single piece of site furniture.",
+    "sections": [
+      {
+        "heading": "Working outdoors",
+        "body": "An umbrella suggested the span of the canopy, while a treehouse suggested gathering around a central support. The canopy shades the work surface during the day. Solar collection above the table would supply charging points and evening lighting.",
+        "figures": []
+      }
+    ]
   }
 ]

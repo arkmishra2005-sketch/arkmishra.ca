@@ -13,8 +13,31 @@ content:
       - {name: category, label: Filter category, type: string, required: true}
       - {name: discipline, label: Design focus, type: string, required: true}
       - {name: location, label: Location, type: string}
-      - {name: summary, label: Project description, type: text, required: true}
+      - {name: course, label: Course or independent study, type: string}
+      - {name: summary, label: Short description, type: text, required: true}
+      - {name: brief, label: Project introduction, type: text}
       - {name: credits, label: Team credits, type: string}
       - {name: cover, label: Cover rendering, type: image, required: true}
+      - {name: thumbnail, label: Optional smaller cover, type: image}
       - {name: featured, label: Show in opening slideshow, type: boolean}
-      - {name: gallery, label: Drawings and renderings, type: image, list: true}
+      - {name: panorama, label: Panoramic image, type: boolean}
+      - name: sections
+        label: Project sections
+        type: object
+        list: true
+        fields:
+          - {name: heading, label: Section name, type: string, required: true}
+          - {name: body, label: Explanation, type: text, required: true}
+          - {name: compare, label: Compare first consecutive pair of regular images, type: boolean}
+          - name: figures
+            label: Captioned images and drawings
+            type: object
+            list: true
+            fields:
+              - {name: image, label: Full image, type: image, required: true}
+              - {name: title, label: Figure title, type: string, required: true}
+              - {name: caption, label: Caption, type: text}
+              - {name: preview, label: Optional smaller preview, type: image}
+              - {name: wide, label: Full row, type: boolean}
+              - {name: width, label: Original width in pixels (optional), type: number}
+              - {name: height, label: Original height in pixels (optional), type: number}
