@@ -1,0 +1,20 @@
+media:
+  input: images
+  output: images
+content:
+  - name: projects
+    label: Portfolio projects
+    type: file
+    path: projects.json
+    list: true
+    fields:
+      - {name: title, label: Project name, type: string, required: true}
+      - {name: slug, label: Unique URL name (lowercase with hyphens), type: string, required: true}
+      - {name: category, label: Filter category, type: string, required: true}
+      - {name: discipline, label: Design focus, type: string, required: true}
+      - {name: location, label: Location, type: string}
+      - {name: summary, label: Project description, type: text, required: true}
+      - {name: credits, label: Team credits, type: string}
+      - {name: cover, label: Cover rendering, type: image, required: true}
+      - {name: featured, label: Show in opening slideshow, type: boolean}
+      - {name: gallery, label: Drawings and renderings, type: image, list: true}
