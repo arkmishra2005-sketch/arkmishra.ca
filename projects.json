@@ -7,111 +7,106 @@
     "location": "Cambridge, ON",
     "summary": "A gym, library and shared courtyard bring recreation and learning together under one roof. The design coordinates long-span framing, HVAC and life safety across two storeys.",
     "credits": "Ark Mishra | Ash Vijay | Chad Manalo | James Ryu",
-    "cover": "images/caemez-entry.webp",
+    "cover": "images/cc-entry.webp",
     "featured": true,
     "course": "AE 300 · Architectural Engineering Studio I",
-    "brief": "A basketball court needs height and an uninterrupted span. A library needs quieter rooms and daylight. At Cambridge Sports Park, the project brings both under one roof. A two-storey concourse links the gym to the library, café, multipurpose rooms and courtyard. It also gives visitors a view of the activity above and below them.",
+    "brief": "A basketball court needs height and an uninterrupted span. A library needs quiet and daylight. At Cambridge Sports Park, a glazed concourse gives readers a view of the game while keeping the sound of the court behind glass.",
     "sections": [
       {
         "heading": "Public spaces",
-        "body": "The entrance opens onto a shared route through the building. A visitor can stop at the café, find the library stair or head out to the courtyard without crossing the gym floor.",
+        "body": "The courtyard brings daylight into the centre of the building. From the café, the same line of glass frames a fountain, places to sit and a terrace one storey above.",
         "figures": [
           {
-            "image": "images/1-01.webp",
-            "title": "The courtyard",
-            "caption": "The two wings frame a sheltered outdoor room between the building and the playing fields.",
+            "image": "images/cc-courtyard.webp",
+            "title": "Courtyard",
+            "caption": "Planters double as circular benches, leaving the middle of the courtyard open for play.",
             "wide": true,
-            "width": 1280,
-            "height": 581
+            "width": 1672,
+            "height": 941
           },
           {
-            "image": "images/room-2.webp",
+            "image": "images/cc-lobby.webp",
             "title": "Entrance lobby",
-            "caption": "The stair sits against the glazed wall, making the route upstairs visible from the front doors.",
-            "width": 1920,
-            "height": 1080
+            "caption": "From reception, visitors can see the courtside bleachers through a two-storey glazed wall.",
+            "width": 1672,
+            "height": 941
           },
           {
-            "image": "images/room-3.webp",
+            "image": "images/cc-cafe.webp",
             "title": "Concourse and café",
-            "caption": "Seating beside the circulation route gives spectators a place to wait without blocking the entrance.",
-            "width": 1920,
-            "height": 1080
+            "caption": "The café counter sits beside the courtyard doors, with seating on both sides of the glass.",
+            "width": 1672,
+            "height": 941
           },
           {
-            "image": "images/room-4.webp",
+            "image": "images/cc-library.webp",
             "title": "Library",
-            "caption": "The stair and perimeter glazing connect the library’s two levels and bring light into the reading areas.",
-            "width": 1920,
-            "height": 1080
+            "caption": "Deep timber steps turn the change in level into a reading area along the windows.",
+            "width": 1672,
+            "height": 941
           },
           {
-            "image": "images/room-5.webp",
+            "image": "images/cc-mp.webp",
             "title": "Multipurpose room",
-            "caption": "A separate room accommodates informal games and group activities alongside the main gym.",
-            "width": 1920,
-            "height": 1080
+            "caption": "A central partition separates the games tables from a quieter seating area.",
+            "width": 1672,
+            "height": 941
           },
           {
-            "image": "images/room-6.webp",
+            "image": "images/cc-gym.webp",
             "title": "Gymnasium",
-            "caption": "The court stays clear of interior columns. The exposed roof structure leaves the relationship between trusses, lighting and ducts visible.",
+            "caption": "Steel trusses span the court without interior columns. The upper viewing gallery overlooks the bleachers.",
             "wide": true,
-            "width": 1920,
-            "height": 1080
+            "width": 1672,
+            "height": 941
           }
         ]
       },
       {
         "heading": "Site context",
-        "body": "The building sits between existing recreation facilities and the playing fields. The key plan shows its place in the park, while the site plan resolves the approach from Shearson Crescent.",
+        "body": "The centre occupies the east end of Cambridge Sports Park. Its entrance faces the shared parking area, while the courtyard opens toward the playing fields.",
         "figures": [
           {
-            "image": "images/site.webp",
-            "title": "A003 · Cambridge Sports Park",
-            "caption": "Trace the paths between the existing facilities, shared parking and the new courtyard.",
-            "preview": "images/site-sm.webp",
-            "width": 3173,
-            "height": 2819
+            "image": "images/cc-key.webp",
+            "title": "Cambridge Sports Park",
+            "caption": "The park lies between Franklin Boulevard, Shearson Crescent and Can-Amera Parkway.",
+            "width": 1736,
+            "height": 1486
           },
           {
-            "image": "images/approach.webp",
-            "title": "A004 · Arrival and solar study",
-            "caption": "Compare the public entrance with the service route. The diagrams below track shadows across the site.",
-            "preview": "images/approach-sm.webp",
-            "width": 3192,
-            "height": 2819
+            "image": "images/cc-site.webp",
+            "title": "Arrival and access",
+            "caption": "A marked crossing leads from accessible parking to the entrance. Deliveries use the opposite side of the building.",
+            "width": 2014,
+            "height": 1150
           }
         ]
       },
       {
-        "heading": "Architectural design",
-        "body": "At ground level the court and library sit on either side of the concourse. Upstairs, the plan wraps around the tall spaces. The same change in scale appears outside, where the solid gym walls meet the glazed entrance.",
+        "heading": "Floor plans",
+        "body": "Select a space in the program key to highlight it on the plan.",
+        "plans": true,
         "figures": [
           {
-            "image": "images/a101.webp",
-            "title": "A101 · Ground floor",
-            "caption": "Follow the main entrance past the central gathering space to the gym, changerooms and library.",
-            "preview": "images/a101-sm.webp",
-            "width": 3192,
-            "height": 2819
+            "image": "images/cc-ground.webp",
+            "title": "Ground floor",
+            "caption": "The library opens off the lobby. Past the main stair, the gym and courtyard doors face each other across the concourse.",
+            "width": 1444,
+            "height": 1089
           },
           {
-            "image": "images/a102.webp",
-            "title": "A102 · Upper floor",
-            "caption": "The large opening over the court explains why the upper floor concentrates circulation and rooms along its edge.",
-            "preview": "images/a102-sm.webp",
-            "width": 3192,
-            "height": 2819
-          },
-          {
-            "image": "images/1-13.webp",
-            "title": "Programme by floor",
-            "caption": "Read the two levels together to see which uses stack and where the double-height volumes interrupt the floor plate.",
-            "wide": true,
-            "width": 1280,
-            "height": 772
-          },
+            "image": "images/cc-upper.webp",
+            "title": "Upper floor",
+            "caption": "At the top of the stair, the lounge overlooks the double-height gym. Turn toward the library or pass the meeting rooms to reach the roof terrace.",
+            "width": 1408,
+            "height": 1117
+          }
+        ]
+      },
+      {
+        "heading": "Elevations and sections",
+        "body": "The gym rises above the entrance canopy. Along the courtyard, the lower roof becomes a terrace, bringing activity to the edge of the second floor.",
+        "figures": [
           {
             "image": "images/a201.webp",
             "title": "A201 · Elevations and sections",
@@ -254,7 +249,7 @@
         ]
       }
     ],
-    "thumbnail": "images/0-01.webp"
+    "banner": "images/cc-banner.webp"
   },
   {
     "title": "Alleyway Apartment",
@@ -1186,8 +1181,7 @@
   {
     "title": "Solar Table",
     "slug": "solar-table",
-    "category": "Furniture",
-    "discipline": "Site furniture",
+    "discipline": "Product design",
     "location": "Waterloo, ON",
     "summary": "A campus furniture study uses CAD to explore how a table can make outdoor spaces more comfortable and useful.",
     "credits": "Ark Mishra | Ash Vijay | Chad Manalo | Ramish Tariq",

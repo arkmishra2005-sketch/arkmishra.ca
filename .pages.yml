@@ -10,7 +10,7 @@ content:
     fields:
       - {name: title, label: Project name, type: string, required: true}
       - {name: slug, label: Unique URL name (lowercase with hyphens), type: string, required: true}
-      - {name: category, label: Filter category, type: string, required: true}
+      - {name: category, label: Filter category (leave blank for All only), type: string}
       - {name: discipline, label: Design focus, type: string, required: true}
       - {name: location, label: Location, type: string}
       - {name: course, label: Course or independent study, type: string}
@@ -18,6 +18,7 @@ content:
       - {name: brief, label: Project introduction, type: text}
       - {name: credits, label: Team credits, type: string}
       - {name: cover, label: Cover rendering, type: image, required: true}
+      - {name: banner, label: Optional wide project banner, type: image}
       - {name: thumbnail, label: Optional smaller cover, type: image}
       - {name: featured, label: Show in opening slideshow, type: boolean}
       - {name: panorama, label: Panoramic image, type: boolean}
@@ -29,6 +30,7 @@ content:
           - {name: heading, label: Section name, type: string, required: true}
           - {name: body, label: Explanation, type: text, required: true}
           - {name: compare, label: Compare first consecutive pair of regular images, type: boolean}
+          - {name: plans, label: Interactive floor plans with mapped drawings, type: boolean}
           - name: figures
             label: Captioned images and drawings
             type: object

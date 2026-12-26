@@ -28,56 +28,162 @@ const reveal=root=>root.querySelectorAll('.reveal').forEach(n=>observer.observe(
 reveal(document)
 function release(parent){parent.querySelectorAll('.reveal').forEach(el=>observer.unobserve(el))}
 
-// Turn the same photograph into a temporary, aligned edge trace. No derived image is stored.
+// Measure unbroken words against the actual column, including after the webfont loads.
+function fitHeadline(){
+ const heading=$('#intro h1')
+ if(!heading)return
+ heading.style.removeProperty('font-size')
+ const available=heading.clientWidth-4
+ const widest=Math.max(...Array.from(heading.querySelectorAll('.word'),el=>el.getBoundingClientRect().width))
+ if(available>0&&widest>available){
+  heading.style.fontSize=(parseFloat(getComputedStyle(heading).fontSize)*available/widest)+'px'
+ }
+}
+
+// Build one aligned line drawing on demand. Moving the lens only changes CSS.
 function blueprint(img){
  const canvas=document.createElement('canvas')
  canvas.setAttribute('aria-hidden','true')
- const w=canvas.width=Math.min(img.naturalWidth,1680)
- const h=canvas.height=Math.round(w*img.naturalHeight/img.naturalWidth)
+ const factor=Math.min(1,1800/img.naturalWidth,1400/img.naturalHeight)
+ const w=canvas.width=Math.round(img.naturalWidth*factor)
+ const h=canvas.height=Math.round(img.naturalHeight*factor)
  const ctx=canvas.getContext('2d')
  ctx.filter='blur(0.8px)'
  ctx.drawImage(img,0,0,w,h)
+ ctx.filter='none'
  const data=ctx.getImageData(0,0,w,h),px=data.data,gray=new Uint8Array(w*h)
  for(let i=0;i<gray.length;i++)gray[i]=(px[4*i]*2+px[4*i+1]*5+px[4*i+2])>>3
  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
-   const n=y*w+x
-   const dx=Math.abs(gray[n+1]-gray[n-1])||0,dy=Math.abs(gray[n+w]-gray[n-w])||0
-   const edge=Math.min(1,Math.max(0,(dx+dy-7)/95))
-   const g=(x%46===0||y%46===0?12:0)+gray[n]*.12
-   px[4*n]=4+g+edge*181;px[4*n+1]=42+g+edge*183;px[4*n+2]=114+g+edge*135;px[4*n+3]=255
+  const n=y*w+x
+  const dx=Math.abs(gray[n+1]-gray[n-1])||0,dy=Math.abs(gray[n+w]-gray[n-w])||0
+  const edge=Math.min(1,Math.max(0,(dx+dy-5)/78))
+  const light=gray[n]*.17
+  px[4*n]=3+light*.45+edge*218
+  px[4*n+1]=34+light+edge*198
+  px[4*n+2]=92+light*1.6+edge*158
+  px[4*n+3]=255
  }
  ctx.putImageData(data,0,0)
+ // Minor and major grid lines with registration marks at the intersections.
+ const step=Math.max(20,Math.round(w/34))
+ for(let x=0;x<w;x+=step){
+  ctx.fillStyle=x%(step*4)?'#8ccfff24':'#92d9ff4d'
+  ctx.fillRect(x,0,1,h)
+ }
+ for(let y=0;y<h;y+=step){
+  ctx.fillStyle=y%(step*4)?'#8ccfff24':'#92d9ff4d'
+  ctx.fillRect(0,y,w,1)
+  if(y%(step*4)===0)for(let x=0;x<w;x+=step*4){
+   ctx.fillStyle='#b0efff9c'
+   ctx.fillRect(x-6,y,13,1);ctx.fillRect(x,y-6,1,13)
+  }
+ }
  return canvas
+}
+function inspector(scene,trace){
+ const mode=$('#mode')
+ let x=50,y=50,inspect=null,active=false,frame=0
+ const clamp=n=>Math.max(0,Math.min(n,100))
+ function position(u,v){
+  x=clamp(u);y=clamp(v)
+  if(frame)return
+  frame=requestAnimationFrame(()=>{
+   frame=0
+   if(!active)return
+   inspect.style.setProperty('--x',x+'%')
+   inspect.style.setProperty('--y',y+'%')
+   inspect.querySelector('.coords').textContent='X '+num(Math.round(x))+'%   Y '+num(Math.round(y))+'%'
+  })
+ }
+ function effect(on){
+  active=on
+  scene.classList.toggle('traced',on)
+  trace.setAttribute('aria-pressed',on)
+  mode.textContent=on?'Rendering':'Blueprint'
+  const link=scene.querySelector('a')
+  if(link)link.inert=on
+  if(inspect){
+   inspect.hidden=!on
+   inspect.setAttribute('aria-pressed','false')
+   if(on)position(48,48)
+  }
+ }
+ function keys(e){
+  if(!active)return
+  if(e.key==='Escape'){effect(false);trace.focus({preventScroll:true});return}
+  const step=e.shiftKey?10:3
+  const move={ArrowLeft:[-step,0],ArrowRight:[step,0],ArrowUp:[0,-step],ArrowDown:[0,step]}[e.key]
+  if(move){e.preventDefault();position(x+move[0],y+move[1])}
+ }
+ function build(img){
+  const canvas=blueprint(img)
+  img.after(canvas)
+  // Freeze the subtle opening scale animation to keep both views registered.
+  img.style.animation='none'
+  scene.insertAdjacentHTML('beforeend',`<div class="scan" aria-hidden="true"></div>
+   <button hidden type="button" class="inspector" aria-pressed="false" aria-label="Large inspection lens. Move with the arrow keys. Escape returns to the rendering.">
+    <span class="scopeRing" aria-hidden="true"></span>
+    <span class="readout" aria-hidden="true"><span class="hint"></span><span class="coords"></span></span>
+   </button>`)
+  inspect=scene.querySelector('.inspector')
+  inspect.classList.toggle('panLens',img.parentElement.classList.contains('pan'))
+  const source=img.cloneNode()
+  source.alt='';source.draggable=false
+  inspect.prepend(source)
+  inspect.onkeydown=keys
+  let start=null,dragged=false
+  function point(e){
+   const box=inspect.getBoundingClientRect()
+   position(100*(e.clientX-box.left)/box.width,100*(e.clientY-box.top)/box.height)
+  }
+  inspect.onpointerdown=e=>{
+   if(!e.isPrimary||e.button!==0)return
+   start=[e.clientX,e.clientY];dragged=false
+   inspect.setPointerCapture(e.pointerId)
+   point(e)
+  }
+  inspect.onpointermove=e=>{
+   if(!e.isPrimary)return
+   if(start&&Math.hypot(e.clientX-start[0],e.clientY-start[1])>5)dragged=true
+   point(e)
+  }
+  inspect.onpointerup=inspect.onpointercancel=()=>{start=null}
+  inspect.onclick=e=>{
+   if(e.detail&&dragged)return
+   inspect.setAttribute('aria-pressed',inspect.getAttribute('aria-pressed')!=='true')
+  }
+  canvas.getBoundingClientRect()
+ }
+ trace.onkeydown=keys
+ trace.onclick=async()=>{
+  const img=scene.querySelector('a img')
+  if(!img)return
+  try{
+   if(!inspect){
+    await img.decode()
+    if(!scene.contains(img)||inspect)return
+    build(img)
+   }
+   effect(!active)
+  }catch{
+   if(scene.contains(img)){effect(false);mode.textContent='Retry blueprint'}
+  }
+ }
+ return ()=>{effect(false);inspect=null}
 }
 function featured(projects){
  let slides=projects.filter(p=>p.featured),index=0
  if(!slides.length)slides=projects
  const scene=$('#scene'),trace=$('#trace'),counter=$('#counter')
- function effect(on){
-  scene.classList.toggle('traced',on)
-  trace.setAttribute('aria-pressed',on)
-  $('#mode').textContent=on?'Rendering':'Blueprint'
- }
- trace.onclick=async()=>{
-  const img=$('#scene img')
-  try{
-   if(!scene.querySelector('canvas')){
-    await img.decode()
-    if(!scene.contains(img))return
-    const canvas=blueprint(img)
-    img.after(canvas)
-    canvas.getBoundingClientRect()
-   }
-   effect(!scene.classList.contains('traced'))
-  }catch{effect(false);$('#mode').textContent='Retry blueprint'}
- }
+ const resetBlueprint=inspector(scene,trace)
  counter.innerHTML='<span></span><i></i><span>'+num(slides.length)+'</span>'
  function slide(n){
   index=(n+slides.length)%slides.length
   const p=slides[index],ref='#'+esc(p.slug)
-  effect(false)
+  resetBlueprint()
   const words=p.title.split(' ').map((word,i)=>`<span class="word" style="--n:${i}"><span>${esc(word)}</span></span>`).join(' ')
   $('#intro').innerHTML=`<h1 class="${p.title.split(' ').some(w=>w.length>10)?'long':''}"><a href="${ref}">${words}</a></h1><div class="heroMeta">${esc([p.discipline,p.location].filter(Boolean).join('  ·  '))}</div><a class="viewerlink" href="${ref}">View project ${icon('right')}</a>`
+  fitHeadline()
   scene.innerHTML=`<a class="${p.panorama?'pan':''}" href="${ref}" aria-label="View ${esc(p.title)}"><img fetchpriority="high" src="${esc(p.cover)}" alt="${esc(p.title)}"></a>`
   counter.firstElementChild.textContent=num(index+1)
   counter.style.setProperty('--progress',(index+1)/slides.length)
@@ -85,12 +191,15 @@ function featured(projects){
   $('#expand').onclick=()=>view([{image:p.cover,title:p.title,caption:p.discipline}],0)
  }
  slide(0)
+ document.fonts.ready.then(fitHeadline)
+ new ResizeObserver(fitHeadline).observe($('.blue'))
+ window.addEventListener('resize',fitHeadline)
  $('#prev').onclick=()=>slide(index-1)
  $('#next').onclick=()=>slide(index+1)
  if(slides.length===1)$('.controls').style.visibility='hidden'
  let from
  const visual=$('.visual')
- visual.addEventListener('touchstart',e=>{from=e.touches.length===1?e.touches[0]:null},{passive:true})
+ visual.addEventListener('touchstart',e=>{from=!scene.classList.contains('traced')&&e.touches.length===1?e.touches[0]:null},{passive:true})
  visual.addEventListener('touchend',e=>{
   if(!from)return
   const d=e.changedTouches[0],x=d.clientX-from.clientX
@@ -108,7 +217,7 @@ function catalogue(work){
   grid.innerHTML=items.map(p=>`<a class="card reveal ${p.panorama?'pan':''}" href="#${esc(p.slug)}"><div class="photo"><img loading="lazy" decoding="async" src="${esc(p.thumbnail||p.cover)}" alt=""></div><div class="meta">${meta(p.discipline,p.location)}</div><div class="photoheader"><h3>${esc(p.title)}</h3>${icon('up')}</div></a>`).join('')
   reveal(grid)
  }
- for(const c of new Set(['All',...work.map(p=>p.category)]))filters.append(btn(c,()=>list(c)))
+ for(const c of new Set(['All',...work.map(p=>p.category).filter(Boolean)]))filters.append(btn(c,()=>list(c)))
  list('All')
 }
 
@@ -139,9 +248,14 @@ function changeImage(n){
  $('#position').textContent=num(pointer+1)+' / '+num(collection.length)
  $('#cap').innerHTML=`<b>${esc(f.title)}</b><small>${esc(f.caption)}</small>`
  for(const id of ['#prior','#following'])$(id).style.visibility=collection.length===1?'hidden':'visible'
+ $('#paper .locations')?.remove()
  printImage.style.visibility='hidden'
  printImage.alt=f.title
- printImage.onload=()=>{resizeImage(1);printImage.style.visibility='visible'}
+ printImage.onload=()=>{
+  resizeImage(1)
+  if(f.layer)printImage.after(f.layer)
+  printImage.style.visibility='visible'
+ }
  printImage.onerror=()=>{$('#cap').textContent='Image unavailable. Try the next drawing.'}
  printImage.src=f.image
 }
@@ -151,6 +265,12 @@ function view(figures,i){
  $('#dismiss').focus()
  changeImage(i)
 }
+zoom.addEventListener('close',()=>{
+ if(zoom.open)return
+ printImage.onload=null
+ $('#paper .locations')?.remove()
+ collection=[]
+})
 $('#dismiss').onclick=()=>zoom.close()
 $('#plus').onclick=()=>resizeImage(scale*1.5)
 $('#minus').onclick=()=>resizeImage(scale/1.5)
@@ -203,8 +323,28 @@ function reader(work){
   const cover={image:p.cover,title:p.title,caption:p.discipline}
   const photos=[cover]
   const sections=p.sections||[]
+  const plans=[]
   const blocks=sections.map((s,j)=>{
     const figs=s.figures||[]
+    if(s.plans && typeof mappedPlans==='function' && mappedPlans(figs)){
+      const start=photos.length
+      photos.push(...figs)
+      plans.push({figs,start})
+      return `<section class="scope planSection" tabindex="-1">
+       <h3><span>${num(j+1)}</span>${esc(s.heading)}</h3>
+       <div class="planPanel reveal">
+        <div class="floorSwitch" role="group" aria-label="Floor"></div>
+        <div class="planLayout">
+         <button class="planSheet figureBtn"></button>
+         <div class="programKey">
+          <div class="keyHeading"><span class="micro">Program key</span><button class="clearPlan">Show all</button></div>
+          <div class="programList" role="group" aria-label="${esc(s.body)}"></div>
+         </div>
+        </div>
+        <p class="planNote" aria-live="polite"></p>
+       </div>
+      </section>`
+    }
     const compareAt=s.compare?figs.findIndex((f,k)=>!f.wide && figs[k+1] && !figs[k+1].wide):-1
     let narrow=0
     const gallery=figs.map((f,k)=>{
@@ -238,7 +378,7 @@ function reader(work){
   dialog.innerHTML=`<nav class="casebar pad"><button id="close">${icon('left')} All projects</button><span class="micro">Ark Mishra &nbsp; / &nbsp; ${num(i+1)} of ${num(work.length)}</span><a ${nextLabel}>Next project ${icon('right')}</a></nav>
   <div class="leadin pad"><div class="micro">${esc(p.discipline)}</div><h2 id="caseName">${esc(p.title)}</h2>
   <div class="introgrid"><p>${esc(p.brief||p.summary)}</p><dl>${facts.filter(f=>f[1]).map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>').join('')}</dl></div></div>
-  <button class="banner" data-image="0" aria-label="View cover at full size"><img src="${esc(p.cover)}" alt="${esc(p.title)}"><span class="fitIcon">${icon('expand')}</span></button>
+  <button class="banner" data-image="0" aria-label="View cover at full size"><img src="${esc(p.banner||p.cover)}" alt="${esc(p.title)}"><span class="fitIcon">${icon('expand')}</span></button>
   ${blocks?'<div class="reader pad"><nav class="outline" aria-label="Project sections"><div class="micro">In this project</div></nav><div>'+blocks+'</div></div>':''}
   <a class="end pad" ${nextLabel}><span><span class="micro">Next project</span><strong>${esc(next.title)}</strong></span>${icon('right')}</a>`
   const banner=$('.banner img')
@@ -249,6 +389,14 @@ function reader(work){
   for(const range of dialog.querySelectorAll('.split input')){
     range.oninput=()=>range.parentElement.style.setProperty('--split',range.value+'%')
   }
+  dialog.querySelectorAll('.planPanel').forEach((panel,i)=>{
+    const {figs,start}=plans[i]
+    initPlan(panel,figs,(k,selection)=>{
+      const collection=photos.slice()
+      collection[start+k]={...figs[k],...selection}
+      view(collection,start+k)
+    })
+  })
   const scopeList=[...dialog.querySelectorAll('.scope')]
   const jump=sections.map((s,j)=>{
    const b=btn('',()=>{scopeList[j].scrollIntoView({block:'start'});scopeList[j].focus({preventScroll:true})})
@@ -283,7 +431,7 @@ function reader(work){
  route()
 }
 async function start(){
- const response=await fetch('projects.json?v=2')
+ const response=await fetch('projects.json?v=3')
  if(!response.ok)throw Error('Missing project data')
  const work=await response.json()
  if(!work.length)throw Error('No projects')
