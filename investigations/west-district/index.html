@@ -6,13 +6,18 @@
 <link rel="icon" href="../../mark.svg" type="image/svg+xml">
 <link rel="canonical" href="https://www.arkmishra.ca/investigations/west-district/">
 <meta property="og:title" content="Urbanizing Suburbia · Ark Mishra">
-<meta property="og:description" content="How much of daily life can fit within a ten-minute walk? An investigation of Calgary’s West District.">
+<meta property="og:description" content="Can West District bring downtown vibrancy to the suburbs?">
 <meta property="og:image" content="https://www.arkmishra.ca/images/0-11.webp">
 <link rel="preload" href="../../fonts/Manrope_700Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="district.css">
 <script src="geometry.js" defer></script>
-<script src="district.js" defer></script>
-</head><body>
+<script src="district.js?v=2" defer></script>
+<style>
+.lead img,.stop img{display:block;width:100%;height:auto;border-radius:12px}
+.finding.lead{margin:0 0 65px}.stop{scroll-margin-top:36px;border-top:1px solid var(--line);padding-top:40px}.stop .photos{aspect-ratio:auto;background:none;overflow:visible}.stop h3{margin-top:12px}
+#stop1 figure{order:2}.switchbar{gap:16px;flex-wrap:wrap}.switchbar h3{font-size:clamp(21px,2.1vw,34px)}
+@media(max-width:800px){#stop1 figure{order:0}.finding.lead{margin-bottom:38px}.intro p{max-width:21em}}
+</style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="iBook" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/></symbol>
 <symbol id="iPin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
@@ -33,14 +38,14 @@
 <main>
 <section id="district">
 <div id="scene">
-<div id="map" role="group" aria-label="Interactive district model. Select a label to explore a place. Drag the model to pan.">
+<div id="map" role="group" aria-label="Interactive district model. Select a label to jump to the project photos. Drag the model to pan.">
 <canvas id="city" aria-hidden="true"></canvas>
 <svg id="route" aria-hidden="true"><path id="pathOutline"/><path id="pathTrack"/><path id="pathDone"/><g id="walker"><circle r="15" fill="#1456ff" opacity=".23"/><circle r="8.5" fill="#0b4efa" stroke="white" stroke-width="3.5"/></g></svg>
 <div id="pins">
-<button class="pin st" data-pin="0">Broadcast Ave</button>
-<button class="pin prop low" data-pin="1">The Rise</button>
-<button class="pin prop" data-pin="2">YMCA + Library</button>
-<button class="pin park low" data-pin="3">Radio Park</button>
+<button class="pin st" data-pin="0">Gateway</button>
+<button class="pin park low" data-pin="1">Radio Park</button>
+<button class="pin st" data-pin="2">Mulberry</button>
+
 </div>
 <div class="view"><button aria-pressed="true" id="oblique">3D</button><button id="plan" aria-pressed="false">Plan</button></div>
 <div class="tools"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="fit" aria-label="Recenter map"><svg class="icon"><use href="#iHome"/></svg></button></div>
@@ -50,7 +55,7 @@
 <div class="intro">
 <div class="kicker"><svg class="icon"><use href="#iPin"/></svg>West District <b>/</b> Calgary, AB</div>
 <h1>Urbanizing<br><em>Suburbia.</em></h1>
-<p>How much of daily life can fit within a ten‑minute walk along Broadcast Avenue?</p>
+<p>Can West District bring downtown vibrancy to the suburbs?</p>
 <div class="key"><span>Built or underway</span><span>Proposed</span><span>Park</span></div>
 </div>
 <aside id="detail" hidden aria-live="polite"><button class="x" aria-label="Close place detail"><svg class="icon"><use href="#iClose"/></svg></button><span class="kicker" id="status"></span><h2 id="place"></h2><p id="insight"></p><a href="#notes" class="read">Read the field note</a></aside>
@@ -67,8 +72,10 @@
 </section>
 <section id="change"><div class="wrap">
 <div class="kicker"><svg class="icon"><use href="#iLayers"/></svg>Before &amp; after</div>
-<div class="two"><h2>Where the lots <br>got <em>smaller.</em></h2><p>Slide across twelve years of Calgary’s assessment maps. Follow the dashed line to see where Broadcast Avenue cuts across the old parcels.</p></div>
-<div class="switchbar"><div class="group" role="group" aria-label="Comparison extent"><button id="wide" aria-pressed="true">District</button><button id="block" aria-pressed="false">Study block</button></div>
+<div class="two"><h2>From estate homes <br>to a <em>main street.</em></h2><p>On the quiet residential streets of Aspen Woods, luxury often means a large home, a private yard and room between neighbours. Travel north along 85 Street into West Springs and a different idea of luxury comes into view.</p></div>
+<div class="finding lead"><figure><img src="newberry.jpg" alt="Newberry apartments with established detached homes visible in the distance"><figcaption>Newberry, completed · West District, 2025 briefing</figcaption></figure>
+<div><h3>What changes when neighbours live closer together?</h3><p>At Newberry, a long apartment building sits against a backdrop of detached homes. That contrast captures the shift on Calgary’s west side. Here, part of the appeal of a home is what lies outside it, from a café downstairs to a park within walking distance.</p><p>Aspen Woods and West District are neighbours in this story. The map follows West District itself, from 85 Street to 77 Street.</p></div></div>
+<div class="switchbar"><h3>West District, 2014–2026</h3>
 <button class="sweep outline"><svg class="icon"><use href="#iPlay"/></svg><span>Animate change</span></button></div>
 <div class="compare" style="--split:42%">
 <svg class="sheet" id="after" viewBox="-108 -252 892 628" aria-hidden="true"></svg>
@@ -78,24 +85,25 @@
 <input type="range" min="0" max="100" step="0.1" value="42" id="divide" aria-label="Reveal 2014 parcels from the left, 2026 from the right">
 </div>
 <div class="caption"><span>Assessment parcels · North up</span><span>Source · City of Calgary Open Data</span></div>
-<div class="finding">
-<div class="numbers"><span><strong>2</strong>in 2014</span><span><strong>141</strong>in 2026</span></div>
-<div><h3>How many doors face the street?</h3><p>Between 83 and 81 St, just south of 8 Ave, the assessment maps show rows of smaller lots where two large parcel outlines once stood. Smaller lots can put more front doors along a street. The next step is to check which lead to a public sidewalk and which open onto a private lane.</p><p class="method">Counts refer to distinct assessment outlines intersecting the same 190 × 140 m sample. The number of homes on each lot can vary. <button class="text sources">See method</button></p></div>
-</div></div></section>
+<div class="finding"><h3>Follow the dashed line <br>along Broadcast Avenue.</h3><p>On the 2014 map, today’s route crosses broad parcels of land. By 2026, the avenue connects a network of smaller streets around Radio Park. Slide across the map to see the change in property boundaries. The photographs below show what actually got built.</p></div></div></section>
+
+
+
 <section id="notes"><div class="wrap">
-<div class="kicker"><svg class="icon"><use href="#iBook"/></svg>Field notes &nbsp; / &nbsp; Desk study</div>
-<div class="two"><h2>The ground floor <br>is the <em>test.</em></h2><p>An 810 m walk looks short on a map. The question is what you can reach, and how often you have to stop for cars along the way.</p></div>
-<div class="notesgrid">
-<figure><div class="photos">
-<img src="broadcast.webp" loading="eager" decoding="async" fetchpriority="low" alt="Developer illustration of shop windows, café tables and pedestrians along a wide walkway">
-<img src="rise.webp" loading="eager" decoding="async" fetchpriority="low" alt="Street-level concept for The Rise showing a corner retail space" hidden>
-<img src="ymca.webp" loading="eager" decoding="async" fetchpriority="low" alt="Proposed YMCA and library with a glazed corner and sidewalk" hidden>
-<img src="park.webp" loading="eager" decoding="async" fetchpriority="low" alt="Aerial view of Radio Park’s storm pond and the paths around it" hidden>
-</div><figcaption></figcaption></figure>
-<noscript>Enable JavaScript for the district model, parcel comparison and field notes. <a href="../../#studies">Back to investigations</a></noscript><div id="chapters"></div>
-</div></div></section>
-<section id="next"><div class="wrap"><div><div class="kicker">Next field visit</div><h2>Count doors.<br>Time the crossings.</h2></div>
-<div><p>Walk both sides of Broadcast Avenue at lunch and again after work. Count public entrances and driveways per 100 m. Time the wait at each crossing, then compare the trip to Radio Park from each side.</p><p class="question">Which block gives a pedestrian the most reasons to stop?</p></div></div></section>
+<div class="kicker">Field notes &nbsp; / &nbsp; Completed projects</div>
+<div class="two"><h2>Life along <br><em>Broadcast Avenue.</em></h2><p>What gives downtown its energy is the overlap of routines. Someone going home passes someone heading out for coffee. A family walking to the park shares the sidewalk with someone running errands. Three places along Broadcast show how that can happen here.</p></div>
+<article id="stop0" class="finding stop"><figure class="photos"><img src="gateway.jpg" alt="Gateway’s corner balconies and glazed ground floor" decoding="async" fetchpriority="low"><figcaption>Gateway · West District</figcaption></figure><div><span class="kicker">Homes above shops</span><h3>Gateway</h3><p>Gateway marks the western entrance to Broadcast Avenue. Balconies wrap the corner above a glazed commercial ground floor. A resident can come downstairs for coffee while a visitor from Aspen Woods can walk in from the street. The same building serves both trips.</p></div></article>
+<article id="stop1" class="finding stop"><figure class="photos"><img src="park.webp" alt="Aerial view of the storm pond and paths at Radio Park" decoding="async" fetchpriority="low"><figcaption>Radio Park · West District</figcaption></figure><div><span class="kicker">Opened September 2025</span><h3>Radio Park</h3><p>The path around the storm pond brings an everyday walk into the centre of the district. A playground and amphitheatre give families and visitors reasons to stay. This is the part of the main street you can enjoy without spending money.</p></div></article>
+<article id="stop2" class="finding stop"><figure class="photos"><img src="mulberry.jpg" alt="Mulberry’s brick façade and rows of windows along the street" decoding="async" fetchpriority="low"><figcaption>Mulberry · West District</figcaption></figure><div><span class="kicker">Apartment living</span><h3>Mulberry</h3><p>At the eastern end of the walk, rows of windows and balconies face the street. In Aspen Woods, a stretch of this length might pass a sequence of front lawns. Here, several floors of neighbours share the same view of the sidewalk.</p></div></article>
+<div class="finding"><h3>What could come next?</h3><p>Alberta lists <a class="text" href="https://majorprojects.alberta.ca/details/The-Rise-Apartments-West-District/12112">The Rise</a> as a proposal for more than 550 homes with shops and restaurants. Across from Radio Park, the proposed <a class="text" href="https://www.ymcacalgary.org/westdistrict">YMCA and public library</a> could bring swimmers and readers to the same corner throughout the year. Construction funding is pending.</p></div></div></section>
+
+
+
+
+
+<section id="next"><div class="wrap"><div><div class="kicker">West Calgary</div><h2>Can West District bring downtown vibrancy to the suburbs?</h2></div>
+<div><p>My answer is a qualified yes. West District gives the west side a place where shops, apartments and a public park share one walk. For a family in Aspen Woods, that means a lively destination close to home while their own street stays quiet.</p><p class="question">The real test is a winter weeknight. Will people still spend time here after the shops close?</p></div></div></section>
+
 </main>
 <footer><div class="wrap"><span><a href="../../#studies">Back to investigations</a></span><button class="text sources">Sources &amp; method</button><a href="#district">Back to map</a></div></footer>
 <dialog id="sources" aria-labelledby="sourcetitle"><div class="dialoghead"><h2 id="sourcetitle">Sources &amp; method</h2><button class="x" aria-label="Close sources"><svg class="icon"><use href="#iClose"/></svg></button></div>
@@ -106,17 +114,17 @@
 <p>Broadcast Avenue measures about 807 m from the eastern 85 St centreline to 77 St along the City street network. We round to 810 m. At an assumed 1.35 m/s that takes about ten minutes, before crossing delays. The player compresses the trip to 20 seconds.</p>
 <h3>What changed on the ground?</h3>
 <p>Compare the City’s 2014 and 2026 parcel assessment rolls. The dashed line shows the present avenue on both maps for orientation. These records describe property boundaries. They cannot date building completions or prove a public walking route.</p>
-<p>The study window sits inside 83 St, 81 St, 8 Ave and 8A Ave SW. It extends approximately from 51.06203° to 51.06329° N, 114.20786° to 114.20514° W. Each distinct exterior polygon intersecting the window counts once. Repeated outlines for the same geometry are removed. Local projection uses 70,000 m per degree of longitude and 111,220 m per degree of latitude.</p>
+<p>The maps show West District and its immediate surroundings. Aspen Woods provides regional context. The comparison uses the same extent for both years.</p>
 <h3>Research and image credits</h3>
 <ol>
-<li><a href="https://hellowestdistrict.com/">West District · Developer overview</a>Street design claims. The <a href="https://hellowestdistrict.com/community/">community page</a> supplies the street illustration and the <a href="https://hellowestdistrict.com/radio-park/">Radio Park page</a> supplies the pond photograph.</li>
-<li><a href="https://hellowestdistrict.com/wp-content/uploads/2025/02/25-02-05-online-information-session-slide-deck.pdf#page=11">West District · February 2025 briefing</a>Slides 5–6 document the 2014 context and planning history. Slide 11 locates The Rise and records the phases. Slide 30 supplies the street rendering.</li>
+<li><a href="https://www.calgarylistings.com/answers/aspen-woods-vs-west-springs/">Aspen Woods and West Springs</a>Neighbourhood context and housing types.</li><li><a href="https://hellowestdistrict.com/radio-park/">West District · Radio Park</a>Storm pond photograph.</li>
+<li><a href="https://hellowestdistrict.com/wp-content/uploads/2025/02/25-02-05-online-information-session-slide-deck.pdf#page=11">West District · February 2025 briefing</a>Slides 5–6 document the 2014 context and planning history. Slide 11 locates The Rise and records the phases. Slide 12 identifies completed projects and supplies the Gateway, Newberry and Mulberry images.</li>
 <li><a href="https://majorprojects.alberta.ca/details/The-Rise-Apartments-West-District/12112">Alberta Major Projects · The Rise</a>Proposed status and preliminary housing estimate.</li>
-<li><a href="https://www.ymcacalgary.org/westdistrict">YMCA Calgary · West District</a>Project location, floor areas, funding and design status. Exterior rendering from YMCA Calgary, design by GEC Architecture.</li>
+<li><a href="https://www.ymcacalgary.org/westdistrict">YMCA Calgary · West District</a>Project location, floor areas, funding and design status. </li>
 <li><a href="https://www.calgary.ca/content/dam/www/programs-services/city-planning/parks-projects-and-developments/2025-imagine-parks-annual-monitoring-report.pdf#page=15">City of Calgary · Imagine Parks, 2025</a>Radio Park opening, acreage and amenities, page 15.</li>
 <li><a href="https://data.calgary.ca/d/4dx8-rtm5">City of Calgary · Street Centreline</a>Road geometry and walk distance. Parcel outlines from <a href="https://data.calgary.ca/d/4ur7-wsgc">historical</a> and <a href="https://data.calgary.ca/d/4bsw-nn7w">current</a> assessments.</li>
 </ol>
-<p class="method">Contains information licensed under the <a href="https://data.calgary.ca/d/u45n-7awa">City of Calgary Open Data Terms of Use</a>. Geometries simplified for display. This independent study has no municipal endorsement. The architectural images above are developer and YMCA project references. The maps, comparisons and commentary are independent work.</p>
+<p class="method">Contains information licensed under the <a href="https://data.calgary.ca/d/u45n-7awa">City of Calgary Open Data Terms of Use</a>. Geometries simplified for display. This independent study has no municipal endorsement. Project photographs are from West District. The maps, comparisons and commentary are independent work.</p>
 </div></dialog>
 
 </body></html>

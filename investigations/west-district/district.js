@@ -7,7 +7,7 @@ let W,H,K,cx,cy,C,S,T,Z,dx=0,dy=0,zoom=1,tilt=1,mode=1,seed=984;
 const rand=()=>((seed=seed*16807%2147483647)/2147483647);
 const route=[[-64,31],[146,31],[344,30],[443,30],[475,31],[496,34],[590,61],[615,64],[634,65],[738,65]];
 const len=[0];for(let i=1;i<route.length;i++)len.push(len[i-1]+Math.hypot(route[i][0]-route[i-1][0],route[i][1]-route[i-1][1]));
-const anchors=[[85,31],[390,118],[443,30],[535,152]];
+const anchors=[[73,61],[535,152],[659,103]];
 function project(x,y,z=0){x-=327;y-=50;return [cx+K*(x*C+y*S),cy+K*((y*C-x*S)*T-z*Z)]}
 function polygon(points,fill,color,width=1,closed=true){
  ctx.beginPath();ctx.moveTo(...points[0]);for(let j=1;j<points.length;j++)ctx.lineTo(...points[j]);if(closed)ctx.closePath();
@@ -126,12 +126,12 @@ function render(){
  document.querySelector('.north').style.transform='rotate('+Math.atan2(-S,C*T)+'rad)';
  let path=route.map(p=>project(...p).join(',')).join('L');
  $('#pathOutline').setAttribute('d','M'+path);$('#pathTrack').setAttribute('d','M'+path);
- let h=mobile?[42,79,60,23]:[72,84,88,30];
+ let h=mobile?[42,41,60,23]:[72,84,88,30];
  pins.forEach((el,i)=>{
  let [a,b]=project(...anchors[i]),w=el.offsetWidth/2,top=i%2===0;
  let off=h[i]*(.85+.15*tilt);
  if(mobile&&i===3) a+=6;
- if(i===1&&W<1120)off+=12;
+ if(i===1&&W<1120)off+=4;
  if(i===0&&mobile)off-=6;
  el.style.left=a+'px';el.style.top=b+'px';el.style.setProperty('--h',off+'px');
  el.style.visibility=(!mobile&&a-w<W*.37)||a<w+3||a>W-w-3||b<(top?off+38:8)||b>H-(top?5:off+37)?'hidden':'visible'
@@ -153,18 +153,18 @@ function move(){
  all('.ticks i').forEach(i=>i.classList.toggle('on',parseFloat(i.style.getPropertyValue('--p'))<=100*f))
 }
 
-const notes=[
-['Broadcast Ave','Street design','The developer describes 20-foot sidewalks, about 6.1 m. The space left for walking depends on how shops use that width.','The developer describes a 20 ft sidewalk with space for walking and cycling. That is about 6.1 m across. A café terrace, a bike rack and a queue at a door can change how much room is left to pass.','Measure the narrowest clear path on each block.','Street illustration · West District','https://hellowestdistrict.com/'],
-['The Rise','Proposed housing','Alberta anticipates more than 550 homes here. The corner matters because it could put shops directly on the walk to the park.','Alberta lists The Rise as proposed, with a preliminary estimate of more than 550 homes and space for shops and restaurants. Along 81 St, the placement of a garage ramp could matter as much to a walker as the number of apartments above it.','Check where vehicles cross the sidewalk on the permit drawings.','Street concept · West District, February 2025, slide 30','https://majorprojects.alberta.ca/details/The-Rise-Apartments-West-District/12112'],
-['YMCA + Library','Design complete · Funding pending','The proposed facility puts a pool and a public library at Broadcast and 80 St. Radio Park is across the street.','YMCA Calgary describes 60,000 sq ft of recreation space and a 9,000 sq ft library, with over 200 underground parking stalls. Detailed design finished in summer 2026. Construction depends on funding.','Trace the route from the library entrance to the park. Where does it meet the drop-off lane?','Proposed exterior · YMCA Calgary / GEC Architecture','https://www.ymcacalgary.org/westdistrict'],
-['Radio Park','Opened September 2025','An 8.4-acre park brings play space, paths and stormwater storage to the same block. It is a destination people can already walk to.','Calgary celebrated the opening of Radio Park on September 20, 2025. Its 8.4 acres include a playground, an amphitheatre and paths around a storm pond. The pond gives the walk a destination while the surrounding buildings are still taking shape.','Compare the direct route to the playground with the route around the pond.','Storm pond at Radio Park · West District','https://www.calgary.ca/content/dam/www/programs-services/city-planning/parks-projects-and-developments/2025-imagine-parks-annual-monitoring-report.pdf#page=15']
-];
-const tour=[
- 'A café terrace can make a sidewalk lively. How much clear space does it leave?',
- 'More than 550 homes are proposed beside this stretch of Broadcast.',
- 'A proposed library and recreation centre would bring two destinations to one corner.',
- 'The path around the storm pond makes Radio Park a place to linger.'
-];
+const notes=[["Gateway", "Homes above shops", "At 85 Street, apartments rise above a row of storefronts."], ["Radio Park", "Opened September 2025", "The 8.4-acre park gives neighbours a place to meet without buying anything."], ["Mulberry", "Apartment living", "At the east end, a brick apartment building frames the sidewalk."]];const tour=notes.map(n=>n[2]);
+
+
+
+
+
+
+
+
+
+
+
 let tourStep=-1;
 function visit(n){
  if(n===tourStep)return;
@@ -180,7 +180,7 @@ function stop(){
 }
 function clock(t){
  if(!playing)return;$('#distance').value=Math.min(810,Math.round((t-start)*810/20000));move();const m=+$('#distance').value;
- visit(m<305?0:m<488?1:m<596?2:3);
+ visit(m<389?0:m<656?1:2);
  if(m===810)stop();else frame=requestAnimationFrame(clock)
 }
 on('#play',()=>{
@@ -197,9 +197,9 @@ function select(i){
  pins.forEach((p,n)=>p.setAttribute('aria-pressed',n===i));
  if(i<0)return;
  if(!playing)stop();let [name,state,copy]=notes[i];$('#status').textContent=state;$('#place').textContent=name;$('#insight').textContent=copy;
- $('#detail a').onclick=()=>{stop();chapter(i)}
+ $('#detail a').href='#stop'+i;$('#detail a').onclick=()=>{stop();select(-1)}
 }
-pins.forEach((btn,i)=>{btn.insertAdjacentHTML('beforeend','<i></i>');btn.onclick=()=>{stop();select(selected===i?-1:i)}});
+pins.forEach((btn,i)=>{btn.insertAdjacentHTML('beforeend','<i></i>');btn.onclick=()=>{chapter(i)}});
 on('#detail .x',()=>{stop();pins[selected]?.focus({preventScroll:true});select(-1)});
 let cam;
 function changeView(v){
@@ -222,18 +222,18 @@ function drawSheet(id,index){
  return '<path d="'+toPath(f)+'Z" fill="'+fill+'" stroke="'+(after?'#b6ddff':'#6a88a6')+'" stroke-width=".85"/>'
  }).join('');
  let lab=(x,y,l,a=0,size=12)=>'<text font-size="'+size+'" text-anchor="middle" transform="translate('+x+' '+y+') rotate('+a+')" font-weight="700" stroke="'+(after?'#0b3987':'#e6f0fa')+'" stroke-linejoin="round" stroke-width="4" paint-order="stroke" fill="'+ink+'">'+l+'</text>';
- d.innerHTML=paths+'<path d="'+toPath(route)+'" fill="none" stroke="'+(after?'#95edff':'#175ad5')+'" stroke-width="3.2" stroke-dasharray="8 5"/><rect x="150" y="190" width="190" height="140" fill="#fbbb2e" fill-opacity=".16" stroke="'+(after?'#ffe69a':'#99640b')+'" stroke-width="2.4"/><g class="distLabels">'+lab(338,-222,'OLD BANFF COACH RD SW')+lab(-64,68,'85 ST SW',-90)+lab(738,68,'77 ST SW',90)+lab(248,21,'BROADCAST AVE SW')+lab(244,352,'STUDY BLOCK')+'</g><g class="blockLabels">'+lab(245,183,'8 AVE SW',0,5)+lab(245,339,'8A AVE SW',0,5)+lab(141,260,'83 ST SW',-90,5)+lab(350,260,'81 ST SW',90,5)+'</g>';
+ d.innerHTML=paths+'<path d="'+toPath(route)+'" fill="none" stroke="'+(after?'#95edff':'#175ad5')+'" stroke-width="3.2" stroke-dasharray="8 5"/><g class="distLabels">'+lab(338,-222,'OLD BANFF COACH RD SW')+lab(-64,68,'85 ST SW',-90)+lab(738,68,'77 ST SW',90)+lab(248,21,'BROADCAST AVE SW')+'</g>';
 }
 drawSheet('before',0);drawSheet('after',3);
-let full=true,sweeping=false,anim,fitAnim;
-function viewScope(isWide){
- full=isWide;$('#wide').setAttribute('aria-pressed',full);$('#block').setAttribute('aria-pressed',!full);$('.compare').classList.toggle('focused',!full);
- cancelAnimationFrame(fitAnim);
- let t0=performance.now(),xs=$('#before').getAttribute('viewBox').split(' ').map(Number),goal=full?[-108,-252,892,628]:[115,165,260,190];
- function update(t){let p=reduced.matches?1:Math.min(1,(t-t0)/650);let arr=xs.map((x,i)=>x+(goal[i]-x)*(.5-.5*Math.cos(Math.PI*p)));all('.sheet').forEach(d=>d.setAttribute('viewBox',arr.join(' ')));if(p<1)fitAnim=requestAnimationFrame(update)}
- fitAnim=requestAnimationFrame(update)
-}
-on('#wide',()=>viewScope(true));on('#block',()=>viewScope(false));
+let sweeping=false,anim;
+
+
+
+
+
+
+
+
 function split(n){$('.compare').style.setProperty('--split',n+'%');$('#divide').value=n;$('#divide').setAttribute('aria-valuetext',Math.round(n)+'% in 2014, '+(100-Math.round(n))+'% in 2026');$('.left').style.visibility=n<12?'hidden':'visible';$('.right').style.visibility=n>88?'hidden':'visible'}
 function halt(){sweeping=false;cancelAnimationFrame(anim);$('.sweep span').textContent='Animate change';$('.sweep use').setAttribute('href','#iPlay')}
 on('.sweep',()=>{if(sweeping)return halt();let begin=performance.now(),x=+$('#divide').value;sweeping=true;$('.sweep span').textContent='Pause change';$('.sweep use').setAttribute('href','#iPause');
@@ -241,16 +241,16 @@ on('.sweep',()=>{if(sweeping)return halt();let begin=performance.now(),x=+$('#di
  anim=requestAnimationFrame(sweep)
 });
 $('#divide').oninput=e=>{halt();split(+e.target.value)};split(42);
-$('#chapters').innerHTML=notes.map(([name,st,tip,desc,ask,credit,href],i)=>'<div class="chapter"><button aria-expanded="false" aria-controls="text'+i+'">'+name+'</button><div id="text'+i+'" hidden><span class="kicker">'+st+'</span><p>'+desc+'</p><p><strong>Field check</strong> · '+ask+'</p><a class="text" href="'+href+'">View source</a><a href="#district" class="text maplink">Show on map</a></div></div>').join('');
-let current=0;
-function chapter(idx){
- current=idx;
- all('.chapter').forEach((d,i)=>{let active=i===idx;d.querySelector('button').setAttribute('aria-expanded',active);d.querySelector('div').hidden=!active;all('.photos img')[i].hidden=!active});
- $('figcaption').textContent=notes[idx][5];
-}
-all('.chapter>button').forEach((c,i)=>c.onclick=()=>{let same=current===i;if(same){let expanded=c.getAttribute('aria-expanded')==='true';c.setAttribute('aria-expanded',!expanded);c.nextElementSibling.hidden=expanded;return}chapter(i);if(innerWidth<=800)$('figure').scrollIntoView({block:'start'})});
-all('.maplink').forEach((c,i)=>c.onclick=()=>{dx=dy=0;zoom=1;render();select(i)});
-chapter(0);
+function chapter(i){stop();select(-1);document.getElementById('stop'+i).scrollIntoView()}
+
+
+
+
+
+
+
+
+
 all('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
 let source=$('#sources');all('.sources').forEach(b=>b.onclick=()=>{stop();halt();source.showModal();source.scrollTop=0});
 on('#sources .x',()=>source.close());source.addEventListener('click',e=>{if(e.clientX<source.getBoundingClientRect().left)source.close()});
