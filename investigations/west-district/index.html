@@ -11,12 +11,21 @@
 <link rel="preload" href="../../fonts/Manrope_700Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="district.css">
 <script src="geometry.js" defer></script>
-<script src="district.js?v=2" defer></script>
+<script src="district.js?v=3" defer></script>
 <style>
 .lead img,.stop img{display:block;width:100%;height:auto;border-radius:12px}
 .finding.lead{margin:0 0 65px}.stop{scroll-margin-top:36px;border-top:1px solid var(--line);padding-top:40px}.stop .photos{aspect-ratio:auto;background:none;overflow:visible}.stop h3{margin-top:12px}
 #stop1 figure{order:2}.switchbar{gap:16px;flex-wrap:wrap}.switchbar h3{font-size:clamp(21px,2.1vw,34px)}
 @media(max-width:800px){#stop1 figure{order:0}.finding.lead{margin-bottom:38px}.intro p{max-width:21em}}
+.opening{background:#09265c;color:white;position:relative;isolation:isolate;overflow:hidden}
+.opening img{position:absolute;inset:0 0 0 auto;height:100%;width:72%;max-width:1280px;object-fit:cover;z-index:-2}
+.opening:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#09265c 28%,#09265cd9 37%,transparent 72%);z-index:-1}
+.opening .wrap{padding:clamp(70px,10vw,155px) 0}.opening p{max-width:18em;color:white;font-size:clamp(19px,1.8vw,30px);line-height:1.4}.opening .kicker{color:#cbe0ff}.opening em{color:#88c4ff}
+.opening a{display:inline-block;background:white;color:#113877;padding:13px 20px;margin-top:28px;border-radius:9px;font-weight:700}
+.opening small{position:absolute;bottom:12px;right:18px;background:#081d39bb;padding:4px 10px;border-radius:4px;font-size:12px}
+.intro h2{margin:20px 0}.stop .photos,.lead figure{max-width:620px;width:100%;margin:auto}.stop .photos img{height:auto;object-fit:contain}
+.rainbox{background:#e0edff;border-radius:16px;padding:clamp(22px,4vw,60px);margin-top:46px;align-items:center}.rainbox input{display:block;width:100%;accent-color:#104fec;margin:20px 0}.rainbox output{font-size:clamp(26px,3vw,56px);font-weight:bold;color:#104fec;letter-spacing:-.05em}.rainbox label{font-weight:bold}
+@media(max-width:800px){.opening img{width:100%;height:54%;object-position:center}.opening:before{background:linear-gradient(0deg,#09265c 46%,transparent 75%)}.opening .wrap{padding:clamp(200px,60vw,320px) 0 65px}.opening h1{font-size:clamp(50px,12vw,78px)}.intro h2{font-size:39px}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="iBook" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/></symbol>
@@ -36,6 +45,7 @@
 <button id="menu" aria-label="Open navigation" aria-expanded="false"><svg class="icon"><path d="M2 7h20M2 17h20"/></svg></button>
 </div></header>
 <main>
+<section class="opening"><img src="../../images/0-11.webp" alt="Aerial rendering of West District around Radio Park" fetchpriority="high"><div class="wrap"><div class="kicker">West District &nbsp; / &nbsp; Calgary, AB</div><h1>Urbanizing<br><em>Suburbia.</em></h1><p>Can West District bring downtown vibrancy to the suburbs?</p><a href="#district">Explore the district</a></div><small>West District · Concept rendering</small></section>
 <section id="district">
 <div id="scene">
 <div id="map" role="group" aria-label="Interactive district model. Select a label to jump to the project photos. Drag the model to pan.">
@@ -44,7 +54,7 @@
 <div id="pins">
 <button class="pin st" data-pin="0">Gateway</button>
 <button class="pin park low" data-pin="1">Radio Park</button>
-<button class="pin st" data-pin="2">Mulberry</button>
+<button class="pin st" data-pin="2">Park edge</button>
 
 </div>
 <div class="view"><button aria-pressed="true" id="oblique">3D</button><button id="plan" aria-pressed="false">Plan</button></div>
@@ -54,8 +64,8 @@
 </div>
 <div class="intro">
 <div class="kicker"><svg class="icon"><use href="#iPin"/></svg>West District <b>/</b> Calgary, AB</div>
-<h1>Urbanizing<br><em>Suburbia.</em></h1>
-<p>Can West District bring downtown vibrancy to the suburbs?</p>
+<h2>Walk <em>Broadcast Avenue.</em></h2>
+<p>From 85 Street to 77 Street, follow the shops, homes and park along an 810-metre walk.</p>
 <div class="key"><span>Built or underway</span><span>Proposed</span><span>Park</span></div>
 </div>
 <aside id="detail" hidden aria-live="polite"><button class="x" aria-label="Close place detail"><svg class="icon"><use href="#iClose"/></svg></button><span class="kicker" id="status"></span><h2 id="place"></h2><p id="insight"></p><a href="#notes" class="read">Read the field note</a></aside>
@@ -73,8 +83,8 @@
 <section id="change"><div class="wrap">
 <div class="kicker"><svg class="icon"><use href="#iLayers"/></svg>Before &amp; after</div>
 <div class="two"><h2>From estate homes <br>to a <em>main street.</em></h2><p>On the quiet residential streets of Aspen Woods, luxury often means a large home, a private yard and room between neighbours. Travel north along 85 Street into West Springs and a different idea of luxury comes into view.</p></div>
-<div class="finding lead"><figure><img src="newberry.jpg" alt="Newberry apartments with established detached homes visible in the distance"><figcaption>Newberry, completed · West District, 2025 briefing</figcaption></figure>
-<div><h3>What changes when neighbours live closer together?</h3><p>At Newberry, a long apartment building sits against a backdrop of detached homes. That contrast captures the shift on Calgary’s west side. Here, part of the appeal of a home is what lies outside it, from a café downstairs to a park within walking distance.</p><p>Aspen Woods and West District are neighbours in this story. The map follows West District itself, from 85 Street to 77 Street.</p></div></div>
+<div class="finding lead"><figure><img src="pond.webp" alt="Concept view across the pond towards apartments and terraces"><figcaption>Radio Park · Design rendering</figcaption></figure>
+<div><h3>What makes a park feel like a town square?</h3><p>Look at the edges of the water. In the rendering, steps double as seats, paths meet at the corners, and apartments overlook the park. You could take the shortest route home or spend another ten minutes watching the sunset.</p><p>That choice is what interests me about West District. More homes put more people within walking distance. The design of the space between buildings gives them a reason to stay.</p></div></div>
 <div class="switchbar"><h3>West District, 2014–2026</h3>
 <button class="sweep outline"><svg class="icon"><use href="#iPlay"/></svg><span>Animate change</span></button></div>
 <div class="compare" style="--split:42%">
@@ -90,12 +100,14 @@
 
 
 <section id="notes"><div class="wrap">
-<div class="kicker">Field notes &nbsp; / &nbsp; Completed projects</div>
+<div class="kicker">Field notes &nbsp; / &nbsp; Architecture &amp; engineering</div>
 <div class="two"><h2>Life along <br><em>Broadcast Avenue.</em></h2><p>What gives downtown its energy is the overlap of routines. Someone going home passes someone heading out for coffee. A family walking to the park shares the sidewalk with someone running errands. Three places along Broadcast show how that can happen here.</p></div>
-<article id="stop0" class="finding stop"><figure class="photos"><img src="gateway.jpg" alt="Gateway’s corner balconies and glazed ground floor" decoding="async" fetchpriority="low"><figcaption>Gateway · West District</figcaption></figure><div><span class="kicker">Homes above shops</span><h3>Gateway</h3><p>Gateway marks the western entrance to Broadcast Avenue. Balconies wrap the corner above a glazed commercial ground floor. A resident can come downstairs for coffee while a visitor from Aspen Woods can walk in from the street. The same building serves both trips.</p></div></article>
-<article id="stop1" class="finding stop"><figure class="photos"><img src="park.webp" alt="Aerial view of the storm pond and paths at Radio Park" decoding="async" fetchpriority="low"><figcaption>Radio Park · West District</figcaption></figure><div><span class="kicker">Opened September 2025</span><h3>Radio Park</h3><p>The path around the storm pond brings an everyday walk into the centre of the district. A playground and amphitheatre give families and visitors reasons to stay. This is the part of the main street you can enjoy without spending money.</p></div></article>
-<article id="stop2" class="finding stop"><figure class="photos"><img src="mulberry.jpg" alt="Mulberry’s brick façade and rows of windows along the street" decoding="async" fetchpriority="low"><figcaption>Mulberry · West District</figcaption></figure><div><span class="kicker">Apartment living</span><h3>Mulberry</h3><p>At the eastern end of the walk, rows of windows and balconies face the street. In Aspen Woods, a stretch of this length might pass a sequence of front lawns. Here, several floors of neighbours share the same view of the sidewalk.</p></div></article>
-<div class="finding"><h3>What could come next?</h3><p>Alberta lists <a class="text" href="https://majorprojects.alberta.ca/details/The-Rise-Apartments-West-District/12112">The Rise</a> as a proposal for more than 550 homes with shops and restaurants. Across from Radio Park, the proposed <a class="text" href="https://www.ymcacalgary.org/westdistrict">YMCA and public library</a> could bring swimmers and readers to the same corner throughout the year. Construction funding is pending.</p></div></div></section>
+<article id="stop0" class="finding stop"><figure class="photos"><img src="shops.webp" alt="Balconies above glazed shops on a street corner" decoding="async"><figcaption>Mixed-use street · Rendering</figcaption></figure><div><span class="kicker">Homes above shops</span><h3>Gateway</h3><p>Imagine picking up coffee downstairs while someone is still asleep in the apartment above. A café needs open space and wide windows. The homes above need smaller rooms and quiet bedrooms.</p><p>How can a column carry the weight of several floors without blocking a shop window? Where do the café’s exhaust ducts go so that cooking smells stay away from the balconies? Those are the details I look for at a corner like Gateway.</p></div></article>
+<article id="stop1" class="finding stop"><figure class="photos"><img src="park.webp" alt="Aerial photograph of the storm pond and paths" decoding="async"><figcaption>Radio Park · Aerial photograph</figcaption></figure><div><span class="kicker">Opened September 2025</span><h3>Radio Park</h3><p>On a sunny day, the pond gives you a place to walk after dinner. During a downpour, it temporarily holds water running off hard surfaces so less reaches the drainage network all at once.</p><p>The design challenge is in the changing waterline. A path should bring you close enough to enjoy the view while leaving room for the pond to rise.</p></div></article>
+<div class="finding rainbox"><div><h3>How much rain hits one roof?</h3><p>Try a storm over a 100 m² roof. Every millimetre of rain adds 100 litres. This example shows the water that lands on the roof before any drains away or soaks into planting beds.</p></div><div><label for="rain">Rainfall · <span id="mm">20</span> mm</label><input id="rain" type="range" min="1" max="60" value="20"><output for="rain" id="volume">2,000 litres</output><p id="buckets">That’s 200 ten-litre buckets.</p></div></div>
+<article id="stop2" class="finding stop"><figure class="photos"><img src="rooftops.webp" alt="Planted rooftop terraces on a building beside Radio Park" decoding="async"><figcaption>Park edge · Aerial photograph</figcaption></figure><div><span class="kicker">Roof design</span><h3>A garden above the street</h3><p>From the sidewalk you see glass and a long roofline. From above you can pick out garden beds, paths and seating. A roof has become a place to eat lunch.</p><p>After a storm, wet soil weighs more. The structure must carry that extra weight, and water needs a clear route to a drain. The waterproofing below the garden is what keeps the room underneath dry.</p></div></article>
+<article class="finding stop"><figure class="photos"><img loading="lazy" src="tower.webp" alt="A tower set back above shops and a lower street wall"><figcaption>High-rise mixed use · Concept rendering</figcaption></figure><div><span class="kicker">Proposed housing</span><h3>What does height feel like at street level?</h3><p>In this rendering, the tower steps back above a lower row of buildings. From the opposite sidewalk, you see the shops and balconies first. The taller floors come into view as you move away.</p><p>Alberta lists <a class="text" href="https://majorprojects.alberta.ca/details/The-Rise-Apartments-West-District/12112">The Rise</a> as a proposal for more than 550 homes. I’d test the shadows at the busier corners on a winter afternoon, when a sunny spot to wait matters most.</p></div></article>
+<article class="finding stop"><figure class="photos"><img loading="lazy" src="library.webp" alt="Glazed entrance to the proposed YMCA and library facing a pedestrian crossing"><figcaption>Proposed YMCA and library · Rendering</figcaption></figure><div><span class="kicker">Public architecture</span><h3>Where do you go when it’s −20°C?</h3><p>Across from Radio Park, a proposed <a class="text" href="https://www.ymcacalgary.org/westdistrict">YMCA and public library</a> could give a parent somewhere to read during a child’s swim lesson. Construction funding is pending.</p><p>The tall windows would let people see activity inside. On a freezing day, the engineering question is whether someone sitting beside that glass for an hour would still feel warm. Insulated frames and glazing help keep the inside surface warmer.</p></div></article></div></section>
 
 
 
@@ -116,15 +128,15 @@
 <p>Compare the City’s 2014 and 2026 parcel assessment rolls. The dashed line shows the present avenue on both maps for orientation. These records describe property boundaries. They cannot date building completions or prove a public walking route.</p>
 <p>The maps show West District and its immediate surroundings. Aspen Woods provides regional context. The comparison uses the same extent for both years.</p>
 <h3>Research and image credits</h3>
-<ol>
+<ol><li><a href="https://www.calgary.ca/water/stormwater/storm-ponds.html">City of Calgary · Storm ponds</a>Runoff storage and drainage. The rainfall example uses a hypothetical roof.</li>
 <li><a href="https://www.calgarylistings.com/answers/aspen-woods-vs-west-springs/">Aspen Woods and West Springs</a>Neighbourhood context and housing types.</li><li><a href="https://hellowestdistrict.com/radio-park/">West District · Radio Park</a>Storm pond photograph.</li>
-<li><a href="https://hellowestdistrict.com/wp-content/uploads/2025/02/25-02-05-online-information-session-slide-deck.pdf#page=11">West District · February 2025 briefing</a>Slides 5–6 document the 2014 context and planning history. Slide 11 locates The Rise and records the phases. Slide 12 identifies completed projects and supplies the Gateway, Newberry and Mulberry images.</li>
+<li><a href="https://hellowestdistrict.com/wp-content/uploads/2025/02/25-02-05-online-information-session-slide-deck.pdf#page=11">West District · February 2025 briefing</a>Slides 5–6 document the 2014 context and planning history. Slide 11 locates The Rise and records the phases. Slide 12 identifies completed projects.</li>
 <li><a href="https://majorprojects.alberta.ca/details/The-Rise-Apartments-West-District/12112">Alberta Major Projects · The Rise</a>Proposed status and preliminary housing estimate.</li>
 <li><a href="https://www.ymcacalgary.org/westdistrict">YMCA Calgary · West District</a>Project location, floor areas, funding and design status. </li>
 <li><a href="https://www.calgary.ca/content/dam/www/programs-services/city-planning/parks-projects-and-developments/2025-imagine-parks-annual-monitoring-report.pdf#page=15">City of Calgary · Imagine Parks, 2025</a>Radio Park opening, acreage and amenities, page 15.</li>
 <li><a href="https://data.calgary.ca/d/4dx8-rtm5">City of Calgary · Street Centreline</a>Road geometry and walk distance. Parcel outlines from <a href="https://data.calgary.ca/d/4ur7-wsgc">historical</a> and <a href="https://data.calgary.ca/d/4bsw-nn7w">current</a> assessments.</li>
 </ol>
-<p class="method">Contains information licensed under the <a href="https://data.calgary.ca/d/u45n-7awa">City of Calgary Open Data Terms of Use</a>. Geometries simplified for display. This independent study has no municipal endorsement. Project photographs are from West District. The maps, comparisons and commentary are independent work.</p>
+<p class="method">Contains information licensed under the <a href="https://data.calgary.ca/d/u45n-7awa">City of Calgary Open Data Terms of Use</a>. Geometries simplified for display. This independent study has no municipal endorsement. Additional project images supplied for this study. Renderings illustrate design ideas and may differ from completed buildings. The maps, comparisons and commentary are independent work.</p>
 </div></dialog>
 
 </body></html>

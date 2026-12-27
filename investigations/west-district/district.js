@@ -7,7 +7,7 @@ let W,H,K,cx,cy,C,S,T,Z,dx=0,dy=0,zoom=1,tilt=1,mode=1,seed=984;
 const rand=()=>((seed=seed*16807%2147483647)/2147483647);
 const route=[[-64,31],[146,31],[344,30],[443,30],[475,31],[496,34],[590,61],[615,64],[634,65],[738,65]];
 const len=[0];for(let i=1;i<route.length;i++)len.push(len[i-1]+Math.hypot(route[i][0]-route[i-1][0],route[i][1]-route[i-1][1]));
-const anchors=[[73,61],[535,152],[659,103]];
+const anchors=[[73,61],[535,152],[602,108]];
 function project(x,y,z=0){x-=327;y-=50;return [cx+K*(x*C+y*S),cy+K*((y*C-x*S)*T-z*Z)]}
 function polygon(points,fill,color,width=1,closed=true){
  ctx.beginPath();ctx.moveTo(...points[0]);for(let j=1;j<points.length;j++)ctx.lineTo(...points[j]);if(closed)ctx.closePath();
@@ -153,7 +153,7 @@ function move(){
  all('.ticks i').forEach(i=>i.classList.toggle('on',parseFloat(i.style.getPropertyValue('--p'))<=100*f))
 }
 
-const notes=[["Gateway", "Homes above shops", "At 85 Street, apartments rise above a row of storefronts."], ["Radio Park", "Opened September 2025", "The 8.4-acre park gives neighbours a place to meet without buying anything."], ["Mulberry", "Apartment living", "At the east end, a brick apartment building frames the sidewalk."]];const tour=notes.map(n=>n[2]);
+const notes=[["Gateway", "Homes above shops", "At 85 Street, apartments rise above a row of storefronts."], ["Radio Park", "Opened September 2025", "The 8.4-acre park gives neighbours a place to meet without buying anything."], ["Park edge", "Roof design", "Look down from above and you can see planted terraces on the roof."]];const tour=notes.map(n=>n[2]);
 
 
 
@@ -263,3 +263,6 @@ function active(){
  all('nav a').forEach((a,i)=>{if(i===n)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
 }
 addEventListener('scroll',active,{passive:true});active();new ResizeObserver(resize).observe(main);resize();document.fonts.ready.then(()=>{if(!reduced.matches && !location.hash && mode===1){tilt=.18;changeView(1)}else render()})
+function showRain(){let rain=Number($('#rain').value);$('#mm').textContent=rain;$('#volume').textContent=(rain*100).toLocaleString('en-CA')+' litres';$('#buckets').textContent='That’s '+rain*10+' ten-litre buckets.'}
+$('#rain').addEventListener('input',showRain);showRain();
+
