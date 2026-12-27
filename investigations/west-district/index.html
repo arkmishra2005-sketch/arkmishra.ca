@@ -1,0 +1,122 @@
+<!doctype html><html lang="en-CA"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urbanizing Suburbia · West District, Calgary | Ark Mishra</title>
+<meta name="theme-color" content="#f5f8fc">
+<meta name="description" content="Explore Calgary’s West District with an animated walk along Broadcast Avenue, an interactive model and a 2014 to 2026 parcel comparison by Ark Mishra.">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.arkmishra.ca/investigations/west-district/">
+<meta property="og:title" content="Urbanizing Suburbia · Ark Mishra">
+<meta property="og:description" content="How much of daily life can fit within a ten-minute walk? An investigation of Calgary’s West District.">
+<meta property="og:image" content="https://www.arkmishra.ca/images/0-11.webp">
+<link rel="preload" href="../../fonts/Manrope_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="district.css">
+<script src="geometry.js" defer></script>
+<script src="district.js" defer></script>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="iBook" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/></symbol>
+<symbol id="iPin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="iHome" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="iPlay" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8Z" fill="currentColor"/></symbol>
+<symbol id="iPause" viewBox="0 0 24 24"><path d="M8 5v14m8 0V5" stroke-width="4"/></symbol>
+<symbol id="iClose" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="iSlide" viewBox="0 0 24 24"><path d="M8 12H2l4-4m-4 4 4 4m10-4h6l-4-4m4 4-4 4M12 4v16"/></symbol>
+<symbol id="iLayers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+</defs></svg>
+<header id="top"><div class="wrap">
+<a class="brand" href="../../" aria-label="Ark Mishra portfolio"><svg width="48" height="33" viewBox="0 0 61 40" fill="none" stroke="currentColor" stroke-width="3.8" aria-hidden="true"><path d="M2 36 19 5 36 36M12 36 29 5 40.5 26 52 5 59 36M18 26H30"/></svg>Ark Mishra</a>
+<a class="scope" href="../../#studies">Investigations</a>
+<nav><a href="#district" aria-current="location">District map</a><a href="#change">Before &amp; after</a><a href="#notes">Field notes</a></nav>
+<button class="outline sources"><svg class="icon"><use href="#iBook"/></svg> Sources</button>
+<button id="menu" aria-label="Open navigation" aria-expanded="false"><svg class="icon"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main>
+<section id="district">
+<div id="scene">
+<div id="map" role="group" aria-label="Interactive district model. Select a label to explore a place. Drag the model to pan.">
+<canvas id="city" aria-hidden="true"></canvas>
+<svg id="route" aria-hidden="true"><path id="pathOutline"/><path id="pathTrack"/><path id="pathDone"/><g id="walker"><circle r="15" fill="#1456ff" opacity=".23"/><circle r="8.5" fill="#0b4efa" stroke="white" stroke-width="3.5"/></g></svg>
+<div id="pins">
+<button class="pin st" data-pin="0">Broadcast Ave</button>
+<button class="pin prop low" data-pin="1">The Rise</button>
+<button class="pin prop" data-pin="2">YMCA + Library</button>
+<button class="pin park low" data-pin="3">Radio Park</button>
+</div>
+<div class="view"><button aria-pressed="true" id="oblique">3D</button><button id="plan" aria-pressed="false">Plan</button></div>
+<div class="tools"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="fit" aria-label="Recenter map"><svg class="icon"><use href="#iHome"/></svg></button></div>
+<div class="north" aria-hidden="true">N<svg viewBox="0 0 20 28"><path d="M10 0 20 28 10 22 0 28Z" fill="#0e274b"/><path d="M10 4 17 24 10 20Z" fill="white"/></svg></div>
+<div class="fineprint">Illustrative massing · City of Calgary data</div>
+</div>
+<div class="intro">
+<div class="kicker"><svg class="icon"><use href="#iPin"/></svg>West District <b>/</b> Calgary, AB</div>
+<h1>Urbanizing<br><em>Suburbia.</em></h1>
+<p>How much of daily life can fit within a ten‑minute walk along Broadcast Avenue?</p>
+<div class="key"><span>Built or underway</span><span>Proposed</span><span>Park</span></div>
+</div>
+<aside id="detail" hidden aria-live="polite"><button class="x" aria-label="Close place detail"><svg class="icon"><use href="#iClose"/></svg></button><span class="kicker" id="status"></span><h2 id="place"></h2><p id="insight"></p><a href="#notes" class="read">Read the field note</a></aside>
+</div>
+<div id="scrub" class="wrap">
+<button id="play"><span><svg class="icon"><use href="#iPlay"/></svg></span><span><strong>Play the walk</strong><small>Broadcast Avenue SW</small></span></button>
+<div class="meter">
+<div class="track"><div></div><span></span></div>
+<div class="ticks"><i style="--p:0%">85 St</i><i style="--p:26.1%">83 St</i><i style="--p:50.5%">81 St</i><i style="--p:62.8%">80 St</i><i style="--p:87%">78 St</i><i style="--p:100%">77 St</i></div>
+<input type="range" id="distance" min="0" max="810" value="0" step="1" aria-label="Walk along Broadcast Avenue">
+</div>
+<div class="duration"><strong><span id="metres">0</span> <small>/ 810 m</small></strong><small>≈ 10 min on foot</small></div>
+</div>
+</section>
+<section id="change"><div class="wrap">
+<div class="kicker"><svg class="icon"><use href="#iLayers"/></svg>Before &amp; after</div>
+<div class="two"><h2>Where the lots <br>got <em>smaller.</em></h2><p>Slide across twelve years of Calgary’s assessment maps. Follow the dashed line to see where Broadcast Avenue cuts across the old parcels.</p></div>
+<div class="switchbar"><div class="group" role="group" aria-label="Comparison extent"><button id="wide" aria-pressed="true">District</button><button id="block" aria-pressed="false">Study block</button></div>
+<button class="sweep outline"><svg class="icon"><use href="#iPlay"/></svg><span>Animate change</span></button></div>
+<div class="compare" style="--split:42%">
+<svg class="sheet" id="after" viewBox="-108 -252 892 628" aria-hidden="true"></svg>
+<svg class="sheet" id="before" viewBox="-108 -252 892 628" aria-hidden="true"></svg>
+<div id="split"><span><svg class="icon"><use href="#iSlide"/></svg></span></div>
+<div class="tag left">2014</div><div class="tag right">2026</div>
+<input type="range" min="0" max="100" step="0.1" value="42" id="divide" aria-label="Reveal 2014 parcels from the left, 2026 from the right">
+</div>
+<div class="caption"><span>Assessment parcels · North up</span><span>Source · City of Calgary Open Data</span></div>
+<div class="finding">
+<div class="numbers"><span><strong>2</strong>in 2014</span><span><strong>141</strong>in 2026</span></div>
+<div><h3>How many doors face the street?</h3><p>Between 83 and 81 St, just south of 8 Ave, the assessment maps show rows of smaller lots where two large parcel outlines once stood. Smaller lots can put more front doors along a street. The next step is to check which lead to a public sidewalk and which open onto a private lane.</p><p class="method">Counts refer to distinct assessment outlines intersecting the same 190 × 140 m sample. The number of homes on each lot can vary. <button class="text sources">See method</button></p></div>
+</div></div></section>
+<section id="notes"><div class="wrap">
+<div class="kicker"><svg class="icon"><use href="#iBook"/></svg>Field notes &nbsp; / &nbsp; Desk study</div>
+<div class="two"><h2>The ground floor <br>is the <em>test.</em></h2><p>An 810 m walk looks short on a map. The question is what you can reach, and how often you have to stop for cars along the way.</p></div>
+<div class="notesgrid">
+<figure><div class="photos">
+<img src="broadcast.webp" loading="lazy" decoding="async" alt="Developer illustration of shop windows, café tables and pedestrians along a wide walkway">
+<img src="rise.webp" loading="lazy" decoding="async" alt="Street-level concept for The Rise showing a corner retail space" hidden>
+<img src="ymca.webp" loading="lazy" decoding="async" alt="Proposed YMCA and library with a glazed corner and sidewalk" hidden>
+<img src="park.webp" loading="lazy" decoding="async" alt="Aerial view of Radio Park’s storm pond and the paths around it" hidden>
+</div><figcaption></figcaption></figure>
+<noscript>Enable JavaScript for the district model, parcel comparison and field notes. <a href="../../#studies">Back to investigations</a></noscript><div id="chapters"></div>
+</div></div></section>
+<section id="next"><div class="wrap"><div><div class="kicker">Next field visit</div><h2>Count doors.<br>Time the crossings.</h2></div>
+<div><p>Walk both sides of Broadcast Avenue at lunch and again after work. Count public entrances and driveways per 100 m. Time the wait at each crossing, then compare the trip to Radio Park from each side.</p><p class="question">Which block gives a pedestrian the most reasons to stop?</p></div></div></section>
+</main>
+<footer><div class="wrap"><span><a href="../../#studies">Back to investigations</a></span><button class="text sources">Sources &amp; method</button><a href="#district">Back to map</a></div></footer>
+<dialog id="sources" aria-labelledby="sourcetitle"><div class="dialoghead"><h2 id="sourcetitle">Sources &amp; method</h2><button class="x" aria-label="Close sources"><svg class="icon"><use href="#iClose"/></svg></button></div>
+<div class="body">
+<div class="kicker">West District &nbsp; / &nbsp; December 2026</div>
+<h3>Reading the model</h3>
+<p>Blue marks selected sites shown as built or under construction in the February 2025 phasing plan. Outlines mark proposals. The massing, heights, trees and shadows are illustrative. The YMCA pin locates the announced intersection. It does not define a parcel.</p>
+<p>Broadcast Avenue measures about 807 m from the eastern 85 St centreline to 77 St along the City street network. We round to 810 m. At an assumed 1.35 m/s that takes about ten minutes, before crossing delays. The player compresses the trip to 20 seconds.</p>
+<h3>What changed on the ground?</h3>
+<p>Compare the City’s 2014 and 2026 parcel assessment rolls. The dashed line shows the present avenue on both maps for orientation. These records describe property boundaries. They cannot date building completions or prove a public walking route.</p>
+<p>The study window sits inside 83 St, 81 St, 8 Ave and 8A Ave SW. It extends approximately from 51.06203° to 51.06329° N, 114.20786° to 114.20514° W. Each distinct exterior polygon intersecting the window counts once. Repeated outlines for the same geometry are removed. Local projection uses 70,000 m per degree of longitude and 111,220 m per degree of latitude.</p>
+<h3>Research and image credits</h3>
+<ol>
+<li><a href="https://hellowestdistrict.com/">West District · Developer overview</a>Street design claims. The <a href="https://hellowestdistrict.com/community/">community page</a> supplies the street illustration and the <a href="https://hellowestdistrict.com/radio-park/">Radio Park page</a> supplies the pond photograph.</li>
+<li><a href="https://hellowestdistrict.com/wp-content/uploads/2025/02/25-02-05-online-information-session-slide-deck.pdf#page=11">West District · February 2025 briefing</a>Slides 5–6 document the 2014 context and planning history. Slide 11 locates The Rise and records the phases. Slide 30 supplies the street rendering.</li>
+<li><a href="https://majorprojects.alberta.ca/details/The-Rise-Apartments-West-District/12112">Alberta Major Projects · The Rise</a>Proposed status and preliminary housing estimate.</li>
+<li><a href="https://www.ymcacalgary.org/westdistrict">YMCA Calgary · West District</a>Project location, floor areas, funding and design status. Exterior rendering from YMCA Calgary, design by GEC Architecture.</li>
+<li><a href="https://www.calgary.ca/content/dam/www/programs-services/city-planning/parks-projects-and-developments/2025-imagine-parks-annual-monitoring-report.pdf#page=15">City of Calgary · Imagine Parks, 2025</a>Radio Park opening, acreage and amenities, page 15.</li>
+<li><a href="https://data.calgary.ca/d/4dx8-rtm5">City of Calgary · Street Centreline</a>Road geometry and walk distance. Parcel outlines from <a href="https://data.calgary.ca/d/4ur7-wsgc">historical</a> and <a href="https://data.calgary.ca/d/4bsw-nn7w">current</a> assessments.</li>
+</ol>
+<p class="method">Contains information licensed under the <a href="https://data.calgary.ca/d/u45n-7awa">City of Calgary Open Data Terms of Use</a>. Geometries simplified for display. This independent study has no municipal endorsement. The architectural images above are developer and YMCA project references. The maps, comparisons and commentary are independent work.</p>
+</div></dialog>
+
+</body></html>
