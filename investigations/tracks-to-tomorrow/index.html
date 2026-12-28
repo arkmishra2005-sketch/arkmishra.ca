@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#09273b"><link rel="icon" href="mark.svg">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Manrope_700Bold.woff2">
 <link rel="preload" as="image" href="media/lake.webp">
-<link rel="stylesheet" href="study.css">
-<script defer src="route.js"></script><script defer src="map.js"></script><script defer src="study.js"></script>
+<link rel="stylesheet" href="study.css?v=2">
+<script defer src="route.js"></script><script defer src="map.js"></script><script defer src="study.js?v=2"></script>
 <script defer src="illustrations.js"></script>
 </head><body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
@@ -22,7 +22,7 @@
 <a href="#route" class="skip">Skip to interactive route</a>
 <header id="top">
  <div class="nav pad"><a class="brand" href="https://www.arkmishra.ca/"><svg aria-hidden="true"><use href="#am"/></svg><span>Ark Mishra<small>Architectural Engineering</small></span></a>
- <nav id="chapters" aria-label="Investigation"><a href="#question">Overview</a><a href="#route">Route map</a><a href="#corridor">Rail + trail</a><a href="#design">Design</a><a href="#findings">Compare</a><a href="#bridge">Lake crossing</a></nav>
+ <nav id="chapters" aria-label="Investigation"><a href="#question">Overview</a><a href="#route">Route map</a><a href="#corridors">Harvey Ave</a><a href="#corridor">Rail + trail</a><a href="#design">Design</a><a href="#findings">Compare</a><a href="#bridge">Lake crossing</a></nav>
  <a class="back" href="https://www.arkmishra.ca/#studies"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/></svg>Investigations</a>
  <button id="menu" aria-expanded="false" aria-controls="chapters">Menu <span></span></button></div>
  <div id="progress"></div>
@@ -95,11 +95,32 @@
  <div class="charts" id="charts"></div>
  <p class="note">Each chart uses its own scale and starts at zero. Passenger trips and enrolments count different things. Neither tells us how many people would ride the train. <a href="#s5">Data sources</a></p>
  <div class="lesson"><figure><img src="media/knox.jpg" loading="lazy" width="3563" height="2673" alt="A view over the waterfront and Okanagan Lake from Knox Mountain."><figcaption>Kelowna from Knox Mountain, 2008 · Sunny Goel</figcaption></figure>
- <div><div class="eyebrow">From the lake to the valley</div><h3>How far is the last block?</h3>
- <div class="pairline"><b>At UBCO, the climb matters.</b><p>A circle on the map can put a lecture hall within 400 metres of a stop. A steep hill or an indirect path could make the trip much harder with a wheelchair or a suitcase.</p></div>
- <div class="pairline"><b>At Dilworth, look across the road.</b><p>The trail passes north of Orchard Park. For someone heading to work there, the real test is where they can cross the road and how long they have to wait.</p></div>
- <p class="note">The City favours Harvey Avenue for higher-capacity transit. I’d compare the walks to jobs and homes on both corridors before choosing a route. <a href="#s2">City policy</a></p>
+ <div><div class="eyebrow">The morning commute</div><h3>Which way is everyone going?</h3>
+ <div class="pairline"><b>Downtown is only part of the trip.</b><p>During the morning rush, downtown, the hospital area, Capri-Landmark and Pandosy together draw over a third of travellers. My route reaches downtown directly but leaves several of those trips unfinished.</p></div>
+ <div class="pairline"><b>Who heads north?</b><p>About one in ten morning travellers head to the Gateway, which includes UBCO, the airport and nearby industrial land. A student walking uphill to class and a worker crossing Highway 97 to start a shift need different routes from the same platform.</p></div>
+ <p class="note"><a href="#s2">City of Kelowna · Weekday travel patterns</a></p>
  </div></div>
+</section>
+<section class="pad chapter" id="corridors" aria-labelledby="choiceTitle">
+ <div class="two">
+  <div><div class="eyebrow">Choosing a corridor</div><h2 id="choiceTitle">Why does the City favour Harvey Avenue?</h2></div>
+  <div class="prose"><p><b>About half of Kelowna’s jobs</b> are within a ten-minute walk of Harvey Avenue. That helps explain why the City wants to concentrate fast transit there.</p>
+  <p>I was drawn to the former CN line because it could keep trains clear of highway traffic. But it swings north of several destinations, and the trail already serves people walking and cycling. I mapped two trips to see what that choice costs a rider.</p></div>
+ </div>
+ <div class="alignment">
+  <figure>
+   <div class="mapKey"><span>Proposed rail line</span><span>Harvey Ave / Hwy 97</span><span>Destinations</span></div>
+   <img src="media/central-kelowna.svg" width="1120" height="635" loading="lazy" alt="Through central Kelowna the proposed rail line curves north of Harvey Avenue. Capri Centre, Orchard Park and the hospital are all south of the highway.">
+   <figcaption>Dotted lines measure straight-line distances from proposed stops to mapped buildings. Actual walks can be longer. North is up. <a href="#s7">© OpenStreetMap contributors</a> · <a href="#s2">City policy and job access</a></figcaption>
+  </figure>
+  <div class="walkResults">
+   <div><b>Dilworth to Orchard Park</b><strong>≈ 1 km</strong>
+   <p>Midtown accounts for nearly one in five midday trips. From the proposed stop, someone heading to the mall would have to cross Harvey. The walk back with groceries could be the hardest part of the trip.</p></div>
+   <div><b>Downtown to Kelowna General Hospital</b><strong>≈ 1.5 km</strong>
+   <p>Even the closest proposed stop leaves a long walk south. For someone starting an early shift, a reliable connection down Pandosy could decide whether they take the train at all.</p></div>
+  </div>
+ </div>
+ <p class="verdict"><b>What would change my route?</b> I’d time the trip from UBCO to the same workplace via each corridor, including crossings and the walk to the door. If Harvey gets people there sooner or the tracks would interrupt the trail, I’d move that stretch of the line.</p>
 </section>
 <section id="corridor" class="chapter soft pad">
  <div class="eyebrow">The Okanagan Rail Trail</div><div class="row"><h2>Keep the trail intact.</h2><p>A train could save time for a passenger and add a detour for a cyclist. Both trips belong in the design.</p></div>
@@ -113,8 +134,25 @@
  <div class="parts"><span><i style="background:#467c72"></i>Trail <b>4.5 m</b></span><span><i style="background:#558276"></i>Buffer <b>2 m</b></span><span><i style="background:#174b64"></i>Two tracks <b>7.5 m</b></span><span><i style="background:#62755e"></i>Verge <b>2 m</b></span></div>
  <figcaption>These widths add up to <b>16 m</b>. At a stop, two 3 m side platforms would bring that to <b>22 m</b>. These are design allowances. A survey would have to confirm space for clearances, drainage, utilities and ramps.</figcaption>
  </figure>
- <div class="refPhotos"><div class="twophotos"><img src="media/trail.webp" loading="lazy" alt="Waterloo reference showing the paved shared path, warning sign, benches and adjacent rail."><img src="media/parallel.webp" loading="lazy" alt="Overhead view of a path running parallel to tracks in Waterloo."></div>
- <div><div class="eyebrow">Waterloo, Ontario</div><h3>Look past the tracks.</h3><p>The bench sits clear of passing bikes. The yellow line gives both directions a place. From above, the strip between the two routes is easy to see.</p><p>These views illustrate a layout. The fence, setback and crossing design would need a separate review for electric light rail in Kelowna.</p><p class="note">Reference photographs supplied by Ark Mishra.</p></div></div>
+ <article id="waterloo" aria-labelledby="precedentTitle">
+  <div class="two">
+   <div><div class="eyebrow">Waterloo, Ontario · Design precedent</div><h2 id="precedentTitle">Walking and cycling beside ION</h2></div>
+   <div class="prose"><p>In Waterloo Park, you can walk or cycle along the Laurel Trail beside the ION tracks. The path connects Uptown with the universities. You can ride all the way to class or lock your bike and take the train.</p>
+    <p>At Northfield ION station, the <b>1.5 km Market Trail</b> connects riders to the St. Jacobs market area alongside tracks used mainly by Waterloo Central Railway. The two trails show how a path can run beside rail and extend the reach of a station.</p></div>
+  </div>
+  <div class="trailViews">
+   <figure><img src="media/trail.webp" width="1200" height="800" loading="lazy" alt="Pedestrian and bicycle markings on Waterloo Region’s Market Trail, with railway tracks to the left and a bench and bike rack to the right.">
+    <figcaption><b>At ground level · Room to stop</b>The yellow line separates directions of travel. A cyclist can pull over to lock a bike and a walker can sit on the bench without blocking the path. <a href="#s9">Market Trail · Grand River Transit</a></figcaption>
+   </figure>
+   <figure><img src="media/parallel.webp" width="399" height="501" loading="lazy" alt="Aerial view of two people on a paved trail running parallel to a railway, with a strip of vegetation in between.">
+    <figcaption><b>From above · Room to pass</b>The planted strip keeps the path separate from the rails. A side path crosses the tracks at one clearly defined point.</figcaption>
+   </figure>
+  </div>
+  <div class="transfer"><h3>What I’d bring to Kelowna</h3>
+  <div><p>Imagine riding past the proposed Spall stop just as the train lets people off. I’d run the trail behind the platform, with a separate space for the shelter, bike racks and people waiting. Riders could continue straight ahead while passengers cross the trail at a clearly marked point.</p>
+  <p>In 2021, Waterloo’s planners flagged a problem at Columbia Street. People on the Laurel Trail had to leave the path to use the traffic lights less than 90 metres away. I’d put the crossing where people already walk and ride.</p>
+  <a class="source" href="#s9">Waterloo trail plans and photo credits</a></div></div>
+ </article>
 </section>
 <section id="design" class="chapter pad">
  <div class="two"><div><div class="eyebrow">Vehicle and stations</div><h2>A line in lake colours.</h2></div><p>The deep teal band carries across the articulated cars. Timber-coloured doors stand out from the dark glass so a rider can spot where to board. The timber canopy picks up that warm tone at the platform.</p></div>
@@ -129,12 +167,7 @@
  <div class="pairline"><b>Landmark · Waterfront</b><p>Keep the promenade open. Place the canopy inland so people can still see the lake from the street.</p></div></div></div>
  <p class="note">Design assumptions for one car include a 35–40 m boarding length and a 10–15 m shelter. A longer train would need a new platform and accessibility check.</p>
 </section>
-<section class="pad chapter soft" id="future">
- <div class="two"><div><div class="eyebrow">North End · Future scenario</div><h2>What changes on the walk home?</h2></div><p>Picture two people living the same distance from a stop. One has to walk around a long block. The other takes a path through it. Slide across the drawing to see what an opening in the block, homes over shops and a crossing could change by 2050.</p></div>
- <div id="comparison"><div id="block"></div><div class="before">Long block</div><div class="after">Connected block</div><div class="divider"></div><input type="range" min="0" max="100" value="48" aria-label="Compare long block with connected block" id="split"></div>
- <p class="note">Illustrative block study for the North End. Both drawings are hypothetical. The dashed route shows the walk from home to the platform.</p>
-</section>
-<section class="chapter pad" id="findings" aria-labelledby="comparetitle">
+<section class="chapter pad soft" id="findings" aria-labelledby="comparetitle">
  <div class="two">
  <div><div class="eyebrow">Canadian light rail</div><h2 id="comparetitle">How does Kelowna compare?</h2></div>
  <div class="prose"><p>I wanted to see how far a train could go here compared with Waterloo’s ION and the first stretch of Calgary’s CTrain in 1981.</p>
@@ -180,6 +213,11 @@
  <figure class="crossing"><div id="span"></div><button id="motion" aria-label="Pause bridge animation"><svg aria-hidden="true"><use href="#pause"/></svg></button>
  <div class="shore"><b>West Kelowna</b><span>William R. Bennett Bridge</span><b>Kelowna</b></div>
  <figcaption>View looking north. The animation places a separate rail crossing in front of the existing road bridge. Heights and vehicles are exaggerated for clarity. The road bridge’s capacity to carry rail has not been assessed. <a href="#s8">Bridge design references</a></figcaption></figure>
+ <div class="lakeTrips">
+  <div><strong>9 in 10</strong><p>vehicles crossing into Kelowna have a destination in the city. How many of those trips end near a station?</p></div>
+  <div><strong>30% more</strong><p>vehicles cross each day in summer than in winter. Much of the extra traffic comes around midday, when a commuter timetable might leave long waits.</p></div>
+ </div>
+ <p class="note">These figures describe road traffic. To estimate rail demand I’d compare destinations and departure times on a winter weekday and a summer weekend. <a href="#s8">Bridge traffic sources</a></p>
  <div class="two ending">
  <div><h3>Where I’d start</h3><p>I’d test the trip from campus to downtown first. Count who can walk to the stops, measure the narrowest sections and keep the trail continuous.</p></div>
  <div><p>A separate rail crossing would need early work with syilx Okanagan communities, including Westbank First Nation. Before choosing a landing, I’d study lakebed conditions, shoreline habitat, boat access and the climb to Boucherie.</p>
@@ -190,14 +228,15 @@
  <div class="eyebrow">Research notes · December 2026</div><h2>Sources &amp; credits</h2><p>Independent student investigation by Ark Mishra. The route, phasing, station positions and vehicle are design proposals. No agency approval, ridership forecast or construction budget is assumed.</p>
  <div class="sources">
  <div id="s1"><b>Population</b><p><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/220209/t002a-eng.htm">Statistics Canada, metropolitan census counts</a> · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-official-community-plan/ch-2-planning-context">Official Community Plan, city projections</a></p></div>
- <div id="s2"><b>Travel and policy</b><p>City of Kelowna Transportation Master Plan · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-2-existing-conditions">Travel patterns</a> · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-5-policy-framework">Harvey Avenue, policy 3.1</a></p></div>
+ <div id="s2"><b>Travel and policy</b><p>City of Kelowna Transportation Master Plan · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-2-existing-conditions">Travel patterns</a> · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-4-recommended-actions">Jobs within walking distance of Harvey</a> · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-5-policy-framework">Harvey Avenue, policy 3.1</a></p></div>
  <div id="s3"><b>Shared corridor</b><p><a href="https://www.kelowna.ca/roads-transportation/active-transportation/okanagan-rail-trail">Rail Trail history</a> · <a href="https://www.kelowna.ca/our-community/community-stories/connecting-communities-through-okanagan-rail-trail">2026 trail use</a> · <a href="https://getinvolved.kelowna.ca/Clement-Crosstown-Connector">Clement Crosstown Connector</a></p></div>
+ <div id="s9"><b>Waterloo trails and photography</b><p><a href="https://www.waterloo.ca/media/vfudpzvh/waterloo-tmp-vol-2-strategy.pdf#page=59">City of Waterloo, Laurel Trail and Columbia Street, §8.7.5</a> · <a href="https://www.waterloo.ca/media/pujnffe3/rapid-transit-station-area-plans.pdf#page=42">Laurier–Waterloo Park station plan</a> · <a href="https://www.grt.ca/about-grt/plans-and-projects/active-transportation-projects/">Market Trail photograph and project, Grand River Transit</a> · <a href="https://ontarioplanners.ca/OPPIAssets/Documents/Y-Magazine/OPPI_YMag_01-2023_F3-05_12_23.pdf#page=12">Market Trail, Ontario Professional Planners Institute</a>. Aerial trail photograph · Location and photographer unconfirmed.</p></div>
  <div id="s4"><b>Stops and connections</b><p>City of Kelowna · <a href="https://www.kelowna.ca/our-community/planning-projects/urban-centre-planning">Urban centres</a>. The alignment follows a simplified map path. The first phase measures roughly 13 km along that path, before any engineering survey.</p></div>
  <div id="s5"><b>Activity by year</b><p><a href="https://ylw.kelowna.ca/business/facts-statistics">YLW passenger statistics</a> · <a href="https://pair.ok.ubc.ca/wp-content/uploads/sites/145/2026/03/UBC-Annual-Enrolment-Report-2025-26.pdf#page=31">UBC enrolment, table 4</a></p></div>
  <div id="s6"><b>Comparing the first lines</b><p><a href="https://www.regionofwaterloo.ca/news-public-notices-and-council-info/posts/stage-2-ion-light-rail-one-step-closer-in-waterloo-region/">Region of Waterloo, ION Stage 1</a> · <a href="https://newsroom.calgary.ca/calgarys-light-rail-transit-system-past-present-and-future/">City of Calgary, CTrain history</a> · <a href="https://www.calgary.ca/content/dam/transit/plans---projects/2013-0118strategyaheadweb2.pdf#page=44">Calgary Transit timeline</a> · Statistics Canada <a href="https://www66.statcan.gc.ca/eng/1988/198800570049_p.%202-17.pdf">1981 metro counts, table 2.8</a> and <a href="#s1">2021 census</a></p></div>
- <div id="s8"><b>William R. Bennett Bridge</b><p><a href="https://structurae.net/en/literature/conference-paper/design-and-construction-of-the-william-r-bennett-bridge/preview-download">Bridge designers, IABSE 2008</a> · <a href="https://www.canadianconsultingengineer.com/features/william-r-bennett-bridge/">Canadian Consulting Engineer, navigation span and pontoons</a> · <a href="https://www.issmge.org/uploads/publications/84/52/GEO11Paper1030.pdf">Geotechnical design</a></p></div>
- <div id="s7"><b>Map and terrain</b><p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> and <a href="https://openmaptiles.org/">OpenMapTiles</a>. Relief derived from <a href="https://registry.opendata.aws/terrain-tiles/">AWS Terrain Tiles</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Elevation credits</a>. North is up.</p></div>
- <div><b>Imagery</b><p><a href="https://commons.wikimedia.org/wiki/File:Kelowna_view_from_Knox_Mtn.jpg">Knox Mountain view by Sunny Goel</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Waterloo references and vehicle mockup supplied by Ark Mishra. Waterfront, shared corridor and UBCO scenes are AI-assisted concept renderings.</p></div>
+ <div id="s8"><b>William R. Bennett Bridge</b><p>City of Kelowna · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-3-forecasts-trends">Inbound destinations</a> · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-2-existing-conditions">Seasonal traffic</a> · <a href="https://structurae.net/en/literature/conference-paper/design-and-construction-of-the-william-r-bennett-bridge/preview-download">Bridge designers, IABSE 2008</a> · <a href="https://www.canadianconsultingengineer.com/features/william-r-bennett-bridge/">Canadian Consulting Engineer, navigation span and pontoons</a> · <a href="https://www.issmge.org/uploads/publications/84/52/GEO11Paper1030.pdf">Geotechnical design</a></p></div>
+ <div id="s7"><b>Map and terrain</b><p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> and <a href="https://openmaptiles.org/">OpenMapTiles</a>. Relief derived from <a href="https://registry.opendata.aws/terrain-tiles/">AWS Terrain Tiles</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Elevation credits</a>. North is up. Distances to Orchard Park and Kelowna General Hospital use the proposed platform points and OpenStreetMap destination points, rounded to the nearest 0.1 km.</p></div>
+ <div><b>Imagery</b><p><a href="https://commons.wikimedia.org/wiki/File:Kelowna_view_from_Knox_Mtn.jpg">Knox Mountain view by Sunny Goel</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Okanagan Line vehicle concept by Ark Mishra. <a href="#s9">Trail photograph credits</a>. Waterfront, shared corridor and UBCO scenes are AI-assisted concept renderings.</p></div>
  </div>
 </section>
 </main><footer class="pad"><a href="https://www.arkmishra.ca/"><svg aria-hidden="true"><use href="#am"/></svg>Ark Mishra</a><a href="https://www.arkmishra.ca/#studies">Investigations</a><a href="#top">Back to top</a></footer>

@@ -194,10 +194,10 @@
           {
             "image": "images/s104.webp",
             "title": "S104 · Connections",
-            "caption": "These details enlarge the plates, bolts and stiffeners at the ends of the steel members.",
+            "caption": "Five details show how the cantilever, roof truss, girder, skylight bracing and typical beam connect to the steel frame.",
             "preview": "images/s104-sm.webp",
-            "width": 3192,
-            "height": 2819
+            "width": 5280,
+            "height": 4080
           },
           {
             "image": "images/s103.webp",
@@ -241,10 +241,10 @@
           {
             "image": "images/m104.webp",
             "title": "M104 · Services and structure",
-            "caption": "The axonometric shows the rooftop unit and duct drops. The section below checks the route past the truss.",
+            "caption": "The fire alarm diagram and rooftop layout sit above a gym section showing how the ducts, sprinklers, lights and ceiling fan fit below the roof truss.",
             "preview": "images/m104-sm.webp",
-            "width": 3192,
-            "height": 2819
+            "width": 5280,
+            "height": 4080
           }
         ]
       },

@@ -389,3 +389,16 @@ h1 .word{padding-right:.065em;margin-right:-.065em}
 /* Mark the focused chapter at its number, including on a direct chapter link. */
 .scope:focus-visible{outline:none}
 .scope:focus-visible>h3 span{box-shadow:inset 0 -2px var(--blue)}
+
+/* Show the complete detail sheets and keep the zoom affordance outside the drawing. */
+.figureBtn:has(> img:is([src$="/m104-sm.webp"],[src$="/s104-sm.webp"])){
+  overflow:visible;
+}
+.figureBtn > img:is([src$="/m104-sm.webp"],[src$="/s104-sm.webp"]) + .fitIcon{
+  right:0;
+  bottom:-48px;
+}
+.figureBtn:has(> img:is([src$="/m104-sm.webp"],[src$="/s104-sm.webp"])) + figcaption{
+  padding-right:48px;
+  min-height:37px;
+}
