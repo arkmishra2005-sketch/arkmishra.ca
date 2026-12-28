@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tracks to Tomorrow — Ark Mishra</title>
+<meta name="description" content="Could Kelowna bring back rail and keep the trail? Ride a proposed 14-stop line from Kelowna International Airport to Westbank and compare it with the first light rail lines in Waterloo and Calgary.">
+<meta name="theme-color" content="#09273b"><link rel="icon" href="mark.svg">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Manrope_700Bold.woff2">
+<link rel="preload" as="image" href="media/lake.webp">
+<link rel="stylesheet" href="study.css">
+<script defer src="route.js"></script><script defer src="map.js"></script><script defer src="study.js"></script>
+<script defer src="illustrations.js"></script>
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<symbol id="am" viewBox="0 0 61 40"><path fill="none" stroke="currentColor" stroke-width="3.8" d="M2 36 19 5 36 36M12 36 29 5 40.5 26 52 5 59 36M18 26H30"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="2" d="M6 4L20 12 6 20Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="5" d="M7 4V20M17 4V20"/></symbol>
+<symbol id="replay" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.3" d="M4 10A8 8 0 1 1 5 17 M4 3v7h7"/></symbol>
+<symbol id="track" viewBox="0 0 28 28"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 12H27M1 16H27M22 12a8.4 8.4 0 0 0-16 0M6 16a8.4 8.4 0 0 0 16 0"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g stroke="currentColor" fill="none" stroke-width="2"><path d="M20 10C20 15 12 22 12 22S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></g></symbol>
+</svg>
+<a href="#route" class="skip">Skip to interactive route</a>
+<header id="top">
+ <div class="nav pad"><a class="brand" href="https://www.arkmishra.ca/"><svg aria-hidden="true"><use href="#am"/></svg><span>Ark Mishra<small>Architectural Engineering</small></span></a>
+ <nav id="chapters" aria-label="Investigation"><a href="#question">Overview</a><a href="#route">Route map</a><a href="#corridor">Rail + trail</a><a href="#design">Design</a><a href="#findings">Compare</a><a href="#bridge">Lake crossing</a></nav>
+ <a class="back" href="https://www.arkmishra.ca/#studies"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/></svg>Investigations</a>
+ <button id="menu" aria-expanded="false" aria-controls="chapters">Menu <span></span></button></div>
+ <div id="progress"></div>
+</header>
+<main>
+<section class="hero" aria-labelledby="title">
+ <img src="media/lake.webp" class="panorama" fetchpriority="high" alt="Concept rendering of the cream and teal Okanagan Line on a gravel track separated from the lakeside promenade by a fence and planted strip.">
+ <div class="heroCopy pad">
+ <div class="tag"><svg aria-hidden="true"><use href="#pin"/></svg>Kelowna, British Columbia</div>
+ <h1 id="title">Tracks to<br>Tomorrow</h1>
+ <p>Could Kelowna add light rail while keeping the Rail Trail and every lane of Highway 97?</p>
+ <div class="actions"><a class="cta" id="ride" href="#route"><svg aria-hidden="true"><use href="#go"/></svg>Ride the line</a><a href="#question" class="study">Read the study</a></div>
+ </div>
+ <div class="heroNote pad"><span class="mono"><i></i>Independent concept by Ark Mishra</span><span>Waterfront · Concept rendering</span></div>
+</section>
+<div class="lineStrip pad">
+ <div class="lineID"><svg aria-hidden="true"><use href="#track"/></svg><div>Okanagan Line<small>14 candidate stops</small></div></div>
+ <div id="strip" aria-label="Jump to a candidate stop"></div>
+</div>
+<section id="question" class="pad chapter">
+ <div class="two">
+  <div><div class="eyebrow">The question</div><h2>What if the train ran <em>beside</em> the trail?</h2></div>
+  <div class="prose"><p>During four months working in Kelowna, I kept thinking about two trips. How would I get from the airport to campus without a car? And could I still ride a bike along the old railway if trains came back?</p>
+  <p>Studying in Waterloo gave me a reference point. ION brings a train right to the university. In Kelowna, that same idea runs up against a path people already use, a busy highway and a lake.</p>
+  <div class="credit">Ark Mishra &nbsp; / &nbsp; Architectural Engineering, University of Waterloo</div></div>
+ </div>
+ <div class="numbers">
+ <div class="stat"><strong>222,162</strong><p>People in the Kelowna metro area in 2021. That’s <b>14% growth</b> in five years.</p><a href="#s1">Statistics Canada · Census</a></div>
+ <div class="stat"><strong>4 in 5</strong><p>Trips by car in the City’s travel baseline, including passengers as well as drivers.</p><a href="#s2">Kelowna · 2018 travel survey</a></div>
+ <div class="stat"><strong>600,000</strong><p>Visits a year to the Okanagan Rail Trail, according to the City. Losing that path would change everyday trips too.</p><a href="#s3">Kelowna · 2026 trail update</a></div>
+ </div>
+</section>
+<section id="route" class="dark pad chapter" aria-labelledby="maptitle">
+ <div class="eyebrow">Interactive alignment study</div>
+ <div class="row"><h2 id="maptitle">Ride the Okanagan Line</h2><p>From the airport to Westbank via UBCO and downtown. Choose a stop to explore the connections.</p></div>
+ <div class="mapBox">
+ <div id="basin">
+  <canvas id="terrain" aria-hidden="true"></canvas><div id="stations"></div>
+  <div class="tools"><button id="follow" aria-pressed="false"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/></svg>Follow train</button>
+  <button id="expand" aria-label="Expand map" aria-pressed="false"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5"/></svg></button></div>
+  <div class="mapCredit"><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · <a href="#s7">Map credits</a></div>
+ </div>
+ <div class="stopInfo">
+  <div class="mono stopmeta"><span id="stopID">Stop 01 / 14</span><span id="phase">Phase 2</span></div>
+  <div class="selected"><h3 id="stopName" aria-live="polite">YLW Airport</h3><p id="text"></p></div>
+  <div class="choice"><label for="jump">Choose a stop</label><select id="jump"></select></div>
+  <div class="layers"><div class="sub">Map layers</div>
+  <label><input type="checkbox" id="showTrail" checked><span class="key mint"></span>Rail Trail</label>
+  <label><input type="checkbox" id="radii"><span class="ring"></span>400 / 800 m radii</label>
+  </div>
+ </div>
+ <div class="player"><button id="play" class="round" aria-label="Play route"><svg><use href="#go"/></svg></button>
+ <button id="prev" aria-label="Previous stop"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 5h2v14H5zM19 5L8 12l11 7z"/></svg></button>
+ <div class="scrub"><div id="ticks"></div><input type="range" id="seek" value="0" min="0" max="13" step=".01" aria-label="Route position"></div>
+ <button id="next" aria-label="Next stop"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg></button>
+ <button id="speed" aria-label="Playback speed">1×</button></div>
+ </div>
+ <div class="legend"><span><i class="key"></i>Core line</span><span><i class="key dash"></i>Possible extensions</span><span><i class="hollow"></i>Conditional stop</span><span><i class="key travel"></i>Travelled</span><span>Concept route · Playback time is illustrative</span></div>
+ <div class="phaseRow">
+ <div><b>First · Campus to downtown</b><p>Test UBCO to Queensway first. Keep the trail connected through each junction. Sexsmith and Waterfront depend on the walking routes they add.</p></div>
+ <div><b>Next · Airport access</b><p>Extend north only if passengers with bags can reach the terminal easily. A covered, step-free path would matter most in winter.</p></div>
+ <div><b>Later · Across the lake</b><p>The dashed line marks a crossing to study. It follows the William R. Bennett Bridge on a separate alignment. Westside depends on access from nearby homes.</p></div>
+ </div>
+ <p class="note">The trail line is offset for clarity. The circles show straight-line distances. A creek, a highway or a steep slope can make the walk much longer. <a href="#s4">Route sources</a></p>
+</section>
+<section class="pad chapter data" id="travel">
+ <div class="two"><div><div class="eyebrow">The case for a closer look</div><h2>Where do people need to go?</h2></div>
+ <div class="prose"><p>A student makes the same trip all term. A visitor landing at YLW might ride once. A hospital worker may need a connection before dawn. I’d start by counting how many people need the same stretch of track at the same time.</p>
+ <p>The City’s growth scenario puts <b>about 207,000 people inside Kelowna by 2041</b>. That forecast covers the city alone. The metro census includes surrounding communities.</p></div></div>
+ <div class="charts" id="charts"></div>
+ <p class="note">Each chart uses its own scale and starts at zero. Passenger trips and enrolments count different things. Neither tells us how many people would ride the train. <a href="#s5">Data sources</a></p>
+ <div class="lesson"><figure><img src="media/knox.jpg" loading="lazy" width="3563" height="2673" alt="A view over the waterfront and Okanagan Lake from Knox Mountain."><figcaption>Kelowna from Knox Mountain, 2008 · Sunny Goel</figcaption></figure>
+ <div><div class="eyebrow">From the lake to the valley</div><h3>How far is the last block?</h3>
+ <div class="pairline"><b>At UBCO, the climb matters.</b><p>A circle on the map can put a lecture hall within 400 metres of a stop. A steep hill or an indirect path could make the trip much harder with a wheelchair or a suitcase.</p></div>
+ <div class="pairline"><b>At Dilworth, look across the road.</b><p>The trail passes north of Orchard Park. For someone heading to work there, the real test is where they can cross the road and how long they have to wait.</p></div>
+ <p class="note">The City favours Harvey Avenue for higher-capacity transit. I’d compare the walks to jobs and homes on both corridors before choosing a route. <a href="#s2">City policy</a></p>
+ </div></div>
+</section>
+<section id="corridor" class="chapter soft pad">
+ <div class="eyebrow">The Okanagan Rail Trail</div><div class="row"><h2>Keep the trail intact.</h2><p>A train could save time for a passenger and add a detour for a cyclist. Both trips belong in the design.</p></div>
+ <div class="history"><div><b>2013</b>Rail service ends</div><div><b>2015</b>Corridor purchase closes</div><div><b>2018</b>Most of the trail opens</div><div><b>What if?</b>Rail returns alongside it</div></div>
+ <figure class="wide"><img loading="lazy" src="media/greenway.webp" width="1942" height="809" alt="Illustration of a two-way paved path separated from a train by planting and a continuous fence."><figcaption>Shared corridor · Concept rendering. The path stays separate from the track bed.</figcaption></figure>
+ <div class="two trailWords"><div><h3>Would it actually fit?</h3><p>In an open stretch, the train and trail could sit side by side. Between Spall and Highway 33, the planned Clement road connection, creek and crossings all compete for room. Downtown, a platform also has to leave space for a sidewalk.</p></div>
+ <div><p>The City’s preliminary Clement design includes separate trail crossings at Dilworth and Highway 33. Space for future transit still needs testing. If the tracks force someone onto a road or break a cycling connection, I’d change the rail alignment first.</p><a class="source" href="#s3">Trail history and Clement design</a></div></div>
+ <figure class="explore" id="cross-section">
+ <h3>A cross-section between stops</h3>
+ <div id="slice"><img loading="lazy" src="media/corridor.svg" width="864" height="303" alt="A 4.5 m shared trail and 2 m planted buffer sit alongside two tracks and a verge. The section totals 16 metres."></div>
+ <div class="parts"><span><i style="background:#467c72"></i>Trail <b>4.5 m</b></span><span><i style="background:#558276"></i>Buffer <b>2 m</b></span><span><i style="background:#174b64"></i>Two tracks <b>7.5 m</b></span><span><i style="background:#62755e"></i>Verge <b>2 m</b></span></div>
+ <figcaption>These widths add up to <b>16 m</b>. At a stop, two 3 m side platforms would bring that to <b>22 m</b>. These are design allowances. A survey would have to confirm space for clearances, drainage, utilities and ramps.</figcaption>
+ </figure>
+ <div class="refPhotos"><div class="twophotos"><img src="media/trail.webp" loading="lazy" alt="Waterloo reference showing the paved shared path, warning sign, benches and adjacent rail."><img src="media/parallel.webp" loading="lazy" alt="Overhead view of a path running parallel to tracks in Waterloo."></div>
+ <div><div class="eyebrow">Waterloo, Ontario</div><h3>Look past the tracks.</h3><p>The bench sits clear of passing bikes. The yellow line gives both directions a place. From above, the strip between the two routes is easy to see.</p><p>These views illustrate a layout. The fence, setback and crossing design would need a separate review for electric light rail in Kelowna.</p><p class="note">Reference photographs supplied by Ark Mishra.</p></div></div>
+</section>
+<section id="design" class="chapter pad">
+ <div class="two"><div><div class="eyebrow">Vehicle and stations</div><h2>A line in lake colours.</h2></div><p>The deep teal band carries across the articulated cars. Timber-coloured doors stand out from the dark glass so a rider can spot where to board. The timber canopy picks up that warm tone at the platform.</p></div>
+ <div class="vehicle"><div class="vehiclemark"><svg aria-hidden="true"><use href="#track"/></svg>Okanagan Line</div>
+ <img loading="lazy" src="media/line.webp" width="1344" height="756" alt="Ark’s original low-floor electric train mockup with cream body, deep teal livery and bronze doors.">
+ <div class="spec"><span>30–32 m vehicle concept</span><span>Low floor</span><span>Overhead power</span></div></div>
+ <div class="palette"><span style="--c:#244c50">Lake teal</span><span style="--c:#75978b">Sage</span><span style="--c:#c0a17d">Timber</span><span style="--c:#e2ddd1">Limestone</span><span style="--c:#343b3c">Charcoal</span></div>
+ <div class="stopTypes"><figure><img loading="lazy" src="media/campus.webp" width="1672" height="941" alt="Concept of UBCO in winter, with a timber canopy, glass wind screen, bench and low boarding platform."><figcaption>UBCO in winter · Concept rendering</figcaption></figure>
+ <div><h3>Three kinds of stop</h3>
+ <div class="pairline"><b>Neighbourhood · Gordon</b><p>A short timber roof shades the bench. Glass blocks wind while keeping the approaching train in view.</p></div>
+ <div class="pairline"><b>Campus · UBCO</b><p>Give students a step-free route from the platform to campus that crews can clear in winter. Keep snow storage and bicycle racks outside that path.</p></div>
+ <div class="pairline"><b>Landmark · Waterfront</b><p>Keep the promenade open. Place the canopy inland so people can still see the lake from the street.</p></div></div></div>
+ <p class="note">Design assumptions for one car include a 35–40 m boarding length and a 10–15 m shelter. A longer train would need a new platform and accessibility check.</p>
+</section>
+<section class="pad chapter soft" id="future">
+ <div class="two"><div><div class="eyebrow">North End · Future scenario</div><h2>What changes on the walk home?</h2></div><p>Picture two people living the same distance from a stop. One has to walk around a long block. The other takes a path through it. Slide across the drawing to see what an opening in the block, homes over shops and a crossing could change by 2050.</p></div>
+ <div id="comparison"><div id="block"></div><div class="before">Long block</div><div class="after">Connected block</div><div class="divider"></div><input type="range" min="0" max="100" value="48" aria-label="Compare long block with connected block" id="split"></div>
+ <p class="note">Illustrative block study for the North End. Both drawings are hypothetical. The dashed route shows the walk from home to the platform.</p>
+</section>
+<section class="chapter pad" id="findings" aria-labelledby="comparetitle">
+ <div class="two">
+ <div><div class="eyebrow">Canadian light rail</div><h2 id="comparetitle">How does Kelowna compare?</h2></div>
+ <div class="prose"><p>I wanted to see how far a train could go here compared with Waterloo’s ION and the first stretch of Calgary’s CTrain in 1981.</p>
+ <p>I’d start with <b>UBCO to downtown</b>. The airport and West Kelowna would come later.</p></div></div>
+ <figure class="compareLines" aria-labelledby="comparetitle">
+ <div class="cities">
+ <article data-id="ion" style="--accent:#185d9a">
+ <div class="mono">ION · Opened 2019</div><h3>Waterloo</h3>
+ <div class="art" aria-hidden="true"></div>
+ <div class="journey"><strong>19 km</strong><b>19 stops</b></div>
+ <p>Conestoga to Fairway</p>
+ <div class="pop"><span>Metro population · 2021</span><b>575,847</b></div>
+ <div class="bar" style="--width:91.99%"></div>
+ <p class="insight">ION links two city centres and the University of Waterloo. On a trip to class, the last few minutes from the platform matter as much as the ride.</p>
+ </article>
+ <article data-id="okanagan" style="--accent:#006859">
+ <div class="mono">Okanagan Line · Proposed</div><h3>Kelowna</h3>
+ <div class="art" aria-hidden="true"></div>
+ <div class="journey"><strong>≈13 km</strong><b>10 possible stops</b></div>
+ <p>UBCO to Downtown Central</p>
+ <div class="pop"><span>Metro population · 2021</span><b>222,162</b></div>
+ <div class="bar" style="--width:35.49%"></div>
+ <p class="insight">Kelowna’s first stretch would be longer than Calgary’s original line, with about a third of its metro population. How many daily trips would concentrate between campus and downtown?</p>
+ </article>
+ <article data-id="ctrain" style="--accent:#83452e">
+ <div class="mono">CTrain · Opened 1981</div><h3>Calgary</h3>
+ <div class="art" aria-hidden="true"></div>
+ <div class="journey"><strong>10.9 km</strong><b>16 stops</b></div>
+ <p>Anderson to downtown</p>
+ <div class="pop"><span>Metro population · 1981</span><b>625,966</b></div>
+ <div class="bar" style="--width:100%"></div>
+ <p class="insight">Calgary started with the south line. The northeast line followed in 1985 and the northwest in 1987. By 1990 the system had 31 stations.</p>
+ </article>
+ </div>
+ <figcaption>Route lengths share one scale. Dots count stops and show simplified spacing. Kelowna’s length follows the mapped concept and includes the optional Sexsmith and Waterfront stops. Population bars compare census metro areas, including Kitchener–Cambridge–Waterloo and Calgary using 1986 boundaries. <a href="#s6">Sources and dates</a></figcaption>
+ </figure>
+</section>
+<section class="dark pad chapter close" id="bridge" aria-labelledby="crossTitle">
+ <div class="two"><div><div class="eyebrow">West Kelowna</div><h2 id="crossTitle">Crossing Okanagan Lake</h2></div><div class="prose">
+ <p>From the water, the William R. Bennett Bridge looks almost flat until it rises near the west shore. Sailboats get <b>18 metres of clearance</b> there. Over deeper water, nine connected concrete pontoons carry the road.</p>
+ <p>The difficult part for a train would be where the floating deck meets the fixed spans. As the lake rises and falls, the deck moves. How would the rails stay aligned at that joint?</p>
+ </div></div>
+ <figure class="crossing"><div id="span"></div><button id="motion" aria-label="Pause bridge animation"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+ <div class="shore"><b>West Kelowna</b><span>William R. Bennett Bridge</span><b>Kelowna</b></div>
+ <figcaption>View looking north. The animation places a separate rail crossing in front of the existing road bridge. Heights and vehicles are exaggerated for clarity. The road bridge’s capacity to carry rail has not been assessed. <a href="#s8">Bridge design references</a></figcaption></figure>
+ <div class="two ending">
+ <div><h3>Where I’d start</h3><p>I’d test the trip from campus to downtown first. Count who can walk to the stops, measure the narrowest sections and keep the trail continuous.</p></div>
+ <div><p>A separate rail crossing would need early work with syilx Okanagan communities, including Westbank First Nation. Before choosing a landing, I’d study lakebed conditions, shoreline habitat, boat access and the climb to Boucherie.</p>
+ <a href="#route" id="cross" class="cta"><svg aria-hidden="true"><use href="#go"/></svg>Ride west from downtown</a></div>
+ </div>
+</section>
+<section id="sources" class="pad chapter">
+ <div class="eyebrow">Research notes · December 2026</div><h2>Sources &amp; credits</h2><p>Independent student investigation by Ark Mishra. The route, phasing, station positions and vehicle are design proposals. No agency approval, ridership forecast or construction budget is assumed.</p>
+ <div class="sources">
+ <div id="s1"><b>Population</b><p><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/220209/t002a-eng.htm">Statistics Canada, metropolitan census counts</a> · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-official-community-plan/ch-2-planning-context">Official Community Plan, city projections</a></p></div>
+ <div id="s2"><b>Travel and policy</b><p>City of Kelowna Transportation Master Plan · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-2-existing-conditions">Travel patterns</a> · <a href="https://www.kelowna.ca/our-community/planning-projects/2040-transportation-master-plan/ch-5-policy-framework">Harvey Avenue, policy 3.1</a></p></div>
+ <div id="s3"><b>Shared corridor</b><p><a href="https://www.kelowna.ca/roads-transportation/active-transportation/okanagan-rail-trail">Rail Trail history</a> · <a href="https://www.kelowna.ca/our-community/community-stories/connecting-communities-through-okanagan-rail-trail">2026 trail use</a> · <a href="https://getinvolved.kelowna.ca/Clement-Crosstown-Connector">Clement Crosstown Connector</a></p></div>
+ <div id="s4"><b>Stops and connections</b><p>City of Kelowna · <a href="https://www.kelowna.ca/our-community/planning-projects/urban-centre-planning">Urban centres</a>. The alignment follows a simplified map path. The first phase measures roughly 13 km along that path, before any engineering survey.</p></div>
+ <div id="s5"><b>Activity by year</b><p><a href="https://ylw.kelowna.ca/business/facts-statistics">YLW passenger statistics</a> · <a href="https://pair.ok.ubc.ca/wp-content/uploads/sites/145/2026/03/UBC-Annual-Enrolment-Report-2025-26.pdf#page=31">UBC enrolment, table 4</a></p></div>
+ <div id="s6"><b>Comparing the first lines</b><p><a href="https://www.regionofwaterloo.ca/news-public-notices-and-council-info/posts/stage-2-ion-light-rail-one-step-closer-in-waterloo-region/">Region of Waterloo, ION Stage 1</a> · <a href="https://newsroom.calgary.ca/calgarys-light-rail-transit-system-past-present-and-future/">City of Calgary, CTrain history</a> · <a href="https://www.calgary.ca/content/dam/transit/plans---projects/2013-0118strategyaheadweb2.pdf#page=44">Calgary Transit timeline</a> · Statistics Canada <a href="https://www66.statcan.gc.ca/eng/1988/198800570049_p.%202-17.pdf">1981 metro counts, table 2.8</a> and <a href="#s1">2021 census</a></p></div>
+ <div id="s8"><b>William R. Bennett Bridge</b><p><a href="https://structurae.net/en/literature/conference-paper/design-and-construction-of-the-william-r-bennett-bridge/preview-download">Bridge designers, IABSE 2008</a> · <a href="https://www.canadianconsultingengineer.com/features/william-r-bennett-bridge/">Canadian Consulting Engineer, navigation span and pontoons</a> · <a href="https://www.issmge.org/uploads/publications/84/52/GEO11Paper1030.pdf">Geotechnical design</a></p></div>
+ <div id="s7"><b>Map and terrain</b><p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> and <a href="https://openmaptiles.org/">OpenMapTiles</a>. Relief derived from <a href="https://registry.opendata.aws/terrain-tiles/">AWS Terrain Tiles</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Elevation credits</a>. North is up.</p></div>
+ <div><b>Imagery</b><p><a href="https://commons.wikimedia.org/wiki/File:Kelowna_view_from_Knox_Mtn.jpg">Knox Mountain view by Sunny Goel</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Waterloo references and vehicle mockup supplied by Ark Mishra. Waterfront, shared corridor and UBCO scenes are AI-assisted concept renderings.</p></div>
+ </div>
+</section>
+</main><footer class="pad"><a href="https://www.arkmishra.ca/"><svg aria-hidden="true"><use href="#am"/></svg>Ark Mishra</a><a href="https://www.arkmishra.ca/#studies">Investigations</a><a href="#top">Back to top</a></footer>
+</body></html>
