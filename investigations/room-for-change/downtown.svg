@@ -1,0 +1,44 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 535" width="920" height="535">
+ <title>Downtown Calgary, schematic neighbourhood plan</title>
+ <defs>
+  <pattern id="blocks" x="25" y="4" width="195" height="141" patternUnits="userSpaceOnUse">
+   <path fill="#deE7EE" d="M4 4H61V43H4zM69 4H126V43H69zM134 4H191V43H134zM4 51H61V90H4zM69 51H126V90H69zM134 51H191V90H134zM4 98H61V137H4zM69 98H126V137H69zM134 98H191V137H134z"/>
+   <g fill="#cedce7" stroke="#eff4f8" stroke-width="1.3">
+    <path d="M7 8h21v30H7zM31 7h26v12H46v20H31zM72 8h11v31H72zM85 8h35v12H85zM93 23h30v15H93zM137 7h28v31h-28zM168 8h20v17h-8v14h-12zM7 54H58v14H7zM9 70h16v16H9zM27 70h24v16H27zM72 55h34v31H72zM108 55h14v31h-14zM139 57h46v26h-46zM7 101h31v16H24v16H7zM42 102h15v31H42zM72 101h22v32H72zM96 101h25v15H96zM96 119h21v15H96zM138 101h47v32h-47z"/>
+   </g>
+  </pattern>
+  <path id="shore" d="M-4 132Q60 137 157 92T380 21Q512 -20 710 18Q840 41 930 70"/>
+  <path id="bow" d="M0 137Q80 123 160 81T392 8"/>
+  <path id="tracks" d="M-10 499Q350 466 578 481T930 482"/>
+ </defs>
+ <rect width="920" height="535" fill="#f7fafc"/>
+ <rect width="920" height="535" fill="url(#blocks)"/>
+ <g fill="#bbdaca"><path d="M92 337h60v39H92zM548 99h59v43h-59zM745 338h55v38h-55zM482 289h57v40h-57z"/><path d="M0 0h920v119Q766 67 640 74L421 92Q233 84 0 198Z"/></g>
+ <path d="M156 124Q430 16 593 58T920 95V0H0V177Z" fill="#eef4f9"/>
+ <use xlink:href="#shore" stroke="#9fcce3" stroke-width="72" fill="none"/>
+ <use xlink:href="#shore" stroke="#b2daec" stroke-width="63" fill="none"/>
+ <path d="M334 67Q426 12 632 30Q572 62 484 65L396 77Z" fill="#a7ceba" stroke="#89b9a2" stroke-width="1.5"/>
+ <path d="M365 62L414 53 473 55 500 40 555 44 602 35M486 52L473 31" fill="none" stroke="#d4e8df" stroke-width="3"/>
+ <path d="M0 184Q196 107 330 98T641 80T924 119M95 98Q97 169 91 215M675 0V167M350 45v76" fill="none" stroke="#fff" stroke-width="7"/>
+ <g fill="none"><path d="M0 333H920" stroke="#7193b4" stroke-width="5"/><path d="M0 333H920" stroke="#f7fcff" stroke-width="1" stroke-dasharray="5 3"/>
+  <use xlink:href="#tracks" stroke="#f3f7fa" stroke-width="28"/><use xlink:href="#tracks" stroke="#97aaba" stroke-width="8" stroke-dasharray="2 4"/><use xlink:href="#tracks" stroke="#8096ad" stroke-width="1.4"/>
+ </g>
+ <g fill="#455f75" font-family="Arial,sans-serif" font-size="15" font-weight="bold" style="paint-order:stroke;stroke:#f4f8fb;stroke-width:5;stroke-linejoin:round">
+  <text font-size="18" font-style="italic" fill="#306587" stroke="#b2daec" letter-spacing="2"><textPath xlink:href="#bow" startOffset="8%">Bow River</textPath></text>
+  <text x="389" y="121" fill="#4b675c" font-size="18" letter-spacing="3">EAU CLAIRE</text>
+  <text x="448" y="149" text-anchor="middle">3 AVE SW</text><text x="448" y="197" text-anchor="middle">4 AVE SW</text>
+  <text x="448" y="244" text-anchor="middle">5 AVE SW</text>
+  <text x="448" y="292" text-anchor="middle" font-size="23" letter-spacing="4" fill="#61758e">DOWNTOWN</text>
+  <text x="448" y="338" text-anchor="middle" fill="#3c6588">7 AVE · CTRAIN</text>
+  <text x="448" y="385" text-anchor="middle">8 AVE SW</text>
+  <text x="448" y="432" text-anchor="middle">9 AVE SW</text>
+  <text x="773" y="408">9 AVE SE</text>
+  <text transform="translate(679,310) rotate(-90)" letter-spacing="1">CENTRE ST</text>
+  <text transform="translate(159,157) rotate(-90)">8 ST SW</text>
+  <text transform="translate(224,323) rotate(-90)">7 ST SW</text>
+  <text transform="translate(354,324) rotate(-90)">5 ST SW</text>
+  <text x="658" y="501" text-anchor="middle" letter-spacing="1.1">CALGARY TOWER</text>
+ </g>
+ <g fill="#233e5b" stroke="#fff" stroke-width="1.7"><path d="M658 429h35v10l-10 9-3 25h4v5h-17v-5h4l-3-25-10-9z"/><path d="M664 429v-5h23v5M675 424v-10"/></g>
+ <g transform="translate(43 37)" fill="#143053"><circle r="28" fill="#fff"/><path d="M0 -14 9 8 0 3 -9 8z"/><text x="0" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="13">N</text></g>
+</svg>
