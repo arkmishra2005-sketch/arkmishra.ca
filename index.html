@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#06265f">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Manrope_700Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head><body>
 <a href="#work" class="skip">Skip to projects</a>
 <header id="top">
@@ -33,28 +33,46 @@
 <div id="grid" class="pair"></div>
 </section>
 <section class="pad block" id="studies">
-<div class="bar"><h2>Investigations</h2><span class="micro">Independent research</span></div>
+<div class="bar"><h2>Investigations</h2>
+<button type="button" id="motionPreview" hidden>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path class="pauseMark" d="M5 4h5v16H5zM14 4h5v16h-5z"/><path class="playMark" d="M6 3v18l15-9z"/></svg>
+<span>Pause previews</span></button></div>
 <div class="pair">
-<a class="card reveal" href="investigations/west-district/" aria-label="Urbanizing Suburbia · Explore West District, Calgary">
-<div class="photo"><img loading="lazy" decoding="async" src="images/0-11.webp" alt="West District rendering overlooking Radio Park"></div>
-<div class="meta">Calgary, AB &nbsp; / &nbsp; Mixed-use neighbourhoods</div>
-<div class="photoheader"><h3>Urbanizing Suburbia</h3><span data-icon="up"></span></div>
-<p>Can West District bring downtown vibrancy to the suburbs? I traced the route from the shops to Radio Park to see how apartments, storefronts and a stormwater pond can make a neighbourhood feel alive.</p>
+<a class="card reveal" href="investigations/west-district/">
+ <div class="photo"><div class="sceneClip districtLight">
+  <img loading="lazy" decoding="async" src="images/0-11.webp" alt="An aerial rendering of Radio Park and the West District neighbourhood at dusk.">
+  <img loading="lazy" decoding="async" src="investigations/west-district/evening.webp" alt="">
+ </div></div>
+ <div class="meta">Calgary, AB &nbsp; / &nbsp; Urban design</div>
+ <div class="photoheader"><h3>Urbanizing Suburbia</h3><span data-icon="up"></span></div>
+ <p>Can West District bring downtown vibrancy to the suburbs? I traced the walk from the shops to Radio Park to see what makes people want to stay.</p>
 </a>
-<a class="card reveal" href="investigations/tracks-to-tomorrow/" aria-label="Tracks to Tomorrow · Explore the Okanagan Line, Kelowna">
-<div class="photo"><img loading="lazy" decoding="async" src="investigations/tracks-to-tomorrow/media/lake.webp" style="object-position:68% center" alt="A light rail vehicle runs parallel to a lakeside path, separated by a fence and planting."></div>
-<div class="meta">Kelowna, BC &nbsp; / &nbsp; Transit and public space</div>
-<div class="photoheader"><h3>Tracks to Tomorrow</h3><span data-icon="up"></span></div>
-<p>Could Kelowna bring back rail and keep the trail? I mapped a line from the airport to West Kelowna and drew a cross-section to see how much room trains, walkers and cyclists would need side by side.</p>
+<a class="card reveal" href="investigations/tracks-to-tomorrow/">
+ <div class="photo"><div class="sceneClip">
+ <svg class="trainView" viewBox="0 0 1920 819" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Okanagan Line travels beside a separate walking and cycling path along the lake.">
+  <defs>
+   <clipPath id="railVehicle"><path d="M819 482 Q820 466 852 404 Q870 359 918 359 L1027 359 1028 354 1084 354 1087 363 1097 363 1100 355 1194 356 1197 366 1317 366 1321 359 1413 360 1416 369 1480 371 1492 364 1541 364 1546 370 1656 372 1662 365 1779 366 1783 374 1811 376 Q1842 376 1854 405 Q1874 453 1874 486 L1871 504 1836 508 Q1818 525 1798 509 H1006 Q996 521 980 510 L943 510 Q927 525 909 510 L838 506 Q816 507 819 482Z"/></clipPath>
+   <g id="carriage">
+    <ellipse cx="1348" cy="512" rx="525" ry="8" opacity=".52" fill="#16140f"/>
+    <path d="M1618 370L1558 349L1637 324H1602M1593 367L1558 349M1637 324h14" stroke="#292d33" stroke-width="7" fill="none"/>
+    <path d="M1617 367L1559 347L1633 324" stroke="#b8b3a4" stroke-width="2" fill="none"/>
+    <image href="investigations/tracks-to-tomorrow/media/lake.webp" width="1920" height="819" clip-path="url(#railVehicle)"/>
+   </g>
+  </defs>
+  <image href="investigations/tracks-to-tomorrow/media/rail-plate.webp" width="1920" height="819"/>
+  <g class="depart"><use href="#carriage"/><use href="#carriage" x="2190"/></g>
+ </svg></div></div>
+ <div class="meta">Kelowna, BC &nbsp; / &nbsp; Transit design</div>
+ <div class="photoheader"><h3>Tracks to Tomorrow</h3><span data-icon="up"></span></div>
+ <p>Could Kelowna bring back rail and keep the trail? I mapped a line to West Kelowna and drew a cross-section to see how much room people and trains would need.</p>
 </a>
-<a class="afterCard reveal" href="investigations/after-dark/" data-dusk>
- <div class="afterScene"><img width="1672" height="941" loading="lazy" src="investigations/after-dark/sunset.webp" alt=""><canvas aria-hidden="true" data-evening="investigations/after-dark/evening.webp" width="1672" height="941"></canvas></div>
- <div class="afterCopy">
-  <div class="micro">Calgary, AB &nbsp; / &nbsp; Research in progress</div>
-  <h3>After <em>Dark</em></h3>
-  <p>Could an empty office tower become a place you’d want to live? I’m exploring how far daylight can reach into a deep office floor.</p>
-  <span class="watch">Watch the tower light up <span data-icon="right"></span></span>
- </div>
+<a class="card reveal" href="investigations/room-for-change/">
+ <div class="photo"><div class="sceneClip">
+  <video muted loop playsinline preload="none" poster="investigations/room-for-change/homes.webp" src="investigations/room-for-change/preview.mp4" aria-label="A cutaway of a downtown office floor during its conversion into two apartments."></video>
+ </div></div>
+ <div class="meta">Calgary, AB &nbsp; / &nbsp; Adaptive reuse</div>
+ <div class="photoheader"><h3>Room for Change</h3><span data-icon="up"></span></div>
+ <p>As a city’s needs change, how can we make better use of its buildings? I’m testing how two homes could fit inside the frame of a downtown office tower.</p>
 </a>
 </div></section>
 <section class="pad block" id="about">
@@ -73,7 +91,7 @@
 <div class="tools"><span id="position" class="micro"></span><button id="minus" aria-label="Zoom out">−</button><button id="fit">100%</button><button id="plus" aria-label="Zoom in">+</button><button id="dismiss" aria-label="Close viewer" data-icon="close"></button></div>
 <div id="viewport"><div id="paper"><div id="printWrap"><img id="print" alt=""></div></div></div>
 <div id="legend"><button id="prior" aria-label="Previous image" data-icon="left"></button><div id="cap" aria-live="polite"></div><button id="following" aria-label="Next image" data-icon="right"></button></div></dialog>
-<script defer src="investigations/after-dark/lights.js"></script>
+<script defer src="previews.js"></script>
 <script src="plans.js?v=4"></script>
 <script src="app.js?v=5"></script></body></html>
 

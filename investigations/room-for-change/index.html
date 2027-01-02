@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room for Change — Ark Mishra</title>
+<meta name="description" content="As a city’s needs change, how can we make better use of the buildings we already have? Watch an office floor in Calgary become two apartments in a 3D cutaway.">
+<meta property="og:title" content="Room for Change — Ark Mishra">
+<meta property="og:description" content="An office, a construction crew and two new homes. An animated study of adaptive reuse in Calgary.">
+<meta property="og:image" content="https://www.arkmishra.ca/investigations/room-for-change/homes.webp">
+<meta name="theme-color" content="#08172b">
+<link rel="icon" href="../../mark.svg">
+<link rel="canonical" href="https://www.arkmishra.ca/investigations/room-for-change/">
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/Manrope_700Bold.woff2" crossorigin>
+<link rel="stylesheet" href="conversion.css">
+<script defer src="conversion.js"></script>
+</head>
+<body>
+<a href="#research" class="skip">Skip to the research</a>
+<header class="pad">
+ <a href="../../" class="brand" aria-label="Ark Mishra portfolio"><svg width="54" height="37" viewBox="0 0 61 40" fill="none" stroke="currentColor" stroke-width="3.8" aria-hidden="true"><path d="M2 36 19 5 36 36M12 36 29 5 40.5 26 52 5 59 36M18 26H30"/></svg><span>Ark Mishra<small>Architectural Engineering</small></span></a>
+ <a class="back" href="../../#studies"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/></svg>Investigations</a>
+</header>
+<main>
+ <section class="hero pad" aria-labelledby="title">
+  <div class="split">
+   <div class="intro">
+    <div class="eyebrow">Calgary, AB <span>/</span> Adaptive reuse</div>
+    <h1 id="title">Room for <em>Change</em></h1>
+    <p>As a city’s needs change, how can we make better use of the buildings we already have?</p>
+    <a class="status" href="#research">Research in progress <span aria-hidden="true">↓</span></a>
+   </div>
+   <figure class="model">
+    <div class="screen">
+     <video id="cutaway" src="conversion.mp4" poster="office.webp" playsinline muted controls preload="metadata" aria-label="3D model showing a crew stripping out a Calgary office floor and converting it into two apartments." aria-describedby="description"></video>
+     <img id="still" hidden alt="Construction phase in the cutaway">
+    </div>
+    <figcaption class="description" id="description"><b>01</b><span>Two banks of desks share one window wall. Watch the concrete columns as the rooms change around them.</span></figcaption>
+   </figure>
+  </div>
+  <div class="playback" hidden>
+   <button id="play" type="button" aria-label="Play conversion" data-action="play">
+    <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path class="play" fill="currentColor" d="M6 3L21 12L6 21Z"/><path class="pause" d="M8 4V20M16 4V20" stroke="currentColor" stroke-width="4"/><path class="replay" fill="none" stroke="currentColor" stroke-width="2" d="M4 10a8.5 8.5 0 1 1 .5 6M4 3v7h7"/></svg>
+   </button>
+   <div class="track">
+    <div class="rail"><span></span></div>
+    <input type="range" id="scrub" aria-label="Conversion progress" min="0" max="22" step="0.05" value="0">
+    <div class="chapters" role="group" aria-label="Inspect a stage of construction">
+     <button type="button" aria-pressed="true">Office</button>
+     <button type="button" aria-pressed="false">Strip-out</button>
+     <button type="button" aria-pressed="false">New services</button>
+     <button type="button" aria-pressed="false">Apartments</button>
+    </div>
+   </div>
+   <div class="clock" aria-hidden="true"><span>0:00</span> / 0:22</div>
+  </div>
+ </section>
+ <section id="research" class="pad" aria-labelledby="question">
+  <div class="note"><span>Concept model</span><p>This cutaway shows part of an imagined Calgary tower. The sequence simplifies construction to show what stays, what comes out and what fits back in.</p></div>
+  <div class="study">
+   <div class="why">
+    <div class="eyebrow">Research in progress</div>
+    <h2 id="question">What’s worth keeping?</h2>
+    <p>A city can need fewer desks and more homes long before an office tower wears out. I wanted to see how much of a building could stay in use when the people it serves change.</p>
+    <p>I kept the slab, columns and window grid fixed. That put a limit on where I could divide the floor. In this layout, both homes get windows in the bedroom and living room. The kitchens and bathrooms sit back to back so their pipes can share a route between floors.</p>
+    <p>Drawing the rooms was only half the problem. Modelling the strip-out made me ask what a crew would need to remove to reach those pipes, and how much of the existing building that work would disturb.</p>
+   </div>
+   <figure class="tower"><img src="../after-dark/evening.webp" width="1671" height="941" loading="lazy" alt="An imagined Calgary office tower with lit apartments behind its existing window grid."><figcaption>Calgary at dusk &nbsp; / &nbsp; AI-assisted concept rendering</figcaption></figure>
+  </div>
+  <h2 class="next">What I’ll test next</h2>
+  <div class="questions">
+   <article>
+    <svg viewBox="0 0 80 56" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 6h68v44H4M4 6v7m0 30v7M52 22h10v12H52z"/><path class="accent" d="M4 16v24m4-22 34 6m-34 4h34M8 38l34-6"/></svg>
+    <h3>Architecture</h3><p>On a deeper office floor, how much daylight reaches the dining table? I’ll compare layouts that give each home a different share of the windows.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 80 56" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 7h70M5 27h70M5 47h70M10 7v40M70 7v40"/><path class="accent" d="M37 2v52m6-52v52M37 17H20v-6m23 26h17v-6"/></svg>
+    <h3>Engineering</h3><p>Can the drains reach a shared vertical pipe without hitting a beam? I’ll trace a route in section and check how much ceiling height it takes up below.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 80 56" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 4h56v48H10zM10 28h56M38 4v48M24 4v24M52 28v24"/><path class="accent" d="M16 35l15 10M16 45l15-10M45 20h15V10H45z"/></svg>
+    <h3>Construction</h3><p>What could a crew salvage before demolition? I’ll compare the effort of dismantling the partitions for reuse with the work of replacing them.</p>
+   </article>
+  </div>
+ </section>
+</main>
+<footer class="pad"><a href="../../">Ark Mishra</a><a href="../../#studies">All investigations <span>↗</span></a></footer>
+</body></html>
