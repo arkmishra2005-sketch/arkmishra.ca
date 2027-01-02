@@ -5,21 +5,21 @@
     "category": "Architecture",
     "discipline": "Integrated building design",
     "location": "Cambridge, ON",
-    "summary": "A gym, library and shared courtyard bring recreation and learning together under one roof. The design coordinates long-span framing, HVAC and life safety across two storeys.",
+    "summary": "A shared lobby and café connect the gym, library and community rooms to a courtyard. The challenge was to make it easy to join the activity or find a quiet corner.",
     "credits": "Ark Mishra | Ash Vijay | Chad Manalo | James Ryu",
     "cover": "images/cc-entry.webp",
     "featured": true,
     "course": "AE 300 · Architectural Engineering Studio I",
-    "brief": "A basketball court needs height and an uninterrupted span. A library needs quiet and daylight. At Cambridge Sports Park, a glazed concourse gives readers a view of the game while keeping the sound of the court behind glass.",
+    "brief": "A game lets out just as a community dinner starts. A child still needs a quiet place to read. At Cambridge Sports Park, we designed one centre for all three activities. The library and gym share an entrance, and the café opens onto a courtyard between the library and the multipurpose hall.",
     "sections": [
       {
         "heading": "Public spaces",
-        "body": "The courtyard brings daylight into the centre of the building. From the café, the same line of glass frames a fountain, places to sit and a terrace one storey above.",
+        "body": "The lobby gives the building a common front door. Beyond it, the concourse runs between the gym and the courtyard to the café and community kitchen. Upstairs, a glazed viewing area lets someone in the library follow the game from a reading chair.",
         "figures": [
           {
             "image": "images/cc-courtyard.webp",
             "title": "Courtyard",
-            "caption": "Planters double as circular benches, leaving the middle of the courtyard open for play.",
+            "caption": "The library and multipurpose hall frame the courtyard. Planter benches give readers and families a place to sit while the centre stays open for play.",
             "wide": true,
             "width": 1672,
             "height": 941
@@ -27,44 +27,45 @@
           {
             "image": "images/cc-lobby.webp",
             "title": "Entrance lobby",
-            "caption": "From reception, visitors can see the courtside bleachers through a two-storey glazed wall.",
+            "caption": "From the shared lobby, visitors can spot the bleachers through the glass before deciding whether to join a game or head into the library.",
             "width": 1672,
             "height": 941
           },
           {
             "image": "images/cc-cafe.webp",
             "title": "Concourse and café",
-            "caption": "The café counter sits beside the courtyard doors, with seating on both sides of the glass.",
+            "caption": "The café sits at the courtyard doors. A conversation that starts at the counter can carry on at an outdoor table.",
             "width": 1672,
             "height": 941
           },
           {
             "image": "images/cc-library.webp",
             "title": "Library",
-            "caption": "Deep timber steps turn the change in level into a reading area along the windows.",
+            "caption": "Wide timber steps double as seats beside the library windows. A small group can gather here without taking over a study table.",
             "width": 1672,
             "height": 941
           },
           {
             "image": "images/cc-mp.webp",
             "title": "Multipurpose room",
-            "caption": "A central partition separates the games tables from a quieter seating area.",
+            "caption": "A partition gives the games tables and lounge their own corners. The adjoining community kitchen lets the same room host a meal.",
             "width": 1672,
             "height": 941
           },
           {
             "image": "images/cc-gym.webp",
             "title": "Gymnasium",
-            "caption": "Steel trusses span the court without interior columns. The upper viewing gallery overlooks the bleachers.",
+            "caption": "The upper viewing gallery brings spectators close to the game while keeping the sidelines clear. Roof trusses span the court overhead.",
             "wide": true,
             "width": 1672,
             "height": 941
           }
-        ]
+        ],
+        "subheading": "Where the gym, library and public rooms meet"
       },
       {
         "heading": "Site context",
-        "body": "The centre occupies the east end of Cambridge Sports Park. Its entrance faces the shared parking area, while the courtyard opens toward the playing fields.",
+        "body": "The entrance faces the shared parking area at the east end of Cambridge Sports Park. On the other side, the courtyard opens toward the playing fields, giving a team somewhere to gather after a game.",
         "figures": [
           {
             "image": "images/cc-key.webp",
@@ -80,7 +81,8 @@
             "width": 2014,
             "height": 1150
           }
-        ]
+        ],
+        "subheading": "From the playing fields to the front door"
       },
       {
         "heading": "Floor plans",
@@ -90,22 +92,24 @@
           {
             "image": "images/cc-ground.webp",
             "title": "Ground floor",
-            "caption": "The library opens off the lobby. Past the main stair, the gym and courtyard doors face each other across the concourse.",
+            "caption": "Enter beside the gym and turn into the library, or follow the concourse past the court to the café, courtyard and community kitchen.",
             "width": 1444,
             "height": 1089
           },
           {
             "image": "images/cc-upper.webp",
             "title": "Upper floor",
-            "caption": "At the top of the stair, the lounge overlooks the double-height gym. Turn toward the library or pass the meeting rooms to reach the roof terrace.",
+            "caption": "The upper lounge links the gym viewing area to the library. A second route passes the meeting rooms and opens onto the roof terrace.",
             "width": 1408,
             "height": 1117
           }
-        ]
+        ],
+        "subheading": "Two routes through one building",
+        "intro": "On the ground floor, trace the walk from the entrance to the gym and then to the courtyard across the hall. Upstairs, follow the library past the viewing area to the lounge, meeting rooms and roof terrace."
       },
       {
         "heading": "Elevations and sections",
-        "body": "The gym rises above the entrance canopy. Along the courtyard, the lower roof becomes a terrace, bringing activity to the edge of the second floor.",
+        "body": "The tall gym and the two library floors meet at the viewing gallery. Across the courtyard, the lower roof of the multipurpose hall gives people coming out of a meeting a place to step outside.",
         "figures": [
           {
             "image": "images/a201.webp",
@@ -118,16 +122,17 @@
           {
             "image": "images/a202.webp",
             "title": "A202 · Cross sections",
-            "caption": "Compare the height over the court with the two occupied levels and the viewing area beside it.",
+            "caption": "The section shows how the library and viewing gallery fit beside a single tall space for basketball.",
             "preview": "images/a202-sm.webp",
             "width": 3192,
             "height": 2819
           }
-        ]
+        ],
+        "subheading": "A roof becomes a terrace"
       },
       {
         "heading": "Building enclosure",
-        "body": "The wall sections follow the exterior from the foundation to the parapet. The larger details isolate the places where one assembly hands off to another, particularly at glazing, the roof edge and changes in cladding.",
+        "body": "Glass brings the courtyard into view from the café. At the edges of that glass, the wall details show how the seals, flashing and insulation continue past the floor slab and up to the roof.",
         "figures": [
           {
             "image": "images/a301.webp",
@@ -161,11 +166,12 @@
             "width": 2684,
             "height": 2819
           }
-        ]
+        ],
+        "subheading": "Keeping the courtyard edge weathertight"
       },
       {
         "heading": "Structural system",
-        "body": "The court calls for a clear span. The smaller rooms can use shorter bays, so the framing changes at the edge of the gym. The plans locate those supports and the load diagrams follow the forces into the foundations.",
+        "body": "The 33 × 33 m gym needs a clear floor for play. We kept columns at the gym perimeter and used shorter spans in the library and meeting rooms. The change in framing happens where the two parts of the building meet.",
         "figures": [
           {
             "image": "images/s100.webp",
@@ -186,7 +192,7 @@
           {
             "image": "images/s102.webp",
             "title": "S102 · Upper framing",
-            "caption": "The repeating roof members cross the gym while the adjoining bays follow the smaller rooms.",
+            "caption": "At the gym wall, the roof framing changes from a long span over the court to shorter bays over the adjoining rooms.",
             "preview": "images/s102-sm.webp",
             "width": 3192,
             "height": 2819
@@ -208,16 +214,17 @@
             "width": 3192,
             "height": 2819
           }
-        ]
+        ],
+        "subheading": "A clear court and shorter library spans"
       },
       {
         "heading": "Mechanical system",
-        "body": "The gym, library and multipurpose areas have different ceiling heights and patterns of use. The duct layouts separate their air distribution. The coordination section checks where the rooftop equipment and branches can sit relative to the steel framing.",
+        "body": "A basketball game, a study session and a community dinner can draw very different crowds. We assigned one rooftop unit to the gym. A second unit serves the library and a third serves the multipurpose hall. Each of those two units also supplies half the shared concourse.",
         "figures": [
           {
             "image": "images/m101.webp",
             "title": "M101 · Ground-floor distribution",
-            "caption": "Follow the colour-coded supply, return and exhaust routes through the occupied rooms and service areas.",
+            "caption": "Follow the supply and return ducts from the busy court to the edge of the concourse, then compare the smaller branches in the library.",
             "preview": "images/m101-sm.webp",
             "width": 3192,
             "height": 2819
@@ -246,17 +253,18 @@
             "width": 5280,
             "height": 4080
           }
-        ]
+        ],
+        "subheading": "Air for a full gym and a quiet library"
       },
       {
         "heading": "Physical model",
-        "body": "We left the roof open on our scale model of Cæmez so you can trace the ductwork from the rooftop unit to the lower wing and see where it passes beneath the steel beams.",
+        "body": "We left the roof open so we could follow a duct from the rooftop unit into the lower wing. Looking through the frame made it easier to see how much room the duct needed beneath the beams where the roof height changes.",
         "album": true,
         "figures": [
           {
             "image": "images/cc-model-overall.webp",
             "title": "Courtyard view",
-            "caption": "The exposed frame steps down from two storeys to a single bay at the edge of the courtyard.",
+            "caption": "From the courtyard, the open frame reveals how the two-storey wing meets the lower roof beside the outdoor seating.",
             "width": 1536,
             "height": 1152
           },
@@ -309,10 +317,13 @@
             "width": 1536,
             "height": 1038
           }
-        ]
+        ],
+        "subheading": "Tracing the ducts through the model"
       }
     ],
-    "banner": "images/cc-banner.webp"
+    "banner": "images/cc-banner.webp",
+    "focus": "Where do a library, a gym and a courtyard meet?",
+    "lesson": "Tracing a player’s route and a reader’s route taught me where to bring people together and where to give them space. In the upstairs gallery, glass lets a reader follow the game. Below, the concourse gives both groups a route to the courtyard without cutting through the library."
   },
   {
     "title": "Alleyway Apartment",
@@ -320,12 +331,12 @@
     "category": "Architecture",
     "discipline": "Housing",
     "location": "Calgary, AB",
-    "summary": "Can a suburban laneway make room for another household? This study explores how small rental homes could fit into existing Calgary neighbourhoods.",
+    "summary": "I designed a two-bedroom rental above a Calgary garage, using the lane for a separate entrance and the space below the stair for services.",
     "credits": "Ark Mishra",
     "cover": "images/0-02.webp",
     "featured": true,
     "course": "Independent housing study",
-    "brief": "Could a rear lane accommodate a second home without displacing the house or its parking? This Calgary study proposes a two-bedroom, two-bath rental suite over a rebuilt three-car garage. The new household would have its own entry and access to the schools, parks and transit already serving the neighbourhood.",
+    "brief": "I wanted to see whether a Calgary family could add a rental home without giving up their house or parking. The proposal puts two bedrooms and two bathrooms above a rebuilt three-car garage, with a private entrance from the lane.",
     "sections": [
       {
         "heading": "Elevations and plan",
@@ -348,12 +359,13 @@
           {
             "image": "images/2-02.webp",
             "title": "Two bedrooms, two bathrooms",
-            "caption": "A central living area keeps circulation short. Laundry, a pantry and a private stair fit within the garage footprint.",
+            "caption": "The kitchen looks onto the lane. Keeping the bedroom openings smaller limits views into neighbouring yards.",
             "wide": true,
             "width": 1280,
             "height": 747
           }
-        ]
+        ],
+        "subheading": "Daylight from the lane, privacy at the back"
       },
       {
         "heading": "Existing conditions",
@@ -382,7 +394,8 @@
             "height": 859
           }
         ],
-        "compare": true
+        "compare": true,
+        "subheading": "A second address on the same lot"
       },
       {
         "heading": "Section studies",
@@ -406,11 +419,12 @@
           {
             "image": "images/2-08.webp",
             "title": "Stair and services",
-            "caption": "The electric water heater and electrical panel occupy space beneath the private stair.",
+            "caption": "The space beneath the stair accommodates the water heater, saving floor area in the apartment above.",
             "width": 1280,
             "height": 657
           }
-        ]
+        ],
+        "subheading": "What fits under the stair?"
       },
       {
         "heading": "Rental study",
@@ -432,9 +446,12 @@
             "width": 877,
             "height": 315
           }
-        ]
+        ],
+        "subheading": "Could the rental income support the build?"
       }
-    ]
+    ],
+    "focus": "Can a second home fit above three parking spaces?",
+    "lesson": "Drawing the stair in section revealed space for a water heater beneath it. That small move freed up living space upstairs and gave the tenant a route home clear of the parked cars."
   },
   {
     "title": "Skybridge",
@@ -442,12 +459,12 @@
     "category": "Structures",
     "discipline": "Structural design",
     "location": "Waterloo, ON",
-    "summary": "A proposed replacement for the CPH pedestrian bridge explores how frames, arches and cables carry loads across a campus crossing.",
+    "summary": "We compared frames, arches and cables for a replacement campus bridge, then checked how the suspended deck would move under load.",
     "credits": "Ark Mishra | James Ryu",
     "cover": "images/0-03.webp",
     "featured": true,
     "course": "AE 205 · Solid Mechanics II",
-    "brief": "The brief was to replace the CPH pedestrian crossing on the University of Waterloo campus. We studied frames, arches and suspended systems before developing a cable-supported crossing. Keeping the route clear over the road made the relationship between cable geometry and tower height central to the design.",
+    "brief": "Replacing Waterloo’s CPH pedestrian crossing meant keeping a familiar campus route open above the roadway. We compared three ways to span it and developed a suspended deck whose towers and cables could fit between the existing buildings.",
     "sections": [
       {
         "heading": "Campus crossing",
@@ -463,11 +480,12 @@
           {
             "image": "images/3-01.webp",
             "title": "Revit model",
-            "caption": "The oblique view sets the towers and cable profile against the road below.",
+            "caption": "The model puts the deck, towers and cable profile in the same view so the road clearance can be checked against the pedestrian approach.",
             "width": 868,
             "height": 868
           }
-        ]
+        ],
+        "subheading": "Fitting the span between campus buildings"
       },
       {
         "heading": "Structural analysis",
@@ -476,7 +494,7 @@
           {
             "image": "images/3-03.webp",
             "title": "Cable geometry and supports",
-            "caption": "The annotations distinguish the hangers, main cables and steel supports that carry the crossing.",
+            "caption": "The hangers carry the deck load up to the curved cables. The cables pull on the towers, putting them in compression.",
             "wide": true,
             "width": 1280,
             "height": 608
@@ -488,10 +506,13 @@
             "width": 1067,
             "height": 1067
           }
-        ]
+        ],
+        "subheading": "From a footstep to the towers"
       }
     ],
-    "panorama": true
+    "panorama": true,
+    "focus": "What keeps a campus crossing clear of the road?",
+    "lesson": "I learned to read the curve of a cable as a structural decision. Changing its sag changes the tension in the cable, the forces on the towers and the clearance we can give the road."
   },
   {
     "title": "Oasis @ PHX",
@@ -499,12 +520,12 @@
     "category": "Architecture",
     "discipline": "Climate-responsive design",
     "location": "Phoenix, AZ",
-    "summary": "A community library for the Phoenix desert takes solar heat gain as the starting point for architectural design.",
+    "summary": "For a Phoenix library, we used the summer heat gain estimate to decide where to open up the reading rooms and where the roof should cast shade.",
     "credits": "Ark Mishra | Ash Vijay | Amira Bashbishi | Maria Soliman",
     "cover": "images/0-04.webp",
     "featured": true,
     "course": "AE 225 · Environmental Building Systems Studio",
-    "brief": "How can a library in Phoenix bring in daylight without taking on an excessive cooling load? The north façade opens to the reading rooms. Two-metre roof overhangs, more opaque walls on exposed elevations and a shaded perimeter limit the sun reaching the glass.",
+    "brief": "Readers need daylight, but the Phoenix sun adds to the work of cooling a library. We turned the shared reading rooms toward the north and used two-metre overhangs to shade the glass.",
     "sections": [
       {
         "heading": "Library spaces",
@@ -528,7 +549,7 @@
           {
             "image": "images/4-03.webp",
             "title": "Shared reading room",
-            "caption": "Tables close to the glazing and seating deeper in the plan offer different light levels.",
+            "caption": "The shared reading room faces north. Low shelving lets light reach the tables farther from the glass.",
             "width": 1039,
             "height": 695
           },
@@ -539,7 +560,8 @@
             "width": 1173,
             "height": 781
           }
-        ]
+        ],
+        "subheading": "Daylight at the reading table"
       },
       {
         "heading": "Climate response",
@@ -576,7 +598,7 @@
           {
             "image": "images/4-09.webp",
             "title": "Sun path",
-            "caption": "The plan links solar orientation to the location of windows and roof projections.",
+            "caption": "The sun path helps explain why the same overhang casts a different shadow on each side of the library.",
             "width": 1181,
             "height": 961
           },
@@ -595,7 +617,8 @@
             "width": 1280,
             "height": 853
           }
-        ]
+        ],
+        "subheading": "Where the summer heat comes from"
       },
       {
         "heading": "Mechanical system",
@@ -623,7 +646,8 @@
             "width": 892,
             "height": 638
           }
-        ]
+        ],
+        "subheading": "Cooling outdoor air in the desert"
       },
       {
         "heading": "Architectural drawings",
@@ -685,9 +709,12 @@
             "width": 1280,
             "height": 703
           }
-        ]
+        ],
+        "subheading": "How the roof shades the glass"
       }
-    ]
+    ],
+    "focus": "How do you light a library without overheating it?",
+    "lesson": "Sunlight accounted for nearly 46% of our estimated summer heat gain. I learned to use the roof overhang as a first step in sizing the cooling system. Its depth changes how much sun reaches the windows."
   },
   {
     "title": "ML Building Reclad",
@@ -695,12 +722,12 @@
     "category": "Enclosure",
     "discipline": "Building enclosure",
     "location": "Waterloo, ON",
-    "summary": "A new façade for the 1965 Modern Languages Building addresses heat loss while giving the campus building a new identity.",
+    "summary": "We used thermal images to decide where to investigate the Modern Languages Building’s walls while preserving its triangular windows.",
     "credits": "Ark Mishra | Chad Manalo | Luanna Pereira | Nolan Stewart | Romtin Tchavoshi",
     "cover": "images/0-05.webp",
     "featured": false,
     "course": "AE 200 · Enclosure Design Studio",
-    "brief": "The 1965 Modern Languages Building at Waterloo has a distinctive rhythm of triangular windows. The retrofit keeps that rhythm and changes the depth of the frames, the glazing and the insulation behind them. The design question was how to improve the envelope without erasing the building’s identity.",
+    "brief": "How could we improve the enclosure of Waterloo’s 1965 Modern Languages Building and keep its most recognizable feature? We kept the rhythm of the triangular windows and redesigned the surrounds, glazing and insulation.",
     "sections": [
       {
         "heading": "Original and proposed",
@@ -716,7 +743,7 @@
           {
             "image": "images/5-01.webp",
             "title": "Recladding proposal",
-            "caption": "Compare the window spacing and the projected surrounds at the same corner.",
+            "caption": "The new surrounds project beyond the wall to shade the glass while keeping the original window spacing.",
             "width": 1280,
             "height": 719
           },
@@ -757,7 +784,8 @@
             "height": 235
           }
         ],
-        "compare": true
+        "compare": true,
+        "subheading": "Keeping the rhythm of the original windows"
       },
       {
         "heading": "Thermal analysis",
@@ -766,7 +794,7 @@
           {
             "image": "images/5-09.webp",
             "title": "Infrared survey",
-            "caption": "The contrast between frames and adjacent walls identifies junctions to investigate for heat loss.",
+            "caption": "The colours mark differences in surface temperature. At the window edges they flag joints to investigate before choosing a repair.",
             "wide": true,
             "width": 408,
             "height": 408
@@ -785,7 +813,8 @@
             "width": 215,
             "height": 215
           }
-        ]
+        ],
+        "subheading": "What the infrared survey picked up"
       },
       {
         "heading": "Window studies",
@@ -819,7 +848,8 @@
             "width": 317,
             "height": 317
           }
-        ]
+        ],
+        "subheading": "Shade and the view from a desk"
       },
       {
         "heading": "Wall construction",
@@ -869,9 +899,12 @@
             "width": 1280,
             "height": 746
           }
-        ]
+        ],
+        "subheading": "Where the window meets the wall"
       }
-    ]
+    ],
+    "focus": "Can a new wall keep a familiar campus façade?",
+    "lesson": "A thermal image gave me a place to look. Drawing the joint showed me how the frame could interrupt the insulation, and checking the view from a desk put a limit on how deep the new surround could be."
   },
   {
     "title": "Artisan Forge Shed",
@@ -879,12 +912,12 @@
     "category": "Enclosure",
     "discipline": "Building enclosure",
     "location": "",
-    "summary": "This warehouse study follows the enclosure through material changes to examine how joints keep water out and insulation continuous.",
+    "summary": "We detailed four claddings for one workshop to see how each could carry its own weight and still leave room for drainage and insulation.",
     "credits": "Ark Mishra | Betty Tao | Christina Dang | Irene Xu",
     "cover": "images/0-06.webp",
     "featured": false,
     "course": "AE 200 · Enclosure Design Studio",
-    "brief": "A simple workshop becomes a test of four different cladding systems. Brick, wood, limestone and concrete panels each need a different attachment. The design keeps the drainage and insulation layers continuous as the finish changes.",
+    "brief": "Using the same steel workshop frame let us study what changes behind brick, wood, limestone and concrete. Each finish needed a connection to the frame and a path for water to drain.",
     "sections": [
       {
         "heading": "Structural frame",
@@ -904,7 +937,8 @@
             "width": 873,
             "height": 373
           }
-        ]
+        ],
+        "subheading": "A column-free workshop"
       },
       {
         "heading": "Envelope strategy",
@@ -934,11 +968,12 @@
           {
             "image": "images/6-04.webp",
             "title": "Concrete panels",
-            "caption": "The attachment points show where the panel supports cross the insulation.",
+            "caption": "The panel supports have to reach the structure through the insulated wall. The gap behind the concrete gives water a route down.",
             "width": 594,
             "height": 567
           }
-        ]
+        ],
+        "subheading": "Four ways to attach a wall finish"
       },
       {
         "heading": "Architectural elevations",
@@ -972,9 +1007,12 @@
             "width": 1280,
             "height": 721
           }
-        ]
+        ],
+        "subheading": "Where the cladding meets the doors"
       }
-    ]
+    ],
+    "focus": "What changes behind four different wall finishes?",
+    "lesson": "Following a fastener through the wall made me check three things together. Where does the load go? What happens to the insulation at that point? Can water still get out?"
   },
   {
     "title": "The Gallery @ Waterloo Park",
@@ -982,12 +1020,12 @@
     "category": "Structures",
     "discipline": "Structural detailing",
     "location": "Waterloo, ON",
-    "summary": "A park pavilion doubles as a local art gallery. The design explores how structural connections shape a public gathering space.",
+    "summary": "We shaped a timber screen around a park path so visitors could stop for art while others walked through. A scale model let us check light and views.",
     "credits": "Ark Mishra | Mya Chin | Ramish Tariq | Zoya Siddiqui",
     "cover": "images/0-07.webp",
     "featured": false,
     "course": "AE 125 · Structural Design Studio",
-    "brief": "At the eastern entrance to Waterloo Park, a curved timber pavilion shelters pedestrians and displays local art. The project uses the gaps between the slats to frame views into the park and the solid stretches of wall to hang work.",
+    "brief": "At the eastern entrance to Waterloo Park, we wanted to give local artists a place to exhibit along a route people already used. Curving the timber screen created places to pause beside the path.",
     "sections": [
       {
         "heading": "Setting and form",
@@ -1015,7 +1053,8 @@
             "width": 1280,
             "height": 876
           }
-        ]
+        ],
+        "subheading": "A place to stop beside the path"
       },
       {
         "heading": "Plans and sections",
@@ -1066,12 +1105,13 @@
           {
             "image": "images/7-09.webp",
             "title": "Shadow study",
-            "caption": "The pattern on the ground changes as the slats turn along the curve.",
+            "caption": "Bands of light cross the floor as the sun moves. Their spacing helped us judge where the screen would shelter a display.",
             "wide": true,
             "width": 1280,
             "height": 508
           }
-        ]
+        ],
+        "subheading": "How sunlight moves through the screen"
       },
       {
         "heading": "Timber connections",
@@ -1080,7 +1120,7 @@
           {
             "image": "images/7-10.webp",
             "title": "Column base",
-            "caption": "A steel knife plate anchors the spruce column to the concrete.",
+            "caption": "A knife plate connects the spruce column to the slab. This is where the weight of the roof reaches the concrete.",
             "width": 656,
             "height": 894
           },
@@ -1105,7 +1145,8 @@
             "width": 1072,
             "height": 682
           }
-        ]
+        ],
+        "subheading": "What holds up the roof and what holds the art"
       },
       {
         "heading": "Physical model",
@@ -1114,7 +1155,7 @@
           {
             "image": "images/7-14.webp",
             "title": "Inside the screen",
-            "caption": "The close view shows the patches of light between adjacent slats.",
+            "caption": "At eye level, the gaps in the laser-cut model frame glimpses of the park between the display areas.",
             "wide": true,
             "width": 1220,
             "height": 950
@@ -1133,9 +1174,12 @@
             "width": 906,
             "height": 304
           }
-        ]
+        ],
+        "subheading": "Checking the view at eye level"
       }
-    ]
+    ],
+    "focus": "Can a park path become a gallery?",
+    "lesson": "The model showed me how a small change in slat spacing could open a view or throw a stripe of sun across the art. Detailing the fixings separately let us change the display without disturbing the roof supports."
   },
   {
     "title": "Aight House",
@@ -1143,12 +1187,12 @@
     "category": "Architecture",
     "discipline": "Small-space design",
     "location": "Waterloo, ON",
-    "summary": "A 10 m² campus retreat fits space to work, sleep and live into a single room for visiting scholars.",
+    "summary": "We designed a retreat for a visiting scholar at Waterloo. A partial loft leaves room to work below and brings daylight into both levels.",
     "credits": "Ark Mishra | Jennifer Cao | Katelyn Lao | Ramish Tariq",
     "cover": "images/0-08.webp",
     "featured": false,
     "course": "AE 100 · Architectural Concepts Studio",
-    "brief": "Aight House fits a temporary home for one person into 10 m² on Waterloo’s V1 Green. A sleeping loft frees the main floor for work and meals. The south-facing deck looks toward the trees and gives the resident somewhere to sit outside.",
+    "brief": "A visiting scholar needed room to sleep, study and eat within a 10 m² footprint on Waterloo’s V1 Green. We tucked a loft under the rising roof and opened the main room toward a south-facing deck.",
     "sections": [
       {
         "heading": "Site and massing",
@@ -1176,7 +1220,8 @@
             "width": 1280,
             "height": 694
           }
-        ]
+        ],
+        "subheading": "A small retreat on V1 Green"
       },
       {
         "heading": "Plans and elevations",
@@ -1185,7 +1230,7 @@
           {
             "image": "images/8-03.webp",
             "title": "Loft plan",
-            "caption": "The bed sits beside the opening over the living area.",
+            "caption": "Stopping the loft short of the far wall leaves an opening for daylight to reach the main floor.",
             "width": 1015,
             "height": 829
           },
@@ -1227,37 +1272,44 @@
           {
             "image": "images/8-09.webp",
             "title": "East section",
-            "caption": "The cut shows where a single room opens up to the full height of the roof.",
+            "caption": "The high side of the roof gives the sleeping loft more headroom while the deck extends the room outdoors.",
             "wide": true,
             "width": 1147,
             "height": 873
           }
-        ]
+        ],
+        "subheading": "Finding headroom under the roof"
       },
       {
         "heading": "Passive design",
         "body": "The environmental study compares operable window placement for cross-ventilation, overhang depth for seasonal shading and roof orientation for solar panels. The small volume makes each opening important to both daylight and comfort.",
-        "figures": []
+        "figures": [],
+        "subheading": "Windows for sun and cross-ventilation"
       }
-    ]
+    ],
+    "focus": "Can 10 m² make room for work and sleep?",
+    "lesson": "I could fit the furniture on the plan, but I needed the section to see where someone could stand up. Moving the roof edge affected the loft headroom and how far daylight could reach downstairs."
   },
   {
     "title": "Solar Table",
     "slug": "solar-table",
     "discipline": "Product design",
     "location": "Waterloo, ON",
-    "summary": "A campus furniture study uses CAD to explore how a table can make outdoor spaces more comfortable and useful.",
+    "summary": "We proposed a shared study table for a Waterloo courtyard, with a solar canopy to shade screens and power charging points and lights.",
     "credits": "Ark Mishra | Ash Vijay | Chad Manalo | Ramish Tariq",
     "cover": "images/0-09.webp",
     "featured": false,
     "course": "AE 100 · Architectural Concepts Studio",
-    "brief": "The Waterloo courtyard offered few places to study outdoors with both shade and access to power. Solar Table combines a shared work surface, seating and an overhead canopy in a single piece of site furniture.",
+    "brief": "On campus, taking a laptop outside meant looking for shade and an outlet in the same place. We designed a shared table around a single support, with a solar canopy above the seats.",
     "sections": [
       {
         "heading": "Working outdoors",
-        "body": "An umbrella suggested the span of the canopy, while a treehouse suggested gathering around a central support. The canopy shades the work surface during the day. Solar collection above the table would supply charging points and evening lighting.",
-        "figures": []
+        "body": "The central post borrows from an umbrella, leaving the edges open for people to pull up a seat. We proposed using the canopy to collect energy for charging during the day and lighting the work surface after sunset.",
+        "figures": [],
+        "subheading": "One canopy for shade and power"
       }
-    ]
+    ],
+    "focus": "Could the shade over a desk also charge a laptop?",
+    "lesson": "Drawing the canopy from above and below made me think about both sides of the same surface. The panels need sun while the people underneath need shade. Checking the available power against evening demand would be the next step."
   }
 ]

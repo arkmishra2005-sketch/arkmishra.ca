@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#06265f">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Manrope_700Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head><body>
 <a href="#work" class="skip">Skip to projects</a>
 <header id="top">
@@ -33,24 +33,33 @@
 <div id="grid" class="pair"></div>
 </section>
 <section class="pad block" id="studies">
-<div class="bar"><h2>Investigations</h2><span class="micro">Urban studies</span></div>
+<div class="bar"><h2>Investigations</h2><span class="micro">Independent research</span></div>
 <div class="pair">
 <a class="card reveal" href="investigations/west-district/" aria-label="Urbanizing Suburbia · Explore West District, Calgary">
 <div class="photo"><img loading="lazy" decoding="async" src="images/0-11.webp" alt="West District rendering overlooking Radio Park"></div>
-<div class="meta">Calgary, AB &nbsp; / &nbsp; Interactive study</div>
+<div class="meta">Calgary, AB &nbsp; / &nbsp; Mixed-use neighbourhoods</div>
 <div class="photoheader"><h3>Urbanizing Suburbia</h3><span data-icon="up"></span></div>
-<p>Can West District bring downtown vibrancy to the suburbs? Follow the shift from the quiet streets of Aspen Woods to apartment living along Broadcast Avenue.</p>
+<p>Can West District bring downtown vibrancy to the suburbs? I traced the route from the shops to Radio Park to see how apartments, storefronts and a stormwater pond can make a neighbourhood feel alive.</p>
 </a>
 <a class="card reveal" href="investigations/tracks-to-tomorrow/" aria-label="Tracks to Tomorrow · Explore the Okanagan Line, Kelowna">
 <div class="photo"><img loading="lazy" decoding="async" src="investigations/tracks-to-tomorrow/media/lake.webp" style="object-position:68% center" alt="A light rail vehicle runs parallel to a lakeside path, separated by a fence and planting."></div>
-<div class="meta">Kelowna, BC &nbsp; / &nbsp; Interactive study</div>
+<div class="meta">Kelowna, BC &nbsp; / &nbsp; Transit and public space</div>
 <div class="photoheader"><h3>Tracks to Tomorrow</h3><span data-icon="up"></span></div>
-<p>Could Kelowna bring back rail and keep the trail? Ride a proposed line from the airport to West Kelowna and compare it with Waterloo’s ION and Calgary’s first CTrain.</p>
+<p>Could Kelowna bring back rail and keep the trail? I mapped a line from the airport to West Kelowna and drew a cross-section to see how much room trains, walkers and cyclists would need side by side.</p>
+</a>
+<a class="afterCard reveal" href="investigations/after-dark/" data-dusk>
+ <div class="afterScene"><img width="1672" height="941" loading="lazy" src="investigations/after-dark/sunset.webp" alt=""><canvas aria-hidden="true" data-evening="investigations/after-dark/evening.webp" width="1672" height="941"></canvas></div>
+ <div class="afterCopy">
+  <div class="micro">Calgary, AB &nbsp; / &nbsp; Research in progress</div>
+  <h3>After <em>Dark</em></h3>
+  <p>Could an empty office tower become a place you’d want to live? I’m exploring how far daylight can reach into a deep office floor.</p>
+  <span class="watch">Watch the tower light up <span data-icon="right"></span></span>
+ </div>
 </a>
 </div></section>
 <section class="pad block" id="about">
 <div class="portrait reveal"><img loading="lazy" src="images/10-00.webp" alt="Ark Mishra"><div class="micro">Waterloo, ON &nbsp; / &nbsp; Calgary, AB</div></div>
-<div class="reveal"><span class="micro">About me</span><h2>Ark Mishra</h2><p>I study Architectural Engineering at the University of Waterloo. I’m drawn to the point where a sketch meets a construction detail. How does a roof clear a gym without a column in the middle? Where can a duct pass through the framing? Those questions shape how I design.</p>
+<div class="reveal"><span class="micro">About me</span><h2>Ark Mishra</h2><p>I study Architectural Engineering at the University of Waterloo. I like to start with the person using a space. Can a child read beside a busy gym? Can you cycle to campus beside a moving train? My projects take those questions into plans, building sections and physical models. My investigations take them out into the city.</p>
 <h3>Experience</h3>
 <details><summary>Construction coordination</summary><p>At Quantum, I reviewed drawings, prepared work packages for site crews and tracked concrete test data and temperatures. I also documented site conditions and helped compile safety reports.</p></details>
 <details><summary>Infrastructure</summary><p>On Calgary’s Deerfoot Trail corridor, I supported concrete operations, structural assembly and field coordination for bridge and roadway work.</p></details>
@@ -64,6 +73,7 @@
 <div class="tools"><span id="position" class="micro"></span><button id="minus" aria-label="Zoom out">−</button><button id="fit">100%</button><button id="plus" aria-label="Zoom in">+</button><button id="dismiss" aria-label="Close viewer" data-icon="close"></button></div>
 <div id="viewport"><div id="paper"><div id="printWrap"><img id="print" alt=""></div></div></div>
 <div id="legend"><button id="prior" aria-label="Previous image" data-icon="left"></button><div id="cap" aria-live="polite"></div><button id="following" aria-label="Next image" data-icon="right"></button></div></dialog>
+<script defer src="investigations/after-dark/lights.js"></script>
 <script src="plans.js?v=4"></script>
-<script src="app.js?v=4"></script></body></html>
+<script src="app.js?v=5"></script></body></html>
 

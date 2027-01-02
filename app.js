@@ -182,13 +182,13 @@ function featured(projects){
   const p=slides[index],ref='#'+esc(p.slug)
   resetBlueprint()
   const words=p.title.split(' ').map((word,i)=>`<span class="word" style="--n:${i}"><span>${esc(word)}</span></span>`).join(' ')
-  $('#intro').innerHTML=`<h1 class="${p.title.split(' ').some(w=>w.length>10)?'long':''}"><a href="${ref}">${words}</a></h1><div class="heroMeta">${esc([p.discipline,p.location].filter(Boolean).join('  ·  '))}</div><a class="viewerlink" href="${ref}">View project ${icon('right')}</a>`
+  $('#intro').innerHTML=`<h1 class="${p.title.split(' ').some(w=>w.length>10)?'long':''}"><a href="${ref}">${words}</a></h1><div class="heroMeta">${esc(p.focus||p.discipline)}</div><a class="viewerlink" href="${ref}">View project ${icon('right')}</a>`
   fitHeadline()
   scene.innerHTML=`<a class="${p.panorama?'pan':''}" href="${ref}" aria-label="View ${esc(p.title)}"><img fetchpriority="high" src="${esc(p.cover)}" alt="${esc(p.title)}"></a>`
   counter.firstElementChild.textContent=num(index+1)
   counter.style.setProperty('--progress',(index+1)/slides.length)
   $('.stamp').dataset.page=num(index+1)+' / '+num(slides.length)
-  $('#expand').onclick=()=>view([{image:p.cover,title:p.title,caption:p.discipline}],0)
+  $('#expand').onclick=()=>view([{image:p.cover,title:p.title,caption:p.summary||p.discipline}],0)
  }
  slide(0)
  document.fonts.ready.then(fitHeadline)
@@ -214,7 +214,7 @@ function catalogue(work){
   $('#total').textContent=num(items.length)
   for(const b of filters.children)b.setAttribute('aria-pressed',b.textContent===category)
   release(grid)
-  grid.innerHTML=items.map(p=>`<a class="card reveal ${p.panorama?'pan':''}" href="#${esc(p.slug)}"><div class="photo"><img loading="lazy" decoding="async" src="${esc(p.thumbnail||p.cover)}" alt=""></div><div class="meta">${meta(p.discipline,p.location)}</div><div class="photoheader"><h3>${esc(p.title)}</h3>${icon('up')}</div></a>`).join('')
+  grid.innerHTML=items.map(p=>`<a class="card reveal ${p.panorama?'pan':''}" href="#${esc(p.slug)}"><div class="photo"><img loading="lazy" decoding="async" src="${esc(p.thumbnail||p.cover)}" alt=""></div><div class="meta">${meta(p.discipline,p.location)}</div><div class="photoheader"><h3>${esc(p.title)}</h3>${icon('up')}</div><p class="projectAim">${esc(p.summary)}</p></a>`).join('')
   reveal(grid)
  }
  for(const c of new Set(['All',...work.map(p=>p.category).filter(Boolean)]))filters.append(btn(c,()=>list(c)))
@@ -343,7 +343,7 @@ function reader(work){
   release(dialog)
   if(i<0){dialog.close();lastHash=hash;document.title=title;return}
   const p=work[i],next=work[(i+1)%work.length]
-  const cover={image:p.cover,title:p.title,caption:p.discipline}
+  const cover={image:p.cover,title:p.title,caption:p.summary||p.discipline}
   const photos=[cover]
   const sections=p.sections||[]
   const plans=[]
@@ -354,7 +354,8 @@ function reader(work){
       photos.push(...figs)
       plans.push({figs,start})
       return `<section class="scope planSection" tabindex="-1">
-       <h3><span>${num(j+1)}</span>${esc(s.heading)}</h3>
+       <h3><span>${num(j+1)}</span>${esc(s.subheading||s.heading)}</h3>
+       ${s.intro?`<p class="planIntro">${esc(s.intro)}</p>`:''}
        <div class="planPanel reveal">
         <div class="floorSwitch" role="group" aria-label="Floor"></div>
         <div class="planLayout">
@@ -370,7 +371,7 @@ function reader(work){
     }
     if(s.album&&figs.length>=4){
       return `<section class="scope photoSection" tabindex="-1">
-       <h3><span>${num(j+1)}</span>${esc(s.heading)}</h3>
+       <h3><span>${num(j+1)}</span>${esc(s.subheading||s.heading)}</h3>
        <p>${esc(s.body)}</p>${photoAlbum(figs,photos)}
       </section>`
     }
@@ -399,14 +400,15 @@ function reader(work){
        <button class="figureBtn" data-image="${id}" aria-label="Enlarge ${esc(f.title)}"><img src="${esc(f.preview||f.image)}" loading="lazy" decoding="async" alt="${esc(f.title)}"><span class="fitIcon">${icon('expand')}</span></button>
        <figcaption><b>${esc(f.title)}</b><p>${esc(f.caption)}</p></figcaption></figure>`
     }).join('')
-    return `<section class="scope" tabindex="-1"><h3><span>${num(j+1)}</span>${esc(s.heading)}</h3><p>${esc(s.body)}</p>${gallery?'<div class="art">'+gallery+'</div>':''}</section>`
+    return `<section class="scope" tabindex="-1"><h3><span>${num(j+1)}</span>${esc(s.subheading||s.heading)}</h3><p>${esc(s.body)}</p>${gallery?'<div class="art">'+gallery+'</div>':''}</section>`
   }).join('')
   document.title=p.title+' — Ark Mishra'
   const facts=[['Location',p.location],['Studio',p.course],[p.credits?.includes('|')?'Team':'Design',p.credits?.split('|').map(x=>x.trim()).join(' · ')]]
   const nextLabel=`href="#${esc(next.slug)}"`
   dialog.innerHTML=`<nav class="casebar pad"><button id="close">${icon('left')} All projects</button><span class="micro">Ark Mishra &nbsp; / &nbsp; ${num(i+1)} of ${num(work.length)}</span><a ${nextLabel}>Next project ${icon('right')}</a></nav>
   <div class="leadin pad"><div class="micro">${esc(p.discipline)}</div><h2 id="caseName">${esc(p.title)}</h2>
-  <div class="introgrid"><p>${esc(p.brief||p.summary)}</p><dl>${facts.filter(f=>f[1]).map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>').join('')}</dl></div></div>
+  <div class="introgrid"><div class="projectIntent"><p>${esc(p.brief||p.summary)}</p>
+  ${p.lesson?`<div class="takeaway"><h3 class="micro">What I learned</h3><p>${esc(p.lesson)}</p></div>`:''}</div><dl>${facts.filter(f=>f[1]).map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>').join('')}</dl></div></div>
   <button class="banner" data-image="0" aria-label="View cover at full size"><img src="${esc(p.banner||p.cover)}" alt="${esc(p.title)}"><span class="fitIcon">${icon('expand')}</span></button>
   ${blocks?'<div class="reader pad"><nav class="outline" aria-label="Project sections"><div class="micro">In this project</div></nav><div>'+blocks+'</div></div>':''}
   <a class="end pad" ${nextLabel}><span><span class="micro">Next project</span><strong>${esc(next.title)}</strong></span>${icon('right')}</a>`
@@ -468,7 +470,7 @@ function reader(work){
  route()
 }
 async function start(){
- const response=await fetch('projects.json?v=4')
+ const response=await fetch('projects.json?v=5')
  if(!response.ok)throw Error('Missing project data')
  const work=await response.json()
  if(!work.length)throw Error('No projects')
