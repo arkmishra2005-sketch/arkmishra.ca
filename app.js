@@ -470,6 +470,7 @@ function reader(work){
  route()
 }
 async function start(){
+ const openedStudies=location.hash==='#studies'
  const response=await fetch('projects.json?v=5')
  if(!response.ok)throw Error('Missing project data')
  const work=await response.json()
@@ -477,5 +478,9 @@ async function start(){
  featured(work)
  catalogue(work)
  reader(work)
+ // The asynchronously populated project grid moves the gallery below the original hash target.
+ if(openedStudies)document.fonts.ready.then(()=>requestAnimationFrame(()=>{
+  if(location.hash==='#studies')$('#studies').scrollIntoView({behavior:'instant',block:'start'})
+ }))
 }
 start().catch(e=>{$('#intro').textContent='Projects could not load. Please refresh the page.';console.error(e)})

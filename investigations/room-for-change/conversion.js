@@ -4,25 +4,39 @@
  const control=$('.playback'), play=$('#play'), time=$('.clock span'), scrub=$('#scrub')
  const buttons=[...document.querySelectorAll('.chapters button')]
  const chapters=[
-  [0,1.25,'office',output.textContent],
-  [3.45,6.42,'strip','The crew removes the meeting room walls and carpet. The concrete slab and columns stay in place.'],
-  [9.7,12.15,'plumbing','The new kitchens and bathrooms share a plumbing wall. Short branches connect both homes to the same vertical pipes.'],
-  [15.84,21.2,'homes','Two apartments share the old office frontage. Each has a bedroom and a living room beside the windows.']
+  [0,.65,'desk','The concrete column beside the desks will stay in place.'],
+  [5.25,6.12,'strip','The crew removes ceiling tiles and carpet, exposing the concrete above and below.'],
+  [10.5,14.52,'services','The open wall gives the crew access to the water lines and drains before the drywall goes up.'],
+  [15.875,22.58,'home','The same column now stands between the living room and the kitchen.']
+ ]
+ // Time each caption to its camera angle. Slow or unsupported devices can show the still sequence.
+ const cues=[
+  [0,output.textContent],
+  [2.25,'The desks move out. The windows and concrete frame stay.'],
+  [5.25,'Ceiling tiles and carpet come out next.'],
+  [7.25,'The crew dismantles the meeting room, leaving the slab intact.'],
+  [10.5,'Both apartments connect to a shared drain in the wall between them.'],
+  [13.75,'The pipes are still accessible before drywall goes up.'],
+  [15.875,'Each apartment gets a bedroom and a living room along the original windows.'],
+  [20.875,chapters[3][3]]
  ]
  const reduce=matchMedia('(prefers-reduced-motion: reduce)')
- const total=22
+ const total=24
  let fallback=false,run=false,active=false,current=0,prev=-1,request=0,stamp=0
  function paint(t){
   current=Math.min(t,total)
   let k=chapters.findLastIndex(c=>current>=c[0])
   if(k<0)k=0
-  let frame=k===2&&current>13.85
-  if(prev!==k+Number(frame)*.5){
-   prev=k+Number(frame)*.5
+  const cue=fallback?k:cues.findLastIndex(c=>current>=c[0])
+  if(prev!==cue){
+   prev=cue
    for(const [i,el] of buttons.entries())el.setAttribute('aria-pressed',i===k)
-   output.textContent=frame?'New wall studs mark out the bedrooms along the windows.':chapters[k][3]
    count.textContent='0'+(k+1)
-   if(fallback)still.src=(frame?'frame':chapters[k][2])+'.webp'
+   if(fallback){
+    still.src=chapters[k][2]+'-view.webp'
+    still.alt=buttons[k].textContent+' interior'
+    output.textContent=chapters[k][3]
+   }else output.textContent=cues[cue][1]
   }
   let txt='0:'+String(Math.floor(current)).padStart(2,'0')
   time.textContent=txt
@@ -75,6 +89,29 @@
  }
  scrub.oninput=()=>seek(Number(scrub.value))
  buttons.forEach((button,i)=>button.onclick=()=>seek(chapters[i][1]))
+ const hero=$('.hero'), expand=$('#expand')
+ const outside=[...document.querySelectorAll('.skip,header,#research,footer')]
+ function cinema(on){
+  hero.classList.toggle('cinema',on)
+  const title=on?'Exit fullscreen':'Enter fullscreen'
+  expand.title=title
+  expand.setAttribute('aria-label',title)
+  outside.forEach(el=>el.inert=on)
+  expand.focus({preventScroll:true})
+ }
+ expand.hidden=false
+ expand.onclick=async()=>{
+  if(document.fullscreenElement===hero){await document.exitFullscreen();return}
+  if(hero.classList.contains('cinema')){cinema(false);return}
+  if(document.fullscreenEnabled&&hero.requestFullscreen){
+   try{await hero.requestFullscreen();return}catch{/* Use the viewport if the browser declines. */}
+  }
+  cinema(true)
+ }
+ document.addEventListener('fullscreenchange',()=>cinema(document.fullscreenElement===hero))
+ document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&!document.fullscreenElement&&hero.classList.contains('cinema'))cinema(false)
+ })
  film.onended=end
  film.onerror=useStills
  film.controls=false
